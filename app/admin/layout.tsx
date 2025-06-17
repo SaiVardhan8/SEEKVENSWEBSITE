@@ -11,5 +11,5 @@ import '@fullcalendar/timegrid/main.css'; */
 
 
 export default function Layout({ children }: { children: React.ReactNode }) {
-  return <AdminLayout>{children}</AdminLayout>;
+  return <AdminLayout>{children} </AdminLayout>;
 }
