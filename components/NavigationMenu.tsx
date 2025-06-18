@@ -91,54 +91,18 @@ export default function NavigationMenu() {
             <ul className="flex space-x-6 items-start">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500">Home</Link></li>
 
-              {/* Business Menu */}
-              <div className="relative mb-1 group ">
-                <Link href="/business" className="text-gray-600 hover:text-blue-500 py-5">
-                  Business
-                </Link>
-                <div className="absolute top-full left-0 mt-1 w-64 bg-white shadow-lg rounded-md border z-50 opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300">
-                  <div className="py-2">
-                    {businessSubmenuItems.map((item, index) => (
-                      <a
-                        target='_blank'
-                        key={index}
-                        href={item.href}
-                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors"
-                      >
-                        {item.name}
-                      </a>
-                    ))}
-                  </div>
-                </div>
-              </div>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About</Link></li>
+             
 
               <li><Link href="/vision" className="text-gray-600 hover:text-blue-500">Vision</Link></li>
              
               <li><Link href="/mission" className="text-gray-600 hover:text-blue-500">Mission</Link></li>
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500">Services</Link></li>
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About</Link></li>
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500">Blog</Link></li>
                <li><Link href="/Test" className="text-gray-600 hover:text-blue-500">Contact</Link></li>
 
-              {/* Investors Menu with hover effect */}
-              {/* /*<div className="relative mb-1 group"> 
-                <Link href="/Investors" className="text-gray-600 hover:text-blue-500 pb-5">
-                  Investors
-                </Link>
-               
-                <div className="absolute top-full left-0 mt-1 w-64 bg-white shadow-lg rounded-md border z-50 opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300">
-                  <div className="py-2">
-                    {submenuItems.map((item, index) => (
-                      <Link
-                        key={index}
-                        href={item.href}
-                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors"
-                      >
-                        {item.name}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              </div>*/ }
+
+              
               
 
             </ul>
@@ -159,69 +123,15 @@ export default function NavigationMenu() {
           <div className="md:hidden bg-white shadow-md">
             <ul className="flex flex-col space-y-4 p-4">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Home</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>About</Link></li>
+              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
+              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
+              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Services</Link></li>
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Blog</Link></li>
+              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
 
-              {/* Mobile Business Submenu */}
-              <li>
-                <div className="border-t border-gray-200 pt-2 mt-2">
-                  <button
-                    onClick={() => setMobileBusinessSubmenuOpen(!mobileBusinessSubmenuOpen)}
-                    className="flex items-center justify-between w-full py-2 text-gray-600 hover:text-blue-500 transition-colors"
-                  >
-                    <span>Business</span>
-                    {mobileBusinessSubmenuOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-                  </button>
-
-                  {mobileBusinessSubmenuOpen && (
-                    <div className="mt-2 ml-4 space-y-1 border-l-2 border-blue-100 pl-4">
-                      {businessSubmenuItems.map((item, index) => (
-                        <a
-                          target='_blank'
-                          key={index}
-                          href={item.href}
-                          className="block py-2 text-sm text-gray-600 hover:text-blue-500 transition-colors"
-                          onClick={toggleMobileMenu}
-                        >
-                          {item.name}
-                        </a>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </li>
-
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
-              <li><Link href="/Careers" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Services</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>About</Link></li>
-              <li><Link href="/JobPostings" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
-
-              {/* Mobile Investors Submenu */}
-              <li>
-                <div className="border-t border-gray-200 pt-2 mt-2">
-                  <button
-                    onClick={() => setMobileSubmenuOpen(!mobileSubmenuOpen)}
-                    className="flex items-center justify-between w-full py-2 text-gray-600 hover:text-blue-500 transition-colors"
-                  >
-                    <span>Investors</span>
-                    {mobileSubmenuOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-                  </button>
-
-                  {mobileSubmenuOpen && (
-                    <div className="mt-2 ml-4 space-y-1 border-l-2 border-blue-100 pl-4">
-                      {submenuItems.map((item, index) => (
-                        <Link
-                          key={index}
-                          href={item.href}
-                          className="block py-2 text-sm text-gray-600 hover:text-blue-500 transition-colors"
-                          onClick={toggleMobileMenu}
-                        >
-                          {item.name}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </li>
+          
+             
             </ul>
           </div>
         )}
