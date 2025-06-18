@@ -29,9 +29,9 @@ export default function RootLayout({
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" sizes="any" />
-        <link rel="icon" type="image/png" sizes="150x150" href="/edvenswa-logo-150x150.png" />
-        <link rel="apple-touch-icon" href="/edvenswa-logo-150x150.png" />
-        <title>Edvenswa</title>
+        <link rel="icon" type="image/png" sizes="150x150" href="/SeekVens_logo.png" />
+        <link rel="apple-touch-icon" href="/SeekVens_logo.png" />
+        <title>Seekvens</title>
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}

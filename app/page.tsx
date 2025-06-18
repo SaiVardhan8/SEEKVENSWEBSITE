@@ -498,7 +498,7 @@ Data observability and analytics form the cornerstone of a competency practice t
         </div>
       </section>
 
-      <ContactForm/>
+
 
 
       {/* Stats */}
@@ -576,13 +576,7 @@ Data observability and analytics form the cornerstone of a competency practice t
           </div>
         </div>
 
-        <div className="container mx-auto mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
-          <p>&copy; 2007-2025 Edvenswa All rights reserved</p>
-          <div className="flex items-center space-x-4">
-            <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
-            <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
-          </div>
-        </div>
+        
 
         {/* Back to top button */}
       {/* <button 
@@ -593,20 +587,8 @@ Data observability and analytics form the cornerstone of a competency practice t
       </button> */}
       </div>
 
-      {/* Footer */}
-      <footer className="bg-gray-800 text-white py-4 border-t border-gray-700">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-center text-sm">
-            <div>
-              <p>© 2007-2025 Edvenswa All rights reserved</p>
-            </div>
-            <div className="flex gap-4 mt-2 md:mt-0">
-              <Link href="/terms" className="text-gray-300 hover:text-white">Terms & Conditions</Link>
-              <Link href="/privacypolicy" className="text-gray-300 hover:text-white">Privacy Policy</Link>
-            </div>
-          </div>
-        </div>
-      </footer>
+ 
+      
 
       {/* Back to top button */}
       <button 

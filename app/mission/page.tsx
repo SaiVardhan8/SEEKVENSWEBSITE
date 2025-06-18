@@ -48,9 +48,7 @@ Our solutions combine AI-powered intelligence with best-in-class observability t
 Because when you Seek More from Your Data, you achieve more for your business.
          </div>
       </section>
-                <div className="px-4">
-                    <ContactForm />
-                </div>
+                
                 <Footer />
             </div>
             

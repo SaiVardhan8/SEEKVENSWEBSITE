@@ -46,9 +46,7 @@ Through intelligent automation, advanced analytics, and continuous optimization,
 Seek More from Your Data - every day, in every way.
          </div>
       </section>
-                <div className="px-4">
-                    <ContactForm />
-                </div>
+               
                 <Footer />
             </div>
             
