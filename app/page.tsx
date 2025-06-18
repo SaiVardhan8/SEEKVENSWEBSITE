@@ -117,29 +117,40 @@ export default function Home() {
         
        <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data,
         <br/> Security, and AI through Observability</h2> 
-<h3 className="text-xl font-bold">Executive Summary </h3>
-As businesses advance their digital transformation, they grapple with surging data volumes, rising security risks, and increasing demands for AI-driven results. For IT teams, leaders, and executives, the challenge is to weave these elements into a cohesive strategy that delivers business value. This first of a three-part series examines how data observability and analytics create a foundation for integrating data, AI, and security, enabling a forward-thinking competency practice.
+<h3 className="text-2xl font-semibold mb-4">Executive Summary </h3>
+<p>As businesses advance their digital transformation, they grapple with surging data volumes, rising security risks, and increasing demands for AI-driven results. For IT teams, leaders, and executives, the challenge is to weave these elements into a cohesive strategy that delivers business value. This first of a three-part series examines how data observability and analytics create a foundation for integrating data, AI, and security, enabling a forward-thinking competency practice.
+</p>
+<h3 className="text-2xl font-semibold mb-4 pt-4">Article 1: Bridging Data, AI, and Security through Observability</h3>
+<p>With global data expected to hit 175 zettabytes by 2025 (IDC), ensuring data quality, security, and reliable AI performance is critical. A competency practice built on data observability and analytics offers a strategic solution to these challenges.
+</p>
+<h4 className="font-semibold mb-4 pt-4">The Intersection of Data, AI, and Security</h4>
+<p>Data powers AI models that enhance customer insights, streamline operations, and improve decisions. However, poor data quality—such as incomplete or inconsistent data—can lead to faulty AI outputs, costing businesses an average of $12.9 million annually (Gartner, 2023). Security breaches that are not uncommon now a days underscore the dangers of unprotected data pipelines. Without proper oversight, vulnerabilities or biases in data pipelines can erode AI trust, risking operational and reputational damage. Aligning data, AI, and security is essential for trust and compliance.
+</p>
+<h4 className="font-semibold mb-4 pt-4">The Power of Data Observability and Analytics</h4>
+<p>Data observability ensures comprehensive visibility into data pipelines, tracking freshness, volume, schema, lineage, and distribution. Unlike traditional monitoring, which focuses on system performance, observability safeguards data integrity and security. Analytics transforms raw data into actionable insights, enabling anomaly detection, AI optimization, and compliance.
+</p>
+<h4 className="font-semibold mb-4 pt-4">From Complexity to Cohesion</h4>
+<p className="mb-4">A competency practice built on observability and analytics delivers:
+</p>
+<ul className="list-disc pl-6 mb-6 text-gray-700">
+      <li>
+        Data Quality: Ensures accurate, consistent data for reliable AI outcomes,
+        avoiding costly errors like flawed retail demand forecasts.
+      </li>
+      <li>
+        Security: Analytics detects unauthorized access or anomalies, minimizing breach risks.
+      </li>
+      <li>
+        Governance: Observability provides audit trails, and analytics supports compliance reporting.
+      </li>
+    </ul>
 
-Article 1: Bridging Data, AI, and Security through Observability
-With global data expected to hit 175 zettabytes by 2025 (IDC), ensuring data quality, security, and reliable AI performance is critical. A competency practice built on data observability and analytics offers a strategic solution to these challenges.
+<h4 className="font-semibold mb-4 pt-4">Establishing the Competency Practice</h4>
+<p>This practice unites data, AI, and security by fostering IT collaboration and leveraging observability and analytics for tangible results. IT professionals must master pipeline monitoring tools, while leaders define governance frameworks aligned with business goals like cost savings and customer trust. Platforms like Cribl enable this practice with tools like Cribl Stream for real-time data processing, Cribl Edge for edge observability, and Cribl Search for efficient analytics, reducing costs and complexity.
+</p>
+<h4 className="font-semibold mb-4 pt-4">Conclusion</h4>
+<p>Data observability and analytics form the cornerstone of a competency practice that aligns data, AI, and security, fostering trust and innovation. Part 2 will dive into operationalizing this practice by securing AI-driven pipelines with observability and analytics.</p>
 
-The Intersection of Data, AI, and Security
-Data powers AI models that enhance customer insights, streamline operations, and improve decisions. However, poor data quality—such as incomplete or inconsistent data—can lead to faulty AI outputs, costing businesses an average of $12.9 million annually (Gartner, 2023). Security breaches that are not uncommon now a days underscore the dangers of unprotected data pipelines. Without proper oversight, vulnerabilities or biases in data pipelines can erode AI trust, risking operational and reputational damage. Aligning data, AI, and security is essential for trust and compliance.
-
-The Power of Data Observability and Analytics
-Data observability ensures comprehensive visibility into data pipelines, tracking freshness, volume, schema, lineage, and distribution. Unlike traditional monitoring, which focuses on system performance, observability safeguards data integrity and security. Analytics transforms raw data into actionable insights, enabling anomaly detection, AI optimization, and compliance.
-
-From Complexity to Cohesion
-A competency practice built on observability and analytics delivers:
-
-Data Quality: Ensures accurate, consistent data for reliable AI outcomes, avoiding costly errors like flawed retail demand forecasts.
-Security: Analytics detects unauthorized access or anomalies, minimizing breach risks.
-Governance: Observability provides audit trails, and analytics supports compliance reporting.
-Establishing the Competency Practice
-This practice unites data, AI, and security by fostering IT collaboration and leveraging observability and analytics for tangible results. IT professionals must master pipeline monitoring tools, while leaders define governance frameworks aligned with business goals like cost savings and customer trust. Platforms like Cribl enable this practice with tools like Cribl Stream for real-time data processing, Cribl Edge for edge observability, and Cribl Search for efficient analytics, reducing costs and complexity.
-
-Conclusion
-Data observability and analytics form the cornerstone of a competency practice that aligns data, AI, and security, fostering trust and innovation. Part 2 will dive into operationalizing this practice by securing AI-driven pipelines with observability and analytics.
 </div>
       </section>
       
@@ -147,12 +158,13 @@ Data observability and analytics form the cornerstone of a competency practice t
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <Button className="bg-teal-100 text-teal-800 mb-4">KSA Conference 2024</Button>
-              <h3 className="text-3xl font-bold mb-4">KSA Conference 2024 - Thank You for Joining Us</h3>
+              <Button className="bg-teal-100 text-teal-800 mb-4">RSA Conference 2025</Button>
+              <h3 className="text-3xl font-bold mb-4">RSA Conference 2025 – Thank You for Joining Us</h3>
               <p className="text-gray-600 mb-6">
-                We had an incredible time at the KSA Conference 2024, connecting with industry leaders 
-                and showcasing our latest AI and data solutions. Thank you to everyone who visited our booth 
-                and engaged with our team.
+                We had an incredible time connecting with industry leaders, clients, and partners at the RSA Conference 2025 in San Francisco (April 28 – May 1). Our team at Seekvens.ai showcased the work we did, and we're grateful for the overwhelming interest and engagement.
+
+              <p>Stay tuned as we continue to push the boundaries of intelligent data infrastructure with our valued technology partners.
+              </p>
               </p>
               <Button className="bg-teal-600 hover:bg-teal-700">
                 View Conference Highlights
