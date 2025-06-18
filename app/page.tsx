@@ -202,10 +202,9 @@ export default function Home() {
             </div>
             <div>
               <div className="bg-blue-100 text-blue-800 mb-4">AI Insights</div>
-              <h3 className="text-3xl font-bold mb-4">Join us at C3AI AI Trap</h3>
+              <h3 className="text-3xl font-bold mb-4">Join us at Cribl Pit Stop</h3>
               <p className="text-gray-600 mb-6">
-                Discover the latest in AI technology and enterprise solutions at our exclusive C3AI AI Trap event. 
-                Network with industry experts and learn about cutting-edge artificial intelligence applications.
+                Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
               </p>
               <Button className="bg-blue-600 hover:bg-blue-700">
                 Register Now
@@ -215,18 +214,40 @@ export default function Home() {
         </div>
       </section>
       <section className="py-16 px-6 bg-teal-700 text-white">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container  max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <div className="bg-teal-500 text-white mb-4">Executive Summit</div>
-              <h3 className="text-3xl font-bold mb-4">CxO Conference 2024</h3>
+              <div class="inline-flex items-center bg-white/20 text-white rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4 mr-2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg><span class="text-sm font-semibold">Major Event</span></div>
+              
+              <h3 className="text-3xl font-bold mb-4">Cribl Conference 2025</h3>
               <p className="opacity-90 mb-6">
-                Join C-level executives and industry leaders at our annual CxO Conference. 
-                Explore strategic insights, digital transformation trends, and the future of enterprise technology.
+                Join us at Cribl Con 2025, the premier event for data observability and stream processing. Connect with industry experts, discover cutting-edge solutions, and shape the future of data infrastructure.
               </p>
-              <Button className="bg-white text-teal-700 hover:bg-gray-100">
-                Learn More
-              </Button>
+              
+              <div className="bg-teal-700 text-white p-6 rounded-lg space-y-4 max-w-sm">
+  <div className="flex  space-x-2">
+    <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13 21.314l-4.657-4.657a8 8 0 1111.314 0z" />
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+    </svg>
+    <span>National Harbor, MD</span>
+  </div>
+
+  <div className="flex items-center space-x-2">
+    <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3M16 7V3M4 11h16M5 20h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v11a2 2 0 002 2z" />
+    </svg>
+    <span>October 13–15, 2025</span>
+  </div>
+
+  <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
+    <span>Schedule a Meeting</span>
+    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+</div>
+
             </div>
             <div className="relative">
               <img 
@@ -249,61 +270,47 @@ export default function Home() {
               />
             </div>
             <div>
-              <div className="bg-green-100 text-green-800 mb-4">LEAP Program</div>
+              <div class="inline-flex items-center bg-teal-700/50 text-teal-1000 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-sparkles h-4 w-4 mr-2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg><span class="text-sm font-semibold">Limited Time Offer</span></div>
+              
               <h3 className="text-3xl font-bold mb-4">LEAP Program</h3>
               <p className="text-gray-600 mb-6">
-                Accelerate your digital transformation journey with our comprehensive LEAP Program. 
-                Designed for enterprises ready to embrace AI and advanced analytics solutions.
+                Launch, Evaluate, Accelerate, and Progress with our comprehensive onboarding program. Get hands-on experience with our enterprise solutions with a guided implementation process.
               </p>
-              <Button className="bg-green-600 hover:bg-green-700">
-                Apply Now
-              </Button>
+              <div className="bg-teal-800 text-white p-6 rounded-lg space-y-4 max-w-sm">
+  <ul className="space-y-3">
+    {[
+      "30-day guided implementation",
+      "Dedicated technical support",
+      "Custom integration planning"
+    ].map((text, idx) => (
+      <li key={idx} className="flex items-start space-x-2">
+        <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
+        </svg>
+        <span>{text}</span>
+      </li>
+    ))}
+  </ul>
+
+  <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
+    <span>Start Free Trial</span>
+    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+    </svg>
+  </button>
+</div>
+
+              
             </div>
           </div>
         </div>
       </section>
  <section className="py-16 px-6 bg-gray-50">
         <div className="container mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-4">Certified Gold Enterprise</h2>
-          <p className="text-gray-600 mb-12 max-w-3xl mx-auto">
-            Recognized as a Certified Gold Enterprise partner, we deliver world-class solutions 
-            with proven expertise in enterprise data management and AI implementation.
-          </p>
           
-          <div className="grid md:grid-cols-4 gap-8 max-w-4xl mx-auto">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Users className="w-8 h-8 text-teal-600" />
-              </div>
-              <h4 className="font-semibold text-2xl">500+</h4>
-              <p className="text-gray-600">Clients Served</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Database className="w-8 h-8 text-blue-600" />
-              </div>
-              <h4 className="font-semibold text-2xl">1M+</h4>
-              <p className="text-gray-600">Data Points Processed</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <TrendingUp className="w-8 h-8 text-green-600" />
-              </div>
-              <h4 className="font-semibold text-2xl">99%</h4>
-              <p className="text-gray-600">Uptime Guarantee</p>
-            </div>
-            <div className="text-center">
-              <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Shield className="w-8 h-8 text-purple-600" />
-              </div>
-              <h4 className="font-semibold text-2xl">24/7</h4>
-              <p className="text-gray-600">Support Available</p>
-            </div>
-          </div>
+          <div class="container mx-auto px-6"><div class="max-w-4xl mx-auto text-center mb-12"><div class="inline-flex items-center bg-teal-100 text-teal-800 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award h-4 w-4 mr-2"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg><span class="text-sm font-semibold">Certified Excellence</span></div><h2 class="text-4xl font-bold mb-6">Certified Cribl Expertise</h2><p class="text-xl text-gray-600">Our Cribl certified team ensures world-class implementation and support for your data infrastructure</p></div><div class="grid md:grid-cols-4 gap-8"><div class="bg-gray-50 rounded-xl p-8 text-center"><div class="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-check h-8 w-8 text-teal-600"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg></div><h3 class="text-2xl font-bold mb-2">70+</h3><p class="text-gray-600">Cribl Certified Users</p></div><div class="bg-gray-50 rounded-xl p-8 text-center"><div class="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-settings h-8 w-8 text-teal-600"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"></path><circle cx="12" cy="12" r="3"></circle></svg></div><h3 class="text-2xl font-bold mb-2">50+</h3><p class="text-gray-600">Cribl Certified Admins</p></div><div class="bg-gray-50 rounded-xl p-8 text-center"><div class="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-award h-8 w-8 text-teal-600"><circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div><h3 class="text-2xl font-bold mb-2">120+</h3><p class="text-gray-600">Total Certifications</p></div><div class="bg-gray-50 rounded-xl p-8 text-center"><div class="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock h-8 w-8 text-teal-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div><h3 class="text-2xl font-bold mb-2">24/7</h3><p class="text-gray-600">Expert Support</p></div></div><div class="mt-12 text-center"><button class="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button></div></div>
           
-          <Button className="bg-teal-600 hover:bg-teal-700 mt-8">
-            View Certification
-          </Button>
+          
         </div>
       </section>
 
@@ -313,7 +320,7 @@ export default function Home() {
           <div className="text-center mb-12">
             <h2 className="text-3xl font-bold mb-4">Our Services</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Comprehensive data and AI solutions tailored to your enterprise needs
+              Seek More from Your Data with our comprehensive solutions that streamline collection, processing, and analysis across your entire infrastructure
             </p>
           </div>
           
@@ -323,12 +330,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mb-4">
                   <Database className="w-6 h-6 text-teal-600" />
                 </div>
-                <CardTitle>Data Pipeline Creation</CardTitle>
+                <CardTitle>Data Stream Processing</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Build robust, scalable data pipelines that seamlessly integrate with your existing infrastructure 
-                  and ensure reliable data flow across your organization.
+                  Route, filter, and transform data in motion with advanced stream processing capabilities powered by Cribl Stream.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -338,12 +344,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
                   <Zap className="w-6 h-6 text-blue-600" />
                 </div>
-                <CardTitle>Design Validation</CardTitle>
+                <CardTitle>Storage Solutions</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Validate your data architecture and AI models with comprehensive testing frameworks 
-                  to ensure optimal performance and reliability.
+                  End-to-end implementation and optimization of your Snowflake data cloud, from architecture to automation
                 </CardDescription>
               </CardContent>
             </Card>
@@ -353,12 +358,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
                   <TrendingUp className="w-6 h-6 text-green-600" />
                 </div>
-                <CardTitle>Predictive Analytics</CardTitle>
+                <CardTitle>Observability Pipeline</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Leverage advanced machine learning algorithms to predict trends, identify opportunities, 
-                  and make data-driven decisions for your business.
+                  Reduce costs and improve data quality with intelligent observability pipelines that process and route machine data at scale.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -368,12 +372,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
                   <Shield className="w-6 h-6 text-purple-600" />
                 </div>
-                <CardTitle>Data Integration</CardTitle>
+                <CardTitle>Edge Data Collection</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Seamlessly integrate data from multiple sources and formats to create a unified, 
-                  comprehensive view of your business operations.
+                  Collect and process data at the edge with Cribl Edge, reducing latency and bandwidth costs while ensuring data quality.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -383,12 +386,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
                   <Globe className="w-6 h-6 text-orange-600" />
                 </div>
-                <CardTitle>Scada & Controls</CardTitle>
+                <CardTitle>Security & Compliance</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  Implement advanced SCADA systems and industrial controls for real-time monitoring 
-                  and automated decision-making in industrial environments.
+                  Implement robust security controls and maintain compliance with industry regulations while managing sensitive data.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -398,12 +400,11 @@ export default function Home() {
                 <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
                   <CheckCircle className="w-6 h-6 text-red-600" />
                 </div>
-                <CardTitle>Project Services</CardTitle>
+                <CardTitle>Managed Services</CardTitle>
               </CardHeader>
               <CardContent>
                 <CardDescription>
-                  End-to-end project management for complex data initiatives, ensuring timely delivery 
-                  and successful implementation of your data strategy.
+                  24/7 monitoring, maintenance, and optimization of your data infrastructure to ensure peak performance and reliability.
                 </CardDescription>
               </CardContent>
             </Card>
@@ -421,30 +422,27 @@ export default function Home() {
               />
             </div>
             <div>
-              <h3 className="text-3xl font-bold mb-6">Why Choose Softwairs.ai</h3>
+              <h3 className="text-3xl font-bold mb-6">Why Choose Seekvens.ai</h3>
               
               <div className="space-y-4">
                 <div>
                   <h4 className="font-semibold text-lg mb-2">Technical Excellence</h4>
                   <p className="text-gray-600">
-                    Our team of certified experts brings deep technical knowledge and proven experience 
-                    in enterprise data solutions and AI implementation.
+                    Expert team with deep expertise in data infrastructure, stream processing, and cloud technologies.
                   </p>
                 </div>
                 
                 <div>
                   <h4 className="font-semibold text-lg mb-2">End-to-End Solutions</h4>
                   <p className="text-gray-600">
-                    From initial consultation to deployment and ongoing support, we provide comprehensive 
-                    services that cover every aspect of your data journey.
+                    Comprehensive services from initial assessment to ongoing optimization and support.
                   </p>
                 </div>
                 
                 <div>
                   <h4 className="font-semibold text-lg mb-2">Proven Methodology</h4>
                   <p className="text-gray-600">
-                    Our battle-tested methodologies ensure successful project delivery while minimizing 
-                    risks and maximizing return on investment.
+                    Systematic approach ensuring successful implementation and continuous improvement of your data infrastructure.
                   </p>
                 </div>
               </div>
@@ -454,45 +452,9 @@ export default function Home() {
       </section>
       <section className="py-16 px-6">
         <div className="container mx-auto text-center">
-          <h2 className="text-3xl font-bold mb-12">Global Presence</h2>
+          <section id="about" class="py-20 bg-gray-50"><div class="container mx-auto px-6"><h2 class="text-4xl font-bold text-center mb-16">Global Presence</h2><div class="grid md:grid-cols-3 gap-8"><div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"><div class="p-8"><div class="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-globe h-16 w-16 text-teal-600"><circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg></div><h3 class="text-xl font-bold mb-4">Prosper, Texas</h3><p class="text-gray-600 mb-4">Global Headquarters</p><ul class="space-y-3"><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Strategic proximity to major tech hubs and enterprise clients in North America</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Central location for coordinating global operations and client services</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Access to rich talent pool from Texas's growing tech ecosystem</span></li></ul></div></div><div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"><div class="p-8"><div class="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-users-round h-16 w-16 text-teal-600"><path d="M18 21a8 8 0 0 0-16 0"></path><circle cx="10" cy="8" r="5"></circle><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path></svg></div><h3 class="text-xl font-bold mb-4">Bangalore</h3><p class="text-gray-600 mb-4">Technical Excellence</p><ul class="space-y-3"><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Premier talent hub for AI and machine learning expertise</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Home to our advanced R&amp;D center for data processing innovations</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Strategic partnerships with leading tech institutions</span></li></ul></div></div><div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"><div class="p-8"><div class="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock3 h-16 w-16 text-teal-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg></div><h3 class="text-xl font-bold mb-4">Hyderabad</h3><p class="text-gray-600 mb-4">Operational Excellence</p><ul class="space-y-3"><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>24/7 operational coverage ensuring continuous support for global clients</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Rich ecosystem of tech talent specializing in data engineering</span></li><li class="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Specialized team for complex data integration solutions</span></li></ul></div></div></div></div></section>
           
-          <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
-            <div className="text-center">
-              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8 text-blue-600" />
-              </div>
-              <h4 className="font-semibold text-xl mb-2">Middle East</h4>
-              <p className="text-gray-600">
-                Riyadh, Saudi Arabia<br />
-                Dubai, UAE<br />
-                Doha, Qatar
-              </p>
-            </div>
             
-            <div className="text-center">
-              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8 text-green-600" />
-              </div>
-              <h4 className="font-semibold text-xl mb-2">North America</h4>
-              <p className="text-gray-600">
-                New York, USA<br />
-                Toronto, Canada<br />
-                San Francisco, USA
-              </p>
-            </div>
-            
-            <div className="text-center">
-              <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
-                <Globe className="w-8 h-8 text-purple-600" />
-              </div>
-              <h4 className="font-semibold text-xl mb-2">Asia-Pacific</h4>
-              <p className="text-gray-600">
-                Singapore<br />
-                Mumbai, India<br />
-                Sydney, Australia
-              </p>
-            </div>
-          </div>
         </div>
       </section>
        <section className="py-20 px-6 bg-gray-900 text-white mb-10">
@@ -501,47 +463,15 @@ export default function Home() {
             Ready to Optimize Your Data Infrastructure?
           </h2>
           <p className="text-xl mb-8 opacity-90">
-            Transform your business with our comprehensive data and AI solutions. 
-            Let's discuss how we can help you unlock the full potential of your data assets.
+            Partner with Seekvens.ai for expert implementation and managed services that maximize the value of your data investments.
           </p>
-          <Button size="lg" className="bg-teal-600 hover:bg-teal-500 text-white px-8 py-3">
-            Schedule Consultation
-          </Button>
+          <a href="mailto:sales@seekvens.ai" class="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
+          <button class="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right ml-2 h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
         </div>
       </section>
 
-      <ContactForm/>
-
-
-      {/* Stats */}
-      <div className="flex flex-wrap justify-center items-center gap-8 md:gap-16 mb-16 px-4">
-        <div className="text-center">
-          <h3 className="text-3xl font-bold">16</h3>
-          <p className="text-sm">Years<br />Proven Track Record</p>
-        </div>
-        <div className="h-12 w-px bg-gray-300 hidden md:block"></div>
-        <div className="text-center">
-          <h3 className="text-3xl font-bold">98%</h3>
-          <p className="text-sm">Customer Retention</p>
-        </div>
-        <div className="h-12 w-px bg-gray-300 hidden md:block"></div>
-        <div className="text-center">
-          <h3 className="text-3xl font-bold">500+</h3>
-          <p className="text-sm">Projects<br />We Have Completed</p>
-        </div>
-        <div className="h-12 w-px bg-gray-300 hidden md:block"></div>
-        <div className="flex items-center">
-          <Image src="/BSE-300x102.png" alt="BSE Logo" width={80} height={40} />
-        </div>
-        <div className="ml-4">
-            <Link
-              href="/contact-us"
-              className="inline-block bg-teal-500 text-white px-4 py-2 rounded text-sm md:text-base"
-            >
-              Get in touch
-            </Link>
-        </div>
-      </div>
+      
+      
 
       
       <div className="bg-gray-800 py-8 px-4 text-gray-300 relative">
