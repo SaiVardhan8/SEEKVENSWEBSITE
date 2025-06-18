@@ -1,4 +1,5 @@
 "use client"
+import { Button } from "@/components/ui/button";
 import React from 'react';
 import Head from 'next/head';
 import Image from 'next/image';
@@ -8,6 +9,8 @@ import { useState, useEffect } from 'react';
 import NavigationMenu from '@/components/NavigationMenu';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap } from "lucide-react";
 
 const SimpleImageSlider = () => {
   const images = [
@@ -93,134 +96,405 @@ export default function Home() {
         ogUrl="/"
         canonicalUrl="/"
       />
-      <Head>
-        <title>Edvenswa - Driven by Empathy. Powered by Passion</title>
-        <meta name="description" content="Edvenswa - Customer-first solutions across various industries" />
-        <link rel="icon" href="/public/img/edvenswa-logo.png" />
-        <link rel="shortcut icon" href="img/fav.png" />
-      </Head>
+ 
       <NavigationMenu />
-        
-      
-      {/* Hero Banner */}
-      <div className="relative w-full h-screen">
-        
-        <SimpleImageSlider />
-        {/* Overlay Image on top */}
-              
-      </div>
-      
-
-      {/* Tagline */}
- <div className="text-center py-10" style={{ marginTop: "-80px" }}>
-  <h1 className="text-4xl font-bold text-teal-500">
-    Driven by Empathy. Powered by Passion
-  </h1>
-</div>
-
-      {/* Mission Statement */}
-
-  <div className="bg-amber-50 rounded-lg mx-4 md:mx-20 p-8 mb-12  border-gray-300 ">
-  <div className="flex flex-col md:flex-row items-center md:items-stretch gap-6">
-   
-    {/* Text Section */}
-    <div className="md:w-1/2 text-gray-700 leading-relaxed h-full flex">
-      
-      <p >
-
-        <div className="text-xl font-semibold mb-4 self-center">
-        Edvenswa is a brand that embodies a customer-first philosophy, striving to understand customer
-        needs and tailor solutions accordingly by leveraging innovative approaches to solve business
-        challenges across the domains. Our mission is to forge lasting partnerships that empower our
-        clients to thrive in an ever-evolving landscape.
-</div>
-
-      
-<ul>
-          <li className="text-gray-800 font-medium">We empower professionals across various industries.</li>
-          <li className="text-gray-800 font-medium">We collaborate with startup founders and experts to leverage their skills for large enterprises.</li>
-          <li className="text-gray-800 font-medium">We support healthcare providers in delivering holistic services.</li>
-          <li className="text-gray-800 font-medium">We offer efficient procurement solutions to general contractors, and auto workshops.</li>
-          <li className="text-gray-800 font-medium">We enhance digital marketing campaigns by partnering with influencers for better outcomes.</li>
-        </ul>
-  
-</p>
-    
-
-
-
-        
-        
-    </div>
- 
-    {/* Image Section */}
-    <div className="md:w-1/2"> 
-      <img
-        src="/enterprise.jpg" // Replace with the correct path
-        alt="Business Collaboration"
-        className="w-full h-full rounded-md object-cover"
-      />
-    </div>
- 
-  </div>
-</div>
- 
-
-
-
-      {/* Services */}
-      { /* <div className="text-center px-4 md:px-16 mb-16">
-        <div className="space-y-4">
-          <p className="text-gray-800 font-medium">We empower professionals across various industries.</p>
-          <p className="text-gray-800 font-medium">We collaborate with startup founders and experts to leverage their skills for large enterprises.</p>
-          <p className="text-gray-800 font-medium">We support healthcare providers in delivering holistic services.</p>
-          <p className="text-gray-800 font-medium">We offer efficient procurement solutions to general contractors, and auto workshops.</p>
-          <p className="text-gray-800 font-medium">We enhance digital marketing campaigns by partnering with influencers for better outcomes.</p>
+        <section className="bg-teal-800 text-white py-20 ">
+        <div className="container ml-10   max-w-4xl">
+          <h1 className="text-5xl font-bold mb-6">
+            Unlock the Power of Your <br/>Enterprise Data
+          </h1>
+          <p className="text-xl mb-5">Seek More from Your Data with our expert integration services</p>
+          <p className="text-xl mb-8 opacity-90">
+           Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value. </p>
+          <Link  className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3" href="/contact-us" >
+            Get Started
+          </Link>
         </div>
-      </div>  */ }
+      </section>
+      <section className=" py-16 px-6">
+        <div className="container mx-auto max-w-6xl">
 
-      {/* About Us Business Areas Section */}
-      <section className="relative z-10 py-16 md:py-24 px-2 md:px-0 bg-gradient-to-br from-teal-50 via-white to-blue-50">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl md:text-5xl font-extrabold text-center mb-16 text-gray-800 animate-fade-in tracking-tight">Explore Our Business Verticals</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
-            {/* Edvenswa Tech */}
-            <a target='_blank' href="/tech" className="group bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center animate-fade-in hover:scale-105 hover:shadow-3xl transition-transform duration-300 border border-primary/10 relative overflow-hidden">
-              {/* <div className="absolute top-0 right-0 m-4 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
-                <svg width="64" height="64" fill="none" viewBox="0 0 24 24"><path d="M9 2v2m6-2v2m-9 4h12m-1 14H6a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2z" stroke="#0e7490" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
-              </div> */}
-              <div className="mb-6 z-10">
-                <img src="/rpa-concept-with-blurry-hand-touching-screen-min-3-1024x683.jpg" alt="Tech Division" className="w-36 h-36 object-cover rounded-full shadow-lg border-4 border-primary/20 group-hover:border-primary/40 transition-all duration-300" />
-              </div>
-              <h3 className="text-2xl font-bold mb-3 text-primary z-10">Information Technology</h3>
-              <p className="text-gray-700 text-base mb-2 z-10">Innovate with our Tech Division. We deliver transformative solutions and products, from AI to robust cloud infrastructure, empowering businesses and individuals to thrive in a digital world.</p>
-              <span className="mt-4 inline-block text-primary font-semibold group-hover:underline z-10">Explore Information Technology &rarr;</span>
-            </a>
-            {/* Edvenswa EPC */}
-            <a target='_blank' href="/epc" className="group bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center animate-fade-in hover:scale-105 hover:shadow-3xl transition-transform duration-300 border border-green-400/10 relative overflow-hidden" style={{ animationDelay: '0.1s' }}>
-              {/* <div className="absolute top-0 right-0 m-4 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
-                <svg width="64" height="64" fill="none" viewBox="0 0 24 24"><path d="M3 21v-4a2 2 0 0 1 2-2h3v-3a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v3h3a2 2 0 0 1 2 2v4" stroke="#22c55e" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
-              </div> */}
-              <div className="mb-6 z-10">
-                <img src="/istockphoto-170961882-612x612-1.jpg" alt="EPC Division" className="w-36 h-36 object-cover rounded-full shadow-lg border-4 border-green-400/20 group-hover:border-green-400/40 transition-all duration-300" />
-              </div>
-              <h3 className="text-2xl font-bold mb-3 text-green-700 z-10">EPC </h3>
-              <p className="text-gray-700 text-base mb-2 z-10">Experience our EPC. We deliver affordable, high-quality homes and real estate solutions in India, focusing on integrity, innovation, and efficiency for Tier-2 and Tier-3 cities.</p>
-              <span className="mt-4 inline-block text-green-700 font-semibold group-hover:underline z-10">Explore EPC &rarr;</span>
-            </a>
-            {/* Healthcare */}
-            <a  target='_blank' href="/healthcare" className="group bg-white/90 backdrop-blur-lg rounded-3xl shadow-2xl p-10 flex flex-col items-center text-center animate-fade-in hover:scale-105 hover:shadow-3xl transition-transform duration-300 border border-blue-400/10 relative overflow-hidden" style={{ animationDelay: '0.2s' }}>
-              {/* <div className="absolute top-0 right-0 m-4 opacity-10 group-hover:opacity-20 transition-opacity duration-300">
-                <svg width="64" height="64" fill="none" viewBox="0 0 24 24"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm0 4v8m0 4h.01" stroke="#2563eb" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"/></svg>
-              </div> */}
-              <div className="mb-6 z-10">
-                <img src="/20160813043340-Healthcare-1024x683.webp" alt="Healthcare Division" className="w-36 h-36 object-cover rounded-full shadow-lg border-4 border-blue-400/20 group-hover:border-blue-400/40 transition-all duration-300" />
-              </div>
-              <h3 className="text-2xl font-bold mb-3 text-blue-700 z-10">Holistic Healthcare</h3>
-              <p className="text-gray-700 text-base mb-2 z-10">Discover our Healthcare Division. We blend Ayurveda&apos;s traditional wisdom with modern technology, focusing on holistic, patient-centric care and integrating Ayurveda into mainstream healthcare.</p>
-              <span className="mt-4 inline-block text-blue-700 font-semibold group-hover:underline z-10">Explore Holistic Healthcare &rarr;</span>
-            </a>
+        
+       <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data,
+        <br/> Security, and AI through Observability</h2> 
+<h3 className="text-xl font-bold">Executive Summary </h3>
+As businesses advance their digital transformation, they grapple with surging data volumes, rising security risks, and increasing demands for AI-driven results. For IT teams, leaders, and executives, the challenge is to weave these elements into a cohesive strategy that delivers business value. This first of a three-part series examines how data observability and analytics create a foundation for integrating data, AI, and security, enabling a forward-thinking competency practice.
+
+Article 1: Bridging Data, AI, and Security through Observability
+With global data expected to hit 175 zettabytes by 2025 (IDC), ensuring data quality, security, and reliable AI performance is critical. A competency practice built on data observability and analytics offers a strategic solution to these challenges.
+
+The Intersection of Data, AI, and Security
+Data powers AI models that enhance customer insights, streamline operations, and improve decisions. However, poor data quality—such as incomplete or inconsistent data—can lead to faulty AI outputs, costing businesses an average of $12.9 million annually (Gartner, 2023). Security breaches that are not uncommon now a days underscore the dangers of unprotected data pipelines. Without proper oversight, vulnerabilities or biases in data pipelines can erode AI trust, risking operational and reputational damage. Aligning data, AI, and security is essential for trust and compliance.
+
+The Power of Data Observability and Analytics
+Data observability ensures comprehensive visibility into data pipelines, tracking freshness, volume, schema, lineage, and distribution. Unlike traditional monitoring, which focuses on system performance, observability safeguards data integrity and security. Analytics transforms raw data into actionable insights, enabling anomaly detection, AI optimization, and compliance.
+
+From Complexity to Cohesion
+A competency practice built on observability and analytics delivers:
+
+Data Quality: Ensures accurate, consistent data for reliable AI outcomes, avoiding costly errors like flawed retail demand forecasts.
+Security: Analytics detects unauthorized access or anomalies, minimizing breach risks.
+Governance: Observability provides audit trails, and analytics supports compliance reporting.
+Establishing the Competency Practice
+This practice unites data, AI, and security by fostering IT collaboration and leveraging observability and analytics for tangible results. IT professionals must master pipeline monitoring tools, while leaders define governance frameworks aligned with business goals like cost savings and customer trust. Platforms like Cribl enable this practice with tools like Cribl Stream for real-time data processing, Cribl Edge for edge observability, and Cribl Search for efficient analytics, reducing costs and complexity.
+
+Conclusion
+Data observability and analytics form the cornerstone of a competency practice that aligns data, AI, and security, fostering trust and innovation. Part 2 will dive into operationalizing this practice by securing AI-driven pipelines with observability and analytics.
+</div>
+      </section>
+      
+    <section className="py-16 px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <Button className="bg-teal-100 text-teal-800 mb-4">KSA Conference 2024</Button>
+              <h3 className="text-3xl font-bold mb-4">KSA Conference 2024 - Thank You for Joining Us</h3>
+              <p className="text-gray-600 mb-6">
+                We had an incredible time at the KSA Conference 2024, connecting with industry leaders 
+                and showcasing our latest AI and data solutions. Thank you to everyone who visited our booth 
+                and engaged with our team.
+              </p>
+              <Button className="bg-teal-600 hover:bg-teal-700">
+                View Conference Highlights
+              </Button>
+            </div>
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                alt="Conference attendees at KSA Conference 2024" 
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
           </div>
+        </div>
+      </section>
+     
+      
+
+
+
+      
+ 
+
+
+
+      <section className="py-16 px-6 bg-gray-50">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1518877593221-1f28583780b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                alt="AI technology visualization" 
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+            <div>
+              <div className="bg-blue-100 text-blue-800 mb-4">AI Insights</div>
+              <h3 className="text-3xl font-bold mb-4">Join us at C3AI AI Trap</h3>
+              <p className="text-gray-600 mb-6">
+                Discover the latest in AI technology and enterprise solutions at our exclusive C3AI AI Trap event. 
+                Network with industry experts and learn about cutting-edge artificial intelligence applications.
+              </p>
+              <Button className="bg-blue-600 hover:bg-blue-700">
+                Register Now
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="py-16 px-6 bg-teal-700 text-white">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div>
+              <div className="bg-teal-500 text-white mb-4">Executive Summit</div>
+              <h3 className="text-3xl font-bold mb-4">CxO Conference 2024</h3>
+              <p className="opacity-90 mb-6">
+                Join C-level executives and industry leaders at our annual CxO Conference. 
+                Explore strategic insights, digital transformation trends, and the future of enterprise technology.
+              </p>
+              <Button className="bg-white text-teal-700 hover:bg-gray-100">
+                Learn More
+              </Button>
+            </div>
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                alt="CxO Conference attendees" 
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="py-16 px-6">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                alt="LEAP Program team collaboration" 
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+            <div>
+              <div className="bg-green-100 text-green-800 mb-4">LEAP Program</div>
+              <h3 className="text-3xl font-bold mb-4">LEAP Program</h3>
+              <p className="text-gray-600 mb-6">
+                Accelerate your digital transformation journey with our comprehensive LEAP Program. 
+                Designed for enterprises ready to embrace AI and advanced analytics solutions.
+              </p>
+              <Button className="bg-green-600 hover:bg-green-700">
+                Apply Now
+              </Button>
+            </div>
+          </div>
+        </div>
+      </section>
+ <section className="py-16 px-6 bg-gray-50">
+        <div className="container mx-auto text-center">
+          <h2 className="text-3xl font-bold mb-4">Certified Gold Enterprise</h2>
+          <p className="text-gray-600 mb-12 max-w-3xl mx-auto">
+            Recognized as a Certified Gold Enterprise partner, we deliver world-class solutions 
+            with proven expertise in enterprise data management and AI implementation.
+          </p>
+          
+          <div className="grid md:grid-cols-4 gap-8 max-w-4xl mx-auto">
+            <div className="text-center">
+              <div className="w-16 h-16 bg-teal-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Users className="w-8 h-8 text-teal-600" />
+              </div>
+              <h4 className="font-semibold text-2xl">500+</h4>
+              <p className="text-gray-600">Clients Served</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Database className="w-8 h-8 text-blue-600" />
+              </div>
+              <h4 className="font-semibold text-2xl">1M+</h4>
+              <p className="text-gray-600">Data Points Processed</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <TrendingUp className="w-8 h-8 text-green-600" />
+              </div>
+              <h4 className="font-semibold text-2xl">99%</h4>
+              <p className="text-gray-600">Uptime Guarantee</p>
+            </div>
+            <div className="text-center">
+              <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Shield className="w-8 h-8 text-purple-600" />
+              </div>
+              <h4 className="font-semibold text-2xl">24/7</h4>
+              <p className="text-gray-600">Support Available</p>
+            </div>
+          </div>
+          
+          <Button className="bg-teal-600 hover:bg-teal-700 mt-8">
+            View Certification
+          </Button>
+        </div>
+      </section>
+
+      {/* Our Services Section */}
+      <section className="py-16 px-6">
+        <div className="container mx-auto">
+          <div className="text-center mb-12">
+            <h2 className="text-3xl font-bold mb-4">Our Services</h2>
+            <p className="text-gray-600 max-w-2xl mx-auto">
+              Comprehensive data and AI solutions tailored to your enterprise needs
+            </p>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mb-4">
+                  <Database className="w-6 h-6 text-teal-600" />
+                </div>
+                <CardTitle>Data Pipeline Creation</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Build robust, scalable data pipelines that seamlessly integrate with your existing infrastructure 
+                  and ensure reliable data flow across your organization.
+                </CardDescription>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
+                  <Zap className="w-6 h-6 text-blue-600" />
+                </div>
+                <CardTitle>Design Validation</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Validate your data architecture and AI models with comprehensive testing frameworks 
+                  to ensure optimal performance and reliability.
+                </CardDescription>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
+                  <TrendingUp className="w-6 h-6 text-green-600" />
+                </div>
+                <CardTitle>Predictive Analytics</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Leverage advanced machine learning algorithms to predict trends, identify opportunities, 
+                  and make data-driven decisions for your business.
+                </CardDescription>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
+                  <Shield className="w-6 h-6 text-purple-600" />
+                </div>
+                <CardTitle>Data Integration</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Seamlessly integrate data from multiple sources and formats to create a unified, 
+                  comprehensive view of your business operations.
+                </CardDescription>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-orange-100 rounded-lg flex items-center justify-center mb-4">
+                  <Globe className="w-6 h-6 text-orange-600" />
+                </div>
+                <CardTitle>Scada & Controls</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  Implement advanced SCADA systems and industrial controls for real-time monitoring 
+                  and automated decision-making in industrial environments.
+                </CardDescription>
+              </CardContent>
+            </Card>
+            
+            <Card>
+              <CardHeader>
+                <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                  <CheckCircle className="w-6 h-6 text-red-600" />
+                </div>
+                <CardTitle>Project Services</CardTitle>
+              </CardHeader>
+              <CardContent>
+                <CardDescription>
+                  End-to-end project management for complex data initiatives, ensuring timely delivery 
+                  and successful implementation of your data strategy.
+                </CardDescription>
+              </CardContent>
+            </Card>
+          </div>
+        </div>
+      </section>
+<section className="py-16 px-6 bg-gray-50">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <img 
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                alt="Why choose Softwairs team meeting" 
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+            <div>
+              <h3 className="text-3xl font-bold mb-6">Why Choose Softwairs.ai</h3>
+              
+              <div className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">Technical Excellence</h4>
+                  <p className="text-gray-600">
+                    Our team of certified experts brings deep technical knowledge and proven experience 
+                    in enterprise data solutions and AI implementation.
+                  </p>
+                </div>
+                
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">End-to-End Solutions</h4>
+                  <p className="text-gray-600">
+                    From initial consultation to deployment and ongoing support, we provide comprehensive 
+                    services that cover every aspect of your data journey.
+                  </p>
+                </div>
+                
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">Proven Methodology</h4>
+                  <p className="text-gray-600">
+                    Our battle-tested methodologies ensure successful project delivery while minimizing 
+                    risks and maximizing return on investment.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section className="py-16 px-6">
+        <div className="container mx-auto text-center">
+          <h2 className="text-3xl font-bold mb-12">Global Presence</h2>
+          
+          <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+            <div className="text-center">
+              <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Globe className="w-8 h-8 text-blue-600" />
+              </div>
+              <h4 className="font-semibold text-xl mb-2">Middle East</h4>
+              <p className="text-gray-600">
+                Riyadh, Saudi Arabia<br />
+                Dubai, UAE<br />
+                Doha, Qatar
+              </p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Globe className="w-8 h-8 text-green-600" />
+              </div>
+              <h4 className="font-semibold text-xl mb-2">North America</h4>
+              <p className="text-gray-600">
+                New York, USA<br />
+                Toronto, Canada<br />
+                San Francisco, USA
+              </p>
+            </div>
+            
+            <div className="text-center">
+              <div className="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mx-auto mb-4">
+                <Globe className="w-8 h-8 text-purple-600" />
+              </div>
+              <h4 className="font-semibold text-xl mb-2">Asia-Pacific</h4>
+              <p className="text-gray-600">
+                Singapore<br />
+                Mumbai, India<br />
+                Sydney, Australia
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+       <section className="py-20 px-6 bg-gray-900 text-white mb-10">
+        <div className="container mx-auto text-center max-w-4xl">
+          <h2 className="text-4xl font-bold mb-6">
+            Ready to Optimize Your Data Infrastructure?
+          </h2>
+          <p className="text-xl mb-8 opacity-90">
+            Transform your business with our comprehensive data and AI solutions. 
+            Let's discuss how we can help you unlock the full potential of your data assets.
+          </p>
+          <Button size="lg" className="bg-teal-600 hover:bg-teal-500 text-white px-8 py-3">
+            Schedule Consultation
+          </Button>
         </div>
       </section>
 
@@ -257,44 +531,7 @@ export default function Home() {
         </div>
       </div>
 
-      {/* Subscription */}
-      {/* <div className="bg-gray-800 text-white py-12 px-4">
-        <div className="container mx-auto flex flex-col md:flex-row gap-8 justify-between">
-          <div className="md:w-1/2">
-            <div className="max-w-md">
-              <div className="mb-4">
-                <input 
-                  type="email" 
-                  placeholder="Unlock Exclusive Updates. Subscribe Now" 
-                  className="w-full px-4 py-2 bg-gray-700 rounded"
-                />
-              </div>
-              <div className="flex items-start gap-2 mb-4">
-                <input type="checkbox" id="privacyConsent" className="mt-1" />
-                <label htmlFor="privacyConsent" className="text-sm">
-                  I agree to the Privacy Policy and give my permission to process my personal data for the purposes specified in the Privacy Policy
-                </label>
-              </div>
-              <button className="bg-teal-500 text-white px-4 py-2 rounded hover:bg-teal-600">
-                Send
-              </button>
-            </div>
-          </div>
-          <div className="md:w-1/4 flex justify-center">
-            <Image src="/MicrosoftTeams-image-8-150x150.png" alt="Certification Logo" width={120} height={120} />
-          </div>
-          <div className="md:w-1/4 text-center md:text-left">
-            <div className="text-sm">
-              <p>11205 Alpharetta Hwy,</p>
-              <p>STE #D, Roswell, GA</p>
-              <p>30076, USA</p>
-              <p>T: 1-877-253-3484</p>
-              <p>E: info@edvenswa.com</p>
-            </div>
-          </div>
-        </div>
-      </div> */}
-
+      
       <div className="bg-gray-800 py-8 px-4 text-gray-300 relative">
         <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
           <div className="flex items-center gap-6">

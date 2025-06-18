@@ -67,8 +67,15 @@ export default function NavigationMenu() {
           <div className="logo z-10">
             <Link href="/">
               <div className="logo-container relative transform transition-transform duration-300 hover:scale-105">
+                 <Image
+                  src="/SeekVens_logo.png"
+                  alt="Edvenswa Logo"
+                  width={60}
+                  height={15}
+                  className="rounded-md hover:shadow-lg transition-shadow duration-300"
+                />
                 <Image
-                  src="/edvenswa-logo-150x150.png"
+                  src="/seekvens-logo.png"
                   alt="Edvenswa Logo"
                   width={60}
                   height={15}
@@ -105,18 +112,19 @@ export default function NavigationMenu() {
                 </div>
               </div>
 
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About Us</Link></li>
-              <li><Link href="/Careers" className="text-gray-600 hover:text-blue-500">Careers</Link></li>
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500">Contact Us</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500">Blogs</Link></li>
-              <li><Link href="/JobPostings" className="text-gray-600 hover:text-blue-500">Jobs</Link></li>
+              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500">Vision</Link></li>
+             
+              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500">Mission</Link></li>
+              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500">Services</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About</Link></li>
+               <li><Link href="/Test" className="text-gray-600 hover:text-blue-500">Contact</Link></li>
 
               {/* Investors Menu with hover effect */}
-              <div className="relative mb-1 group"> {/* Added 'group' class */}
+              {/* /*<div className="relative mb-1 group"> 
                 <Link href="/Investors" className="text-gray-600 hover:text-blue-500 pb-5">
                   Investors
                 </Link>
-                {/* Added 'opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300' */}
+               
                 <div className="absolute top-full left-0 mt-1 w-64 bg-white shadow-lg rounded-md border z-50 opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300">
                   <div className="py-2">
                     {submenuItems.map((item, index) => (
@@ -130,7 +138,8 @@ export default function NavigationMenu() {
                     ))}
                   </div>
                 </div>
-              </div>
+              </div>*/ }
+              
 
             </ul>
           </nav>
@@ -180,11 +189,11 @@ export default function NavigationMenu() {
                 </div>
               </li>
 
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>About Us</Link></li>
-              <li><Link href="/Careers" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Careers</Link></li>
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact Us</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Blogs</Link></li>
-              <li><Link href="/JobPostings" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Jobs</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
+              <li><Link href="/Careers" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
+              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Services</Link></li>
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>About</Link></li>
+              <li><Link href="/JobPostings" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
 
               {/* Mobile Investors Submenu */}
               <li>
