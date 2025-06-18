@@ -84,9 +84,7 @@ export default function AboutUs() {
           </div>
         </div>
       </section>
-            <div className='px-4'>
-                <ContactForm />
-            </div>
+           
                 <Footer />
         </section>
     );
