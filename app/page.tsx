@@ -172,7 +172,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1605810230434-7631ac76ec81?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                src="/rsa_2025.avif" 
                 alt="Conference attendees at KSA Conference 2024" 
                 className="rounded-lg shadow-lg w-full"
               />
@@ -180,22 +180,14 @@ export default function Home() {
           </div>
         </div>
       </section>
-     
-      
-
-
-
-      
- 
-
-
+    
 
       <section className="py-16 px-6 bg-gray-50">
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1518877593221-1f28583780b4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                src="/joinus_pitstop.avif" 
                 alt="AI technology visualization" 
                 className="rounded-lg shadow-lg w-full"
               />
@@ -251,7 +243,7 @@ export default function Home() {
             </div>
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                src="/cribl_conference2025.avif" 
                 alt="CxO Conference attendees" 
                 className="rounded-lg shadow-lg w-full"
               />
@@ -264,7 +256,7 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img 
-                src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80" 
+                src="leap.avif" 
                 alt="LEAP Program team collaboration" 
                 className="rounded-lg shadow-lg w-full"
               />
@@ -519,7 +511,7 @@ export default function Home() {
         </div>
 
         <div className="container mx-auto mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
-          <p>&copy; 2007-2025 Edvenswa All rights reserved</p>
+          <p>&copy; 2007-2025 Seekvens All rights reserved</p>
           <div className="flex items-center space-x-4">
             <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
             <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
@@ -535,20 +527,7 @@ export default function Home() {
       </button> */}
       </div>
 
-      {/* Footer */}
-      <footer className="bg-gray-800 text-white py-4 border-t border-gray-700">
-        <div className="container mx-auto px-4">
-          <div className="flex flex-col md:flex-row justify-between items-center text-sm">
-            <div>
-              <p>© 2007-2025 Edvenswa All rights reserved</p>
-            </div>
-            <div className="flex gap-4 mt-2 md:mt-0">
-              <Link href="/terms" className="text-gray-300 hover:text-white">Terms & Conditions</Link>
-              <Link href="/privacypolicy" className="text-gray-300 hover:text-white">Privacy Policy</Link>
-            </div>
-          </div>
-        </div>
-      </footer>
+      
 
       {/* Back to top button */}
       <button 
