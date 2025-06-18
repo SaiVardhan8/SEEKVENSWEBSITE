@@ -35,10 +35,10 @@ export default function Footer() {
             <div>
               <h4 className="font-semibold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400">
-                <li>About Us</li>
-                <li>Careers</li>
-                <li>Contact</li>
-                <li>Blog</li>
+                <li><a href="/about-us">About Us</a></li>
+                <li><a href="/Careers">Careers</a></li>
+                <li><a href="/contact-us">Contact</a></li>
+                <li><a href="/blog">Blog</a></li>
               </ul>
             </div>
             
@@ -52,9 +52,13 @@ export default function Footer() {
             </div>
           </div>
           
-          <div className="border-t border-gray-700 mt-8 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 Softwairs.ai. All rights reserved.</p>
+          <div className="container mx-auto mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
+          <p>&copy; 2007-2025 Seekvens All rights reserved</p>
+          <div className="flex items-center space-x-4">
+            <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
+            <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
           </div>
+        </div>
         </div>
       </footer>
           
