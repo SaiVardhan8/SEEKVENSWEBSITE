@@ -102,26 +102,7 @@ export default function NavigationMenu() {
                <li><Link href="/Test" className="text-gray-600 hover:text-blue-500">Contact</Link></li>
 
 
-              {/* Investors Menu with hover effect */}
-              {/* /*<div className="relative mb-1 group"> 
-                <Link href="/Investors" className="text-gray-600 hover:text-blue-500 pb-5">
-                  Investors
-                </Link>
-               
-                <div className="absolute top-full left-0 mt-1 w-64 bg-white shadow-lg rounded-md border z-50 opacity-0 group-hover:opacity-100 group-hover:visible invisible transition-opacity duration-300">
-                  <div className="py-2">
-                    {submenuItems.map((item, index) => (
-                      <Link
-                        key={index}
-                        href={item.href}
-                        className="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors"
-                      >
-                        {item.name}
-                      </Link>
-                    ))}
-                  </div>
-                </div>
-              </div>*/ }
+              
               
 
             </ul>
@@ -149,33 +130,8 @@ export default function NavigationMenu() {
               <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Blog</Link></li>
               <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
 
-              {/* Mobile Investors Submenu */}
-              <li>
-                <div className="border-t border-gray-200 pt-2 mt-2">
-                  <button
-                    onClick={() => setMobileSubmenuOpen(!mobileSubmenuOpen)}
-                    className="flex items-center justify-between w-full py-2 text-gray-600 hover:text-blue-500 transition-colors"
-                  >
-                    <span>Investors</span>
-                    {mobileSubmenuOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
-                  </button>
-
-                  {mobileSubmenuOpen && (
-                    <div className="mt-2 ml-4 space-y-1 border-l-2 border-blue-100 pl-4">
-                      {submenuItems.map((item, index) => (
-                        <Link
-                          key={index}
-                          href={item.href}
-                          className="block py-2 text-sm text-gray-600 hover:text-blue-500 transition-colors"
-                          onClick={toggleMobileMenu}
-                        >
-                          {item.name}
-                        </Link>
-                      ))}
-                    </div>
-                  )}
-                </div>
-              </li>
+          
+             
             </ul>
           </div>
         )}
