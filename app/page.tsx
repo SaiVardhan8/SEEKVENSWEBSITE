@@ -98,19 +98,49 @@ export default function Home() {
       />
  
       <NavigationMenu />
-        <section className="bg-teal-600 text-white py-20 px-6">
-        <div className="container mx-auto text-center max-w-4xl">
+        <section className="bg-teal-800 text-white py-20 ">
+        <div className="container ml-10   max-w-4xl">
           <h1 className="text-5xl font-bold mb-6">
-            Unlock the Power of Your Enterprise Data
+            Unlock the Power of Your <br/>Enterprise Data
           </h1>
+          <p className="text-xl mb-5">Seek More from Your Data with our expert integration services</p>
           <p className="text-xl mb-8 opacity-90">
-            Build smart AI solutions that transform your business with our comprehensive data services. 
-            From data collection to AI model deployment, we help you harness the full potential of your data assets.
-          </p>
-          <Button size="lg" className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3">
+           Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value. </p>
+          <Link  className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3" href="/contact-us" >
             Get Started
-          </Button>
+          </Link>
         </div>
+      </section>
+      <section className=" py-16 px-6">
+        <div className="container mx-auto max-w-6xl">
+
+        
+       <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data,
+        <br/> Security, and AI through Observability</h2> 
+<h3 className="text-xl font-bold">Executive Summary </h3>
+As businesses advance their digital transformation, they grapple with surging data volumes, rising security risks, and increasing demands for AI-driven results. For IT teams, leaders, and executives, the challenge is to weave these elements into a cohesive strategy that delivers business value. This first of a three-part series examines how data observability and analytics create a foundation for integrating data, AI, and security, enabling a forward-thinking competency practice.
+
+Article 1: Bridging Data, AI, and Security through Observability
+With global data expected to hit 175 zettabytes by 2025 (IDC), ensuring data quality, security, and reliable AI performance is critical. A competency practice built on data observability and analytics offers a strategic solution to these challenges.
+
+The Intersection of Data, AI, and Security
+Data powers AI models that enhance customer insights, streamline operations, and improve decisions. However, poor data quality—such as incomplete or inconsistent data—can lead to faulty AI outputs, costing businesses an average of $12.9 million annually (Gartner, 2023). Security breaches that are not uncommon now a days underscore the dangers of unprotected data pipelines. Without proper oversight, vulnerabilities or biases in data pipelines can erode AI trust, risking operational and reputational damage. Aligning data, AI, and security is essential for trust and compliance.
+
+The Power of Data Observability and Analytics
+Data observability ensures comprehensive visibility into data pipelines, tracking freshness, volume, schema, lineage, and distribution. Unlike traditional monitoring, which focuses on system performance, observability safeguards data integrity and security. Analytics transforms raw data into actionable insights, enabling anomaly detection, AI optimization, and compliance.
+
+From Complexity to Cohesion
+A competency practice built on observability and analytics delivers:
+
+Data Quality: Ensures accurate, consistent data for reliable AI outcomes, avoiding costly errors like flawed retail demand forecasts.
+Security: Analytics detects unauthorized access or anomalies, minimizing breach risks.
+Governance: Observability provides audit trails, and analytics supports compliance reporting.
+Establishing the Competency Practice
+This practice unites data, AI, and security by fostering IT collaboration and leveraging observability and analytics for tangible results. IT professionals must master pipeline monitoring tools, while leaders define governance frameworks aligned with business goals like cost savings and customer trust. Platforms like Cribl enable this practice with tools like Cribl Stream for real-time data processing, Cribl Edge for edge observability, and Cribl Search for efficient analytics, reducing costs and complexity.
+
+Conclusion
+Data observability and analytics form the cornerstone of a competency practice that aligns data, AI, and security, fostering trust and innovation. Part 2 will dive into operationalizing this practice by securing AI-driven pipelines with observability and analytics.
+</div>
       </section>
       
     <section className="py-16 px-6">

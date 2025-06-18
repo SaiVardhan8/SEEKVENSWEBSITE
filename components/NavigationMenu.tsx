@@ -112,11 +112,11 @@ export default function NavigationMenu() {
                 </div>
               </div>
 
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">Vision</Link></li>
+              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500">Vision</Link></li>
              
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500">Mission</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500">Services</Link></li>
-              <li><Link href="/JobPostings" className="text-gray-600 hover:text-blue-500">About</Link></li>
+              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500">Mission</Link></li>
+              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500">Services</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About</Link></li>
                <li><Link href="/Test" className="text-gray-600 hover:text-blue-500">Contact</Link></li>
 
               {/* Investors Menu with hover effect */}
