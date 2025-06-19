@@ -13,14 +13,11 @@ RUN npm install
 # Copy the rest of the application code to the working directory
 COPY . .
 
-# Copy the .env file to the container
-COPY .env .env
-
 # Build the application
 RUN npm run build
 
 # Expose the port the application runs on
-EXPOSE 9040
+EXPOSE 9050
 
-# Start the application
-CMD ["npm", "start"]
+# Start the application using the correct command
+CMD ["npx", "next", "start", "--port", "9050"]
