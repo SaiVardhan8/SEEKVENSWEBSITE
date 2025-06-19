@@ -29,11 +29,18 @@ const VisionPage = () => {
       />
       <div className="max-w-7xl mx-auto">
         {/* Header Widget */}
-        <div className="bg-white rounded-lg shadow-sm border p-8 mb-6">
-          <h1 className="text-4xl font-bold text-gray-900 text-center">
-            Our Vision
-          </h1>
-        </div>
+       
+        <div className="container mx-auto">
+          <div className="text-center mb-12">
+            <div className="text-center my-5 px-4">
+                    <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
+                        Our Vision
+                    </h2>
+                </div>
+              </div>
+            </div>
+
+            
 
         {/* Main Vision Widget */}
         <div className="bg-white rounded-lg shadow-sm border p-8 mb-6">
