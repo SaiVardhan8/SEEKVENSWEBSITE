@@ -10,17 +10,7 @@ export default function AboutUs() {
     return (
         <section>
             <NavigationMenu />
-            <PageMetadata 
-        title="About-us - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
-        ogUrl="/"
-        canonicalUrl="/"
-      />
-            <section className="h-screen flex flex-col items-center justify-center bg-white text-white text-3xl pb-20 px-4">
-               
-
-                <div className="w-full h-64 md:h-96 relative bg-gray-200">
+            <div className="w-full h-64 md:h-96 relative bg-gray-200">
         <Image 
           src="/about-us.jpg" 
           alt="Edvenswa Team in Office" 
@@ -29,9 +19,19 @@ export default function AboutUs() {
           priority
         />
       </div>
-       <div className="py-4 text-center w-full">
-                    <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
-                        <span className="bg-gray-200 px-4 py-2 text-gray-800 text-lg md:text-xl font-bold">ABOUT US</span>
+            <PageMetadata 
+        title="About-us - Edvenswa Enterprises Website"
+        description="Edvenswa Enterprises"
+        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        ogUrl="/"
+        canonicalUrl="/"
+      />
+            <section className="py-6 px-6">
+        <div className="container mx-auto">
+          <div className="text-center mb-12">
+            <div className="text-center my-2 px-4">
+                    <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
+                        ABOUT US
                     </h2>
                 </div>
 
@@ -40,8 +40,51 @@ export default function AboutUs() {
                         Driven by Empathy. Powered by Passion.
                     </h2>
                 </div>
+              </div>
+            </div>
+
             </section>
 
+            <section className="py-16 px-6 bg-gray-50">
+        <div className="container mx-auto max-w-6xl">
+          <div className="grid md:grid-cols-2 gap-12 items-center">
+            <div className="relative">
+              <img
+                src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2340&q=80"
+                alt="Why choose Softwairs team meeting"
+                className="rounded-lg shadow-lg w-full"
+              />
+            </div>
+            <div>
+              <h3 className="text-3xl font-bold mb-6">Why Choose Seekvens.ai</h3>
+
+              <div className="space-y-4">
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">Technical Excellence</h4>
+                  <p className="text-gray-600">
+                    Expert team with deep expertise in data infrastructure, stream processing, and cloud technologies.
+                  </p>
+                </div>
+
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">End-to-End Solutions</h4>
+                  <p className="text-gray-600">
+                    Comprehensive services from initial assessment to ongoing optimization and support.
+                  </p>
+                </div>
+
+                <div>
+                  <h4 className="font-semibold text-lg mb-2">Proven Methodology</h4>
+                  <p className="text-gray-600">
+                    Systematic approach ensuring successful implementation and continuous improvement of your data infrastructure.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      
             <section className="py-16 px-6">
         <div className="container mx-auto text-center">
           <h2 className="text-3xl font-bold mb-12">Global Presence</h2>
