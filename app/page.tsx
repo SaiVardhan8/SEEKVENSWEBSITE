@@ -99,8 +99,8 @@ export default function Home() {
       />
 
       <NavigationMenu />
-      <section className="bg-teal-800 text-white py-20 ">
-        <div className="container ml-10   max-w-4xl">
+      <section className="bg-teal-800 text-white py-20  ">
+        <div className="container mx-auto">
           <h1 className="text-5xl font-bold mb-6">
             Unlock the Power of Your <br />Enterprise Data
           </h1>
@@ -117,7 +117,7 @@ export default function Home() {
         </div>
       </section>
       <section className=" py-16 px-6">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto"  style={{ textAlign:"justify"}}>
 
 
           <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data,
@@ -160,7 +160,7 @@ export default function Home() {
       </section>
 
       <section className="py-16 px-6">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <Button className="bg-teal-100 text-teal-800 mb-4">RSA Conference 2025</Button>
@@ -188,7 +188,7 @@ export default function Home() {
 
 
       <section className="py-16 px-6 bg-gray-50">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img
@@ -210,8 +210,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-16 px-6 bg-teal-800 mb-20 text-white">
-        <div className="container  max-w-6xl">
+      <section className="py-2 px-6  mb-10 text-white">
+        <div className="container bg-teal-800 px-10 py-10  mx-auto rounded-xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
               <div className="inline-flex items-center bg-white/20 text-white rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-sparkles h-4 w-4 mr-2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg><span className="text-sm font-semibold">Major Event</span></div>
@@ -260,8 +260,8 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-16 px-2 mt-20 mb-20 bg-teal-800  text-white rounded-xl">
-        <div className="container mx-auto max-w-6xl">
+      <section className="py-2 px-2 mt-10 mb-10 text-white ">
+        <div className="container mx-auto bg-teal-800 px-10 py-10  mx-auto rounded-xl ">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img
@@ -354,7 +354,7 @@ export default function Home() {
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8  mx-auto">
             <Card>
               <CardHeader>
                 <div className="w-12 h-12 bg-teal-100 rounded-lg flex items-center justify-center mb-4">
@@ -442,7 +442,7 @@ export default function Home() {
         </div>
       </section>
       <section className="py-16 px-6 bg-gray-50">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img
