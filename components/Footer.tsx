@@ -47,8 +47,7 @@ export default function Footer() {
                 <li><a href="/Services">Services</a></li>
                 <li><a href="/events">Events</a></li>
                 <li><a href="/blog">Blog</a></li>
-                <li><a href="/about-us">About Us</a></li>
-                <li><a href="/contact-us">Contact</a></li>
+             
 
               </ul>
             </div>
