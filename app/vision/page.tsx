@@ -4,9 +4,20 @@ import NavigationMenu from '@/components/NavigationMenu';
 import Footer from '@/components/Footer';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
+import Image from 'next/image';
+
 const VisionPage = () => {
   return (<>
   <NavigationMenu />
+  <div className="w-full h-64 md:h-96 relative bg-gray-200">
+                    <Image
+                        src="/banners/vision_banner.jpg"
+                        alt="Edvenswa Team in Office"
+                        layout="fill"
+                        objectFit="cover"
+                        priority
+                    />
+                </div>
     <div className="min-h-screen bg-gray-50 p-6">
         
             <PageMetadata 

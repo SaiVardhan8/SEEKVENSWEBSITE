@@ -4,6 +4,7 @@ import React from 'react';
 import Head from 'next/head';
 import Image from 'next/image';
 import Link from 'next/link';
+import Footer from '@/components/Footer';
 import { FaLinkedin, FaTwitter, FaFacebook } from 'react-icons/fa';
 import { useState, useEffect } from 'react';
 import NavigationMenu from '@/components/NavigationMenu';
@@ -496,76 +497,6 @@ export default function Home() {
 
         </div>
       </section>
-      
-
-
-
-
-
-     <div className="bg-gray-800 py-8 px-4 text-gray-300 relative">
-        <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-          
-        
-
-          {/* <div className="flex items-center gap-6">
-            <a href="https://www.linkedin.com/company/edvenswa-tech-llc/" className="flex flex-col items-center text-gray-400 hover:text-white transition-colors duration-200 group" aria-label="LinkedIn">
-              <svg className="h-6 w-6 fill-current" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M16 8C17.6569 8 19 9.34315 19 11V20H16V11C16 10.4477 15.5523 10 15 10C14.4477 10 14 10.4477 14 11V20H11V11C11 9.34315 12.3431 8 14 8C14.6569 8 15.2813 8.21989 15.7778 8.61803L16 8ZM6 20H9V11H6V20ZM7.5 5C6.67157 5 6 5.67157 6 6.5C6 7.32843 6.67157 8 7.5 8C8.32843 8 9 7.32843 9 6.5C9 5.67157 8.32843 5 7.5 5Z" />
-              </svg>
-              <span className="text-xs mt-1 group-hover:text-white transition-colors duration-200">LinkedIn</span>
-            </a>
-            <a href="https://twitter.com/edvenswa" className="flex flex-col items-center text-gray-400 hover:text-white transition-colors duration-200 group" aria-label="Twitter">
-              <svg className="h-6 w-6 fill-current" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M18.244 2.25H21.5L14.288 10.513L22 21.75H14.712L9.244 14.5L3.756 21.75H0.5L8.009 13.24L1.314 2.25H8.381L13.155 8.293L18.244 2.25ZM15.372 20.25H17.433L7.009 3.75H4.792L15.372 20.25Z" />
-              </svg>
-              <span className="text-xs mt-1 group-hover:text-white transition-colors duration-200">Twitter</span>
-            </a>
-            <a href="https://m.facebook.com/edvenswa/" className="flex flex-col items-center text-gray-400 hover:text-white transition-colors duration-200 group" aria-label="Facebook">
-              <svg className="h-6 w-6 fill-current" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M12 2C6.47715 2 2 6.47715 2 12C2 17.5228 6.47715 22 12 22C17.5228 22 22 17.5228 22 12C22 6.47715 17.5228 2 12 2ZM14.075 10.45H12.21V9.135C12.21 8.685 12.445 8.445 12.875 8.445H14.135V6.155C13.915 6.135 13.065 6.075 12.195 6.075C10.415 6.075 9.175 7.155 9.175 9.075V10.45H8V13.265H9.175V20H12.21V13.265H14.075L14.355 10.45Z" />
-              </svg>
-              <span className="text-xs mt-1 group-hover:text-white transition-colors duration-200">Facebook</span>
-            </a>
-          </div> */}
-           <div className="flex items-center space-x-2 ">
-                          <div className="w-8 h-8 bg-teal-600 rounded flex items-center justify-center">
-                            <Image
-                                              src="/SeekVens_logo.png"
-                                              alt="SeekVens Logo"
-                                              width={50}
-                                              height={50}
-                                              className="rounded-md hover:shadow-lg transition-shadow duration-300"
-                                            />
-                          </div>
-                          <span className="font-semibold">Seekvens</span>
-                        </div>
-          
-       
-
-
-        <div className="container text-white mx-auto mt-1 pt-1  border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
-          <p>&copy; 2007-2025 Seekvens All rights reserved</p>
-          <div className="flex items-center space-x-4">
-            <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
-            <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
-          </div>
-        </div>
-        
-         </div>
-         <div className='container text-white mx-auto  pt-4   border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4'>
-           <p>  Seekvens.ai is an <span className='text-teal-400 font-bold'>Edvenswa</span> company</p> 
-          </div>
-
-        {/* Back to top button */}
-        {/* <button 
-        className="fixed bottom-6 right-6 bg-teal-500 text-white p-3 rounded-full shadow-lg hover:bg-teal-600"
-        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
-      >
-        <ArrowUp className="h-5 w-5" />
-      </button> */}
-      </div> 
-
-
 
       {/* Back to top button */}
       <button
@@ -577,6 +508,8 @@ export default function Home() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
         </svg>
       </button>
+       <Footer/>
     </div>
+   
   );
 }

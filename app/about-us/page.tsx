@@ -18,11 +18,7 @@ export default function AboutUs() {
         canonicalUrl="/"
       />
             <section className="h-screen flex flex-col items-center justify-center bg-white text-white text-3xl pb-20 px-4">
-                <div className="py-4 text-center w-full">
-                    <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
-                        <span className="bg-gray-200 px-4 py-2 text-gray-800 text-lg md:text-xl font-bold">ABOUT US</span>
-                    </h2>
-                </div>
+               
 
                 <div className="w-full h-64 md:h-96 relative bg-gray-200">
         <Image 
@@ -33,6 +29,11 @@ export default function AboutUs() {
           priority
         />
       </div>
+       <div className="py-4 text-center w-full">
+                    <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
+                        <span className="bg-gray-200 px-4 py-2 text-gray-800 text-lg md:text-xl font-bold">ABOUT US</span>
+                    </h2>
+                </div>
 
                 <div className="text-center mt-4">
                     <h2 className="text-2xl md:text-3xl text-black">

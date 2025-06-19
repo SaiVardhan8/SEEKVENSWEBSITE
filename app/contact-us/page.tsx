@@ -151,12 +151,7 @@ export default function ContactUs() {
         ogUrl="/"
         canonicalUrl="/"
       />
-      <div className="text-center my-6 px-4">
-        <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
-          <span className="bg-gray-200 text-gray-800 px-4 py-2 text-lg md:text-xl">CONTACT</span>
-        </h2>
-
-      </div>
+      
 
       <div>
         <div className="w-full h-64 md:h-96 relative bg-gray-200">
@@ -168,7 +163,13 @@ export default function ContactUs() {
             priority
           />
         </div>
-        <div className="text-center mt-4">
+        <div className="text-center my-6 px-4">
+        <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
+          <span className="bg-gray-200 text-gray-800 px-4 py-2 text-lg md:text-xl">CONTACT</span>
+        </h2>
+
+      </div>
+        <div className="text-center mt-4 mb-4">
           <h2 className="text-2xl md:text-3xl text-black">
             We’re here to help.
           </h2>
@@ -186,7 +187,7 @@ export default function ContactUs() {
             Partner with Seekvens.ai for expert implementation and managed services that maximize the value of your data investments.
           </p>
           <a href="mailto:sales@seekvens.ai" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
-          <button className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-arrow-right ml-2 h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
+        
         </div>
       </section>
       <div className="px-4">

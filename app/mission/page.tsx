@@ -3,6 +3,8 @@ import React from 'react';
 import NavigationMenu from '@/components/NavigationMenu';
 import Footer from '@/components/Footer';
 import PageMetadata from '@/components/PageMetaData';
+import Image from 'next/image';
+
 
 
 
@@ -10,6 +12,15 @@ const MissionPage = () => {
   return (
     <>
          <NavigationMenu />
+         <div className="w-full h-64 md:h-96 relative bg-gray-200">
+                    <Image
+                        src="/banners/mission_banner.jpg"
+                        alt="Edvenswa Team in Office"
+                        layout="fill"
+                        objectFit="cover"
+                        priority
+                    />
+                </div>
             <PageMetadata 
         title="Business - Edvenswa Enterprises Website"
         description="Edvenswa Enterprises"
