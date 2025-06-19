@@ -1,23 +1,23 @@
-# Use the official Node.js image as the base image
+# Dockerfile
+# ──────────────────────────────────────────────────────────────────────────────
+
+# 1. Use a lean Node.js base
 FROM node:18-alpine
 
-# Set the working directory inside the container
+# 2. Set working dir
 WORKDIR /app
 
-# Copy package.json and package-lock.json to the working directory
+# 3. Copy only package manifests & install dependencies
 COPY package.json package-lock.json ./
+# Use npm ci in production for clean, reproducible builds
+RUN npm ci --production
 
-# Install dependencies
-RUN npm install
-
-# Copy the rest of the application code to the working directory
+# 4. Copy source, build the app
 COPY . .
-
-# Build the application
 RUN npm run build
 
-# Expose the port the application runs on
-EXPOSE 9050
+# 5. Expose the port Next.js will listen on
+EXPOSE 9040
 
-# Start the application using the correct command
+# 6. Launch Next.js in production mode on 9050
 CMD ["npx", "next", "start", "--port", "9050"]
