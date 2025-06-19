@@ -71,7 +71,7 @@ export default function NavigationMenu() {
               <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li>
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors">Services</Link></li>
               <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li>
+              <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li>
               <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li>
             </ul>
           </nav>
