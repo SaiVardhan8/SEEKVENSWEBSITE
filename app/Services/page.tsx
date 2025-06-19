@@ -27,11 +27,7 @@ export default function Business() {
 
             <div>
 
-                <div className="text-center my-6 px-4">
-                    <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
-                        Services
-                    </h2>
-                </div>
+               
                 <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
                         src="/banners/services_b.png"
@@ -44,7 +40,11 @@ export default function Business() {
                 <section className="py-16 px-6">
         <div className="container mx-auto">
           <div className="text-center mb-12">
-            <h2 className="text-3xl font-bold mb-4">Our Services</h2>
+            <div className="text-center my-2 px-4">
+                    <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
+                        Services
+                    </h2>
+                </div>
             <p className="text-gray-600 max-w-2xl mx-auto">
               Comprehensive data and AI solutions tailored to your enterprise needs
             </p>
