@@ -73,7 +73,14 @@ export default function Footer() {
 
           </div>
           <div className='container text-white mx-auto  pt-4   border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4'>
-            <p>  Seekvens.ai is an <span className='text-teal-400 font-bold'>Edvenswa</span> company</p>
+            <p>  Seekvens.ai is an  <a
+    href="https://edvenswa.com/"
+    className="text-teal-400 font-bold"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    Edvenswa
+  </a>{" "} company</p>
           </div>
 
         </div>

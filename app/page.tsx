@@ -99,21 +99,33 @@ export default function Home() {
       />
 
       <NavigationMenu />
-      <section className="bg-teal-800 text-white py-20  ">
-        <div className="container mx-auto">
+      <section className="relative bg-teal-800 text-white py-20 overflow-hidden">
+        {/* Banner Image */}
+        <div 
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat"
+          style={{
+            backgroundImage: `url('https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')`
+          }}
+        />
+        {/* Dark overlay for text readability */}
+        <div className="absolute inset-0 bg-teal-900/70" />
+        
+        {/* Content */}
+        <div className="container mx-auto relative z-10 px-4">
           <h1 className="text-5xl font-bold mb-6">
             Unlock the Power of Your <br />Enterprise Data
           </h1>
           <p className="text-xl mb-5">Seek More from Your Data with our expert integration services</p>
           <p className="text-xl mb-8 opacity-90">
-            Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value. </p>
-          <Link className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3" href="/contact-us" >
-          <button className=" font-semibold inline-flex items-center">
-           Get Started   
-                <ArrowRight className="ml-2"></ArrowRight>
-               
-              </button>
-          </Link>
+            Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value.
+          </p>
+          <a 
+            className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3 font-semibold inline-flex items-center transition-colors duration-200 rounded-md" 
+            href="/contact-us"
+          >
+            Get Started   
+            <ArrowRight className="ml-2" />
+          </a>
         </div>
       </section>
       <section className=" py-16 px-6">
