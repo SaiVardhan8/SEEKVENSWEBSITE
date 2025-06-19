@@ -10,7 +10,7 @@ import NavigationMenu from '@/components/NavigationMenu';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap } from "lucide-react";
+import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap,Settings, Map, Calendar,Clock,Locate,User,Badge ,BadgeCheck,ArrowRight,ChevronRight,MapPin} from "lucide-react";
 
 const SimpleImageSlider = () => {
   const images = [
@@ -107,7 +107,11 @@ export default function Home() {
           <p className="text-xl mb-8 opacity-90">
             Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value. </p>
           <Link className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3" href="/contact-us" >
-            Get Started
+          <button className=" font-semibold inline-flex items-center">
+           Get Started   
+                <ArrowRight className="ml-2"></ArrowRight>
+               
+              </button>
           </Link>
         </div>
       </section>
@@ -132,7 +136,7 @@ export default function Home() {
           <h4 className="font-semibold mb-4 pt-4">From Complexity to Cohesion</h4>
           <p className="mb-4">A competency practice built on observability and analytics delivers:
           </p>
-          <ul className="list-disc pl-6 mb-6 text-gray-700">
+          <ul className="list-disc pl-6 mb-6 ">
             <li>
               Data Quality: Ensures accurate, consistent data for reliable AI outcomes,
               avoiding costly errors like flawed retail demand forecasts.
@@ -205,7 +209,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-16 px-6 bg-teal-700 text-white">
+      <section className="py-16 px-6 bg-teal-800 mb-20 text-white">
         <div className="container  max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
@@ -216,27 +220,31 @@ export default function Home() {
                 Join us at Cribl Con 2025, the premier event for data observability and stream processing. Connect with industry experts, discover cutting-edge solutions, and shape the future of data infrastructure.
               </p>
 
-              <div className="bg-teal-700 text-white p-6 rounded-lg space-y-4 max-w-sm">
+              <div className="bg-teal-800 text-white p-6 rounded-lg space-y-4 max-w-sm">
                 <div className="flex  space-x-2">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  {/* <svg  className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13 21.314l-4.657-4.657a8 8 0 1111.314 0z" />
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                  </svg>
+                  </svg> */}
+                  <MapPin></MapPin>
                   <span>National Harbor, MD</span>
                 </div>
 
                 <div className="flex items-center space-x-2">
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <Calendar></Calendar>
+                  {/* <svg  className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3M16 7V3M4 11h16M5 20h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v11a2 2 0 002 2z" />
-                  </svg>
+                  </svg> */}
                   <span>October 13–15, 2025</span>
                 </div>
 
                 <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
                   <span>Schedule a Meeting</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <ChevronRight></ChevronRight>
+
+                  {/* <svg  className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
+                  </svg> */}
                 </button>
               </div>
 
@@ -251,7 +259,7 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-16 px-6">
+      <section className="py-16 px-2 mt-20 mb-20 bg-teal-800  text-white rounded-xl">
         <div className="container mx-auto max-w-6xl">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
@@ -261,31 +269,34 @@ export default function Home() {
                 className="rounded-lg shadow-lg w-full"
               />
             </div>
-            <div>
-              <div className="inline-flex items-center bg-teal-700/50 text-teal-1000 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-sparkles h-4 w-4 mr-2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg><span className="text-sm font-semibold">Limited Time Offer</span></div>
+            <div >
+              <div className="inline-flex items-center bg-teal-700 text-teal-1000 rounded-full px-4 py-1 mb-6">
+              
+              <span className="text-sm font-semibold">Limited Time Offer</span></div>
 
-              <h3 className="text-3xl font-bold mb-4">LEAP Program</h3>
-              <p className="text-gray-600 mb-6">
+              <h3 className="text-3xl font-bold text-white mb-4">LEAP Program</h3>
+              <p className="text-gray-600 mb-6 text-white">
                 Launch, Evaluate, Accelerate, and Progress with our comprehensive onboarding program. Get hands-on experience with our enterprise solutions with a guided implementation process.
               </p>
-              <div className="bg-teal-800 text-white p-6 rounded-lg space-y-4 max-w-sm">
+              <div className=" p-6 rounded-lg space-y-4 max-w-sm">
                 <ul className="space-y-3">
                   {[
                     "30-day guided implementation",
                     "Dedicated technical support",
                     "Custom integration planning"
                   ].map((text, idx) => (
-                    <li key={idx} className="flex items-start space-x-2">
-                      <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-teal-300 mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <li key={idx} className="flex items-start text-white space-x-2">
+                      {/* <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 t mt-1" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 13l4 4L19 7" />
-                      </svg>
-                      <span>{text}</span>
+                      </svg> */}
+                      <BadgeCheck></BadgeCheck>
+                      <span className="text-white">{text}</span>
                     </li>
                   ))}
                 </ul>
 
-                <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
-                  <span>Start Free Trial</span>
+                <button className="bg-white  px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
+                  <span className="text-teal-800">Start Free Trial</span>
                   <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
@@ -297,10 +308,10 @@ export default function Home() {
           </div>
         </div>
       </section>
-      <section className="py-16 px-6 bg-gray-50">
+      <section className="py-16 px-6 bg-gray-50 bg-white">
         <div className="container mx-auto text-center">
 
-          <div className="container mx-auto px-6">
+          <div className="container  mx-auto px-6">
             <div className="max-w-4xl mx-auto text-center mb-12">
               <div className="inline-flex items-center bg-teal-100 text-teal-800 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-4 w-4 mr-2"><circle cx="12" cy="8" r="6">
               </circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg><span className="text-sm font-semibold">Certified Excellence</span>
@@ -309,19 +320,21 @@ export default function Home() {
               <p className="text-xl text-gray-600">Our Cribl certified team ensures world-class implementation and support for your data infrastructure</p>
             </div><div className="grid md:grid-cols-4 gap-8"><div className="bg-gray-50 rounded-xl p-8 text-center">
               <div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-user-check h-8 w-8 text-teal-600">
-                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle><polyline points="16 11 18 13 22 9"></polyline></svg>
+                <User></User>
               </div><h3 className="text-2xl font-bold mb-2">70+</h3><p className="text-gray-600">Cribl Certified Users</p></div>
-              <div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-settings h-8 w-8 text-teal-600">
-                <path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z">
-                </path><circle cx="12" cy="12" r="3"></circle></svg></div><h3 className="text-2xl font-bold mb-2">50+</h3><p className="text-gray-600">Cribl Certified Admins</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-8 w-8 text-teal-600">
-                  <circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div><h3 className="text-2xl font-bold mb-2">120+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-clock h-8 w-8 text-teal-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
+              <div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+                <Settings></Settings>
+                </div>
+                <h3 className="text-2xl font-bold mb-2">50+</h3><p className="text-gray-600">Cribl Certified Admins</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-8 w-8 text-teal-600">
+                  <circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
+                  <h3 className="text-2xl font-bold mb-2">120+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+                    
+               <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
             </div><div className="mt-12 text-center">
-              <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-arrow-right ml-2 h-5 w-5">
-                <path d="M5 12h14">
-                </path><path d="m12 5 7 7-7 7"></path>
-              </svg>
+              <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts
+                <ArrowRight className="ml-2"></ArrowRight>
+               
               </button>
             </div>
           </div>
