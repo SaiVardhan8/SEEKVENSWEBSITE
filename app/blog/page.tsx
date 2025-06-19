@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { useRouter } from "next/navigation";
 import NavigationMenu from '@/components/NavigationMenu';
 import Footer from '@/components/Footer';
+import Image from 'next/image';
 
 interface BlogPost {
   id: string;
@@ -47,6 +48,15 @@ const Blog = () => {
   return (
 <>
     <NavigationMenu />
+    <div className="w-full h-128 md:h-96 relative bg-gray-200">
+                    <Image
+                        src="/banners/blogs_banner.jpg"
+                        alt="Edvenswa Team in Office"
+                        layout="fill"
+                        objectFit="cover"
+                        priority
+                    />
+                </div>
     <PageMetadata 
         title="Blog - Edvenswa Enterprises Website"
         description="Edvenswa Enterprises"

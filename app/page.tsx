@@ -163,7 +163,9 @@ export default function Home() {
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <Button className="bg-teal-100 text-teal-800 mb-4">RSA Conference 2025</Button>
+              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
+              <Button className="bg-teal-100 text-teal-800 hover:bg-teal-100 mb-4">RSA Conference 2025</Button>
+              </Link>
               <h3 className="text-3xl font-bold mb-4">RSA Conference 2025 – Thank You for Joining Us</h3>
               <p className="text-gray-600 mb-6">
                 We had an incredible time connecting with industry leaders, clients, and partners at the RSA Conference 2025 in San Francisco (April 28 – May 1). Our team at Seekvens.ai showcased the work we did, and we're grateful for the overwhelming interest and engagement.
@@ -171,9 +173,10 @@ export default function Home() {
                 <p>Stay tuned as we continue to push the boundaries of intelligent data infrastructure with our valued technology partners.
                 </p>
               </p>
+              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
               <Button className="bg-teal-600 hover:bg-teal-700">
                 View Conference Highlights
-              </Button>
+              </Button></Link>
             </div>
             <div className="relative">
               <img
@@ -198,14 +201,17 @@ export default function Home() {
               />
             </div>
             <div>
-              <div className="bg-blue-100 text-blue-800 mb-4">AI Insights</div>
+              <div className="inline-flex items-center bg-blue-100 text-blue-800 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-4 w-4 mr-2"><circle cx="12" cy="8" r="6">
+              </circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg><span className="text-sm font-semibold">AI Insights</span>
+              </div>
               <h3 className="text-3xl font-bold mb-4">Join us at Cribl Pit Stop</h3>
               <p className="text-gray-600 mb-6">
                 Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
               </p>
+              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
               <Button className="bg-blue-600 hover:bg-blue-700">
                 Register Now
-              </Button>
+              </Button></Link>
             </div>
           </div>
         </div>
@@ -238,7 +244,7 @@ export default function Home() {
                   </svg> */}
                   <span>October 13–15, 2025</span>
                 </div>
-
+                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
                 <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
                   <span>Schedule a Meeting</span>
                   <ChevronRight></ChevronRight>
@@ -246,7 +252,7 @@ export default function Home() {
                   {/* <svg  className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg> */}
-                </button>
+                </button></Link>
               </div>
 
             </div>
@@ -295,13 +301,13 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
-
+                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
                 <button className="bg-white  px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
                   <span className="text-teal-800">Start Free Trial</span>
                   <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg>
-                </button>
+                </button></Link>
               </div>
 
 
