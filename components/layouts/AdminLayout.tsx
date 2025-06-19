@@ -49,6 +49,12 @@ const menuItems: MenuItem[] = [
     icon: <File className="w-5 h-5" />,
     roles: ['hr', 'investor'],
   },
+   {
+    title: 'Events',
+    path: '/Admin-event-panel',
+    icon: <PanelTop className="w-5 h-5" />,
+    roles: ['hr', 'investor'],
+  },
 ];
 
 const AdminLayout = ({ children }: { children: React.ReactNode }) => {
