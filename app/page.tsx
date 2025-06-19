@@ -496,46 +496,18 @@ export default function Home() {
 
         </div>
       </section>
-      <section className="py-20 px-6 bg-gray-900 text-white mb-10">
-        <div className="container mx-auto text-center max-w-4xl">
-          <h2 className="text-4xl font-bold mb-6">
-            Ready to Optimize Your Data Infrastructure?
-          </h2>
-          <p className="text-xl mb-8 opacity-90">
-            Partner with Seekvens.ai for expert implementation and managed services that maximize the value of your data investments.
-          </p>
-          <a href="mailto:sales@seekvens.ai" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
-          <button className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-arrow-right ml-2 h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
-        </div>
-      </section>
+      
 
 
 
 
 
-      <div className="bg-gray-800 py-8 px-4 text-gray-300 relative">
+     <div className="bg-gray-800 py-8 px-4 text-gray-300 relative">
         <div className="container mx-auto flex flex-col md:flex-row justify-between items-center gap-8">
-          <div className="flex items-center gap-6">
-            <div className="bg-white rounded-full p-2 shadow-md">
-              <img src="/MicrosoftTeams-image-8-150x150.png" alt="EdVensWa Seal" className="h-16 w-16 object-contain" />
-            </div>
-            <div className="text-sm border-l border-gray-600 pl-6 h-full flex flex-col justify-center">
-              <p>11205 Alpharetta Hwy,<br />STE H2, Roswell, GA<br />30076</p>
-            </div>
-          </div>
+          
+        
 
-          <div className="flex flex-col items-center md:items-start text-sm">
-            <p>
-              <span className="font-medium">Telephone: </span>
-              <a href="tel:1-877-253-3484" className="hover:text-white transition-colors duration-200">1-877-253-3484</a>
-            </p>
-            <p className="mt-1">
-              <span className="font-medium">Email: </span>
-              <a href="mailto:info@edvenswa.com" className="hover:text-white transition-colors duration-200">info@edvenswa.com</a>
-            </p>
-          </div>
-
-          <div className="flex items-center gap-6">
+          {/* <div className="flex items-center gap-6">
             <a href="https://www.linkedin.com/company/edvenswa-tech-llc/" className="flex flex-col items-center text-gray-400 hover:text-white transition-colors duration-200 group" aria-label="LinkedIn">
               <svg className="h-6 w-6 fill-current" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                 <path d="M16 8C17.6569 8 19 9.34315 19 11V20H16V11C16 10.4477 15.5523 10 15 10C14.4477 10 14 10.4477 14 11V20H11V11C11 9.34315 12.3431 8 14 8C14.6569 8 15.2813 8.21989 15.7778 8.61803L16 8ZM6 20H9V11H6V20ZM7.5 5C6.67157 5 6 5.67157 6 6.5C6 7.32843 6.67157 8 7.5 8C8.32843 8 9 7.32843 9 6.5C9 5.67157 8.32843 5 7.5 5Z" />
@@ -554,16 +526,35 @@ export default function Home() {
               </svg>
               <span className="text-xs mt-1 group-hover:text-white transition-colors duration-200">Facebook</span>
             </a>
-          </div>
-        </div>
+          </div> */}
+           <div className="flex items-center space-x-2 ">
+                          <div className="w-8 h-8 bg-teal-600 rounded flex items-center justify-center">
+                            <Image
+                                              src="/SeekVens_logo.png"
+                                              alt="SeekVens Logo"
+                                              width={50}
+                                              height={50}
+                                              className="rounded-md hover:shadow-lg transition-shadow duration-300"
+                                            />
+                          </div>
+                          <span className="font-semibold">Seekvens</span>
+                        </div>
+          
+       
 
-        <div className="container mx-auto mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
+
+        <div className="container text-white mx-auto mt-1 pt-1  border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
           <p>&copy; 2007-2025 Seekvens All rights reserved</p>
           <div className="flex items-center space-x-4">
             <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
             <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
           </div>
         </div>
+        
+         </div>
+         <div className='container text-white mx-auto  pt-4   border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4'>
+           <p>  Seekvens.ai is an <span className='text-teal-400 font-bold'>Edvenswa</span> company</p> 
+          </div>
 
         {/* Back to top button */}
         {/* <button 
@@ -572,7 +563,7 @@ export default function Home() {
       >
         <ArrowUp className="h-5 w-5" />
       </button> */}
-      </div>
+      </div> 
 
 
 

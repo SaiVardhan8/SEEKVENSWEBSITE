@@ -47,28 +47,28 @@ const ContactCard = ({ title, address, phone, email, icon: Icon, type = "office"
           <h3 className="font-bold text-lg text-gray-800 mb-2">{title}</h3>
         </div>
       </div>
-      
+
       <div className="space-y-3">
         <div className="flex items-start gap-3">
           <MapPin size={18} className="text-gray-500 mt-1 flex-shrink-0" />
           <p className="text-gray-700 text-sm leading-relaxed">{address}</p>
         </div>
-        
+
         {phone && (
           <div className="flex items-center gap-3">
             <Phone size={18} className="text-gray-500 flex-shrink-0" />
-            <a href={`tel:${phone.replace(/[^\d+]/g, '')}`} 
-               className="text-blue-600 hover:text-blue-800 text-sm font-medium transition-colors">
+            <a href={`tel:${phone.replace(/[^\d+]/g, '')}`}
+              className="text-blue-600 hover:text-blue-800 text-sm font-medium transition-colors">
               {phone}
             </a>
           </div>
         )}
-        
+
         {email && (
           <div className="flex items-center gap-3">
             <Mail size={18} className="text-gray-500 flex-shrink-0" />
-            <a href={`mailto:${email}`} 
-               className="text-blue-600 hover:text-blue-800 text-sm font-medium transition-colors">
+            <a href={`mailto:${email}`}
+              className="text-blue-600 hover:text-blue-800 text-sm font-medium transition-colors">
               {email}
             </a>
           </div>
@@ -81,7 +81,7 @@ const ContactCard = ({ title, address, phone, email, icon: Icon, type = "office"
 export default function ContactUs() {
 
 
-    const offices = [
+  const offices = [
     {
       title: "Company Headquarters",
       address: "11205 Alpharetta Hwy Suite H2 Roswell, GA 30076",
@@ -141,75 +141,67 @@ export default function ContactUs() {
   ];
 
 
-    return (
-        <section>
-            <NavigationMenu />
-            <PageMetadata 
+  return (
+    <section>
+      <NavigationMenu />
+      <PageMetadata
         title="Contact Us - Edvenswa Enterprises Website"
         description="Edvenswa Enterprises"
         keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
         ogUrl="/"
         canonicalUrl="/"
       />
-            <div className="text-center my-6 px-4">
-                <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
-                    <span className="bg-gray-200 text-gray-800 px-4 py-2 text-lg md:text-xl">CONTACT</span>
-                </h2>
+      <div className="text-center my-6 px-4">
+        <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
+          <span className="bg-gray-200 text-gray-800 px-4 py-2 text-lg md:text-xl">CONTACT</span>
+        </h2>
 
-            </div>
-
-            <div>   
-                <div className="w-full h-64 md:h-96 relative bg-gray-200">
-        <Image 
-          src="/contact-us-new.jpg" 
-          alt="Edvenswa Team in Office" 
-          layout="fill" 
-          objectFit="cover"
-          priority
-        />
       </div>
-                <div className="text-center mt-4">
-                    <h2 className="text-2xl md:text-3xl text-black">
-                    We’re here to help.
-                    </h2>
-                </div>
-            
 
-
-
-
-
-
-{/* Office Grid */}
-<div className="container mx-auto ">
-
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {offices.map((office, index) => (
-          <ContactCard
-            key={index}
-            title={office.title}
-            address={office.address}
-            phone={office.phone}
-            email={office.email}
-            icon={office.icon}
-            type={office.type}
+      <div>
+        <div className="w-full h-64 md:h-96 relative bg-gray-200">
+          <Image
+            src="/contact-us-new.jpg"
+            alt="Edvenswa Team in Office"
+            layout="fill"
+            objectFit="cover"
+            priority
           />
-        ))}
+        </div>
+        <div className="text-center mt-4">
+          <h2 className="text-2xl md:text-3xl text-black">
+            We’re here to help.
+          </h2>
+        </div>
+
+
+
       </div>
-
-
-</div>
-
-
-
-
-
-            </div>
-            
-            <div className="px-4">
-                <ContactForm />
-            </div>
-            <Footer />
-        </section>
-    );
+      <section className="py-20 px-6 bg-gray-900 text-white mb-10">
+        <div className="container mx-auto text-center max-w-4xl">
+          <h2 className="text-4xl font-bold mb-6">
+            Ready to Optimize Your Data Infrastructure?
+          </h2>
+          <p className="text-xl mb-8 opacity-90">
+            Partner with Seekvens.ai for expert implementation and managed services that maximize the value of your data investments.
+          </p>
+          <a href="mailto:sales@seekvens.ai" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
+          <button className="bg-teal-500 hover:bg-teal-600 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Contact Us<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-arrow-right ml-2 h-5 w-5"><path d="M5 12h14"></path><path d="m12 5 7 7-7 7"></path></svg></button>
+        </div>
+      </section>
+      <div className="px-4">
+        <ContactForm />
+      </div>
+       <button
+        onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
+        className="fixed bottom-8 right-8 bg-teal-500 text-white p-3 rounded-full shadow-lg hover:bg-teal-600"
+        aria-label="Back to top"
+      >
+        <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
+        </svg>
+      </button>
+      <Footer />
+    </section>
+  );
 }
