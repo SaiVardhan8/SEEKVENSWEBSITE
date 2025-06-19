@@ -35,49 +35,25 @@ export default function NavigationMenu() {
     }
   };
 
-  {businessSubmenuItems.map((item, index) => (
-    <a
-      target='_blank'
-      key={index}
-      href={item.href}
-      className="block px-4 py-2 text-sm text-gray-700 hover:bg-teal-50 hover:text-teal-600 transition-colors"
-    >
-      {item.name}
-    </a>
-  ))}
-  
-  // And in your mobile navigation:
-  {businessSubmenuItems.map((item, index) => (
-    <a
-      target='_blank'
-      key={index}
-      href={item.href}
-      className="block py-2 text-sm text-gray-600 hover:text-blue-500 transition-colors"
-      onClick={toggleMobileMenu} // Close mobile menu on click
-    >
-      {item.name}
-    </a>
-  ))}
-
   return (
     <div className="sticky top-0 z-50 bg-white">
       <header className="bg-white shadow-sm relative" style={{ paddingTop: '10px', paddingBottom: '10px' }}>
         <div className="container mx-auto flex justify-between items-center relative px-4">
-          {/* Logo aligned left */}
+          {/* Logo section with two logos side by side */}
           <div className="logo z-10">
             <Link href="/">
-              <div className="logo-container relative transform transition-transform duration-300 hover:scale-105">
-                 <Image
+              <div className="logo-container flex items-center space-x-3 transform transition-transform duration-300 hover:scale-105">
+                <Image
                   src="/SeekVens_logo.png"
-                  alt="Edvenswa Logo"
-                  width={60}
-                  height={15}
+                  alt="SeekVens Logo"
+                  width={50}
+                  height={50}
                   className="rounded-md hover:shadow-lg transition-shadow duration-300"
                 />
                 <Image
                   src="/seekvens-logo.png"
-                  alt="Edvenswa Logo"
-                  width={60}
+                  alt="Seekvens Logo"
+                  width={150}
                   height={15}
                   className="rounded-md hover:shadow-lg transition-shadow duration-300"
                 />
@@ -89,28 +65,19 @@ export default function NavigationMenu() {
           {/* Desktop navigation centered */}
           <nav className="hidden md:block absolute left-1/2 transform -translate-x-1/2">
             <ul className="flex space-x-6 items-start">
-              <li><Link href="/" className="text-gray-600 hover:text-blue-500">Home</Link></li>
-
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500">About</Link></li>
-             
-
-              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500">Vision</Link></li>
-             
-              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500">Mission</Link></li>
-              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500">Services</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500">Blog</Link></li>
-               <li><Link href="/Test" className="text-gray-600 hover:text-blue-500">Contact</Link></li>
-
-
-              
-              
-
+              <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>
+              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors">Vision</Link></li>
+              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li>
+              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors">Services</Link></li>
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li>
+              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li>
             </ul>
           </nav>
 
           {/* Mobile menu toggle button */}
           <button
-            className="md:hidden text-gray-600 hover:text-blue-500 focus:outline-none"
+            className="md:hidden text-gray-600 hover:text-blue-500 focus:outline-none transition-colors"
             onClick={toggleMobileMenu}
             aria-label="Toggle menu"
           >
@@ -122,16 +89,13 @@ export default function NavigationMenu() {
         {isMobileMenuOpen && (
           <div className="md:hidden bg-white shadow-md">
             <ul className="flex flex-col space-y-4 p-4">
-              <li><Link href="/" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Home</Link></li>
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>About</Link></li>
-              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
-              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
-              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Services</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Blog</Link></li>
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
-
-          
-             
+              <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Home</Link></li>
+              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>About</Link></li>
+              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Vision</Link></li>
+              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Mission</Link></li>
+              <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Services</Link></li>
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li>
+              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Contact</Link></li>
             </ul>
           </div>
         )}
