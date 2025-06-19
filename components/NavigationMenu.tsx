@@ -63,15 +63,15 @@ export default function NavigationMenu() {
           </div>
 
           {/* Desktop navigation centered */}
-          <nav className="hidden md:block absolute left-1/2 transform -translate-x-1/2">
-            <ul className="flex space-x-6 items-start">
+          <nav className="hidden md:block absolute right-0 ">
+            <ul className="flex space-x-6 items-end">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li>
               <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>
               <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors">Vision</Link></li>
               <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li>
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors">Services</Link></li>
               <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li>
+              <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li>
               <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li>
             </ul>
           </nav>
@@ -96,6 +96,7 @@ export default function NavigationMenu() {
               <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Mission</Link></li>
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Services</Link></li>
               <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li>
+              <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Events</Link></li>
               <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Contact</Link></li>
             </ul>
           </div>
