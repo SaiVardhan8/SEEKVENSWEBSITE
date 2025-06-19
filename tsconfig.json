@@ -32,6 +32,15 @@
     "paths": {
       "@/*": [
         "./*"
+      ],
+      "@/components/*": [
+        "./components/*"
+      ],
+      "@/components/ui/*": [
+        "./components/ui/*"
+      ],
+      "@/components/layouts/*": [
+        "./components/layouts/*"
       ]
     },
     "forceConsistentCasingInFileNames": true,
