@@ -46,7 +46,7 @@ export default function AboutUs() {
             </section>
 
             <section className="py-16 px-6 bg-gray-50">
-        <div className="container mx-auto max-w-6xl">
+        <div className="container mx-auto ">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div className="relative">
               <img
@@ -89,7 +89,7 @@ export default function AboutUs() {
         <div className="container mx-auto text-center">
           <h2 className="text-3xl font-bold mb-12">Global Presence</h2>
           
-          <div className="grid md:grid-cols-3 gap-8 max-w-4xl mx-auto">
+          <div className="grid md:grid-cols-3 gap-8 mx-auto">
             <div className="text-center">
               <div className="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Globe className="w-8 h-8 text-blue-600" />

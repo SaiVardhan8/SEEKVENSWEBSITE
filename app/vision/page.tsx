@@ -27,7 +27,7 @@ const VisionPage = () => {
         ogUrl="/"
         canonicalUrl="/"
       />
-      <div className="max-w-7xl mx-auto">
+      <div className="container mx-auto">
         {/* Header Widget */}
        
         <div className="container mx-auto">

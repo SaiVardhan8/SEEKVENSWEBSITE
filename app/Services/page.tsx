@@ -30,7 +30,7 @@ export default function Business() {
                
                 <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
-                        src="/banners/services_b.png"
+                        src="/banners/services_logo.jpg"
                         alt="Edvenswa Team in Office"
                         layout="fill"
                         objectFit="cover"
