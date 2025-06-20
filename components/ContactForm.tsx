@@ -103,7 +103,7 @@ const ContactForm: React.FC = () => {
               </p>
               
               <p className="text-gray-800 font-semibold mb-6">
-                For Enquiries, reach out at : info@edvenswa.com
+                For Enquiries, reach out at : sales@seekvens.ai
               </p>
               
               <div className="mb-8">

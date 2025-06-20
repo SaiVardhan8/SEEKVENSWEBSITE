@@ -175,9 +175,9 @@ export default function Home() {
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
-              <Button className="bg-teal-100 text-teal-800 hover:bg-teal-100 mb-4">RSA Conference 2025</Button>
-              </Link>
+              {/* <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors"> */}
+              <span className="bg-teal-100 text-teal-800 hover:bg-teal-100 mb-4 rounded-xl px-8 ">RSA Conference 2025</span>
+              {/* </Link> */}
               <h3 className="text-3xl font-bold mb-4">RSA Conference 2025 – Thank You for Joining Us</h3>
               <p className="text-gray-600 mb-6">
                 We had an incredible time connecting with industry leaders, clients, and partners at the RSA Conference 2025 in San Francisco (April 28 – May 1). Our team at Seekvens.ai showcased the work we did, and we're grateful for the overwhelming interest and engagement.
@@ -193,7 +193,7 @@ export default function Home() {
             <div className="relative">
               <img
                 src="/rsa_2025.avif"
-                alt="Conference attendees at KSA Conference 2024"
+                alt="Conference attendees at RSA Conference 2025"
                 className="rounded-lg shadow-lg w-full"
               />
             </div>
@@ -235,7 +235,7 @@ export default function Home() {
               <div className="inline-flex items-center bg-white/20 text-white rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-sparkles h-4 w-4 mr-2"><path d="m12 3-1.912 5.813a2 2 0 0 1-1.275 1.275L3 12l5.813 1.912a2 2 0 0 1 1.275 1.275L12 21l1.912-5.813a2 2 0 0 1 1.275-1.275L21 12l-5.813-1.912a2 2 0 0 1-1.275-1.275L12 3Z"></path><path d="M5 3v4"></path><path d="M19 17v4"></path><path d="M3 5h4"></path><path d="M17 19h4"></path></svg><span className="text-sm font-semibold">Major Event</span></div>
 
               <h3 className="text-3xl font-bold mb-4">Cribl Conference 2025</h3>
-              <p className="opacity-90 mb-6">
+              <p className=" mb-6">
                 Join us at Cribl Con 2025, the premier event for data observability and stream processing. Connect with industry experts, discover cutting-edge solutions, and shape the future of data infrastructure.
               </p>
 
@@ -249,14 +249,14 @@ export default function Home() {
                   <span>National Harbor, MD</span>
                 </div>
 
-                <div className="flex items-center space-x-2">
+                <div className="flex items-center space-x-2 pb-5">
                   <Calendar></Calendar>
                   {/* <svg  className="w-5 h-5 text-teal-300" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 7V3M16 7V3M4 11h16M5 20h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v11a2 2 0 002 2z" />
                   </svg> */}
                   <span>October 13–15, 2025</span>
                 </div>
-                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
+                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors ">
                 <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
                   <span>Schedule a Meeting</span>
                   <ChevronRight></ChevronRight>
@@ -297,8 +297,8 @@ export default function Home() {
               <p className="text-gray-600 mb-6 text-white">
                 Launch, Evaluate, Accelerate, and Progress with our comprehensive onboarding program. Get hands-on experience with our enterprise solutions with a guided implementation process.
               </p>
-              <div className=" p-6 rounded-lg space-y-4 max-w-sm">
-                <ul className="space-y-3">
+              <div className=" p-6 rounded-lg space-y-4 max-w-sm ">
+                <ul className="space-y-3 pb-5">
                   {[
                     "30-day guided implementation",
                     "Dedicated technical support",
@@ -351,10 +351,12 @@ export default function Home() {
                     
                <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
             </div><div className="mt-12 text-center">
+               <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
               <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts
                 <ArrowRight className="ml-2"></ArrowRight>
-               
+          
               </button>
+                   </Link>
             </div>
           </div>
 
