@@ -47,7 +47,7 @@ export async function GET(
         const { id } = await params; // Await the params Promise
 
         const blog = await db('blogs_data')
-            .select('id', 'blog_title', 'blog_content', 'blog_image', 'blog_cateogry', 'created_at')
+            .select('id', 'blog_title','slug', 'blog_content', 'blog_image', 'blog_cateogry', 'created_at')
             .where('id', id)
             .first();
 
@@ -95,6 +95,7 @@ export async function PUT(request: NextRequest, { params }: { params: Promise<{ 
 
     const formData = await request.formData();
     const blog_title = formData.get('blog_title') as string;
+    const slug=formData.get('slug') as string;
     const blog_content = formData.get('blog_content') as string;
     const blog_cateogry = formData.get('blog_cateogry') as string;
     const existing_image_path = formData.get('existing_image_path') as string | null;
@@ -132,6 +133,7 @@ export async function PUT(request: NextRequest, { params }: { params: Promise<{ 
 
     const blogData = {
       blog_title: blog_title.trim(),
+      slug:slug.trim(),
       blog_content: blog_content.trim(),
       blog_image: imagePath,
       blog_cateogry: blog_cateogry.trim(),

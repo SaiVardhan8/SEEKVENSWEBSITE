@@ -12,6 +12,7 @@ import Footer from "@/components/Footer";
 interface BlogPost {
   id: number;
   blog_title: string;
+  slug:string;
   blog_content: string;
   blog_image: string;
   blog_cateogry: string;
@@ -23,7 +24,7 @@ interface BlogPost {
 
 const BlogPostDetail = () => {
   const params = useParams();
-  const id = params?.id as string | undefined;
+   const slug = params?.slug as string | undefined;
   const router = useRouter();
 
   const [blogPost, setBlogPost] = useState<BlogPost | null>(null);
@@ -31,11 +32,11 @@ const BlogPostDetail = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   useEffect(() => {
-    if (!id) return;
+    if (!slug) return;
 
     const fetchBlogPost = async () => {
       try {
-        const res = await fetch(`/api/blogs/${id}`);
+        const res = await fetch(`/api/blog/${slug}`);
         if (!res.ok) throw new Error("Blog not found");
         const data = await res.json();
         setBlogPost(data);
@@ -48,7 +49,7 @@ const BlogPostDetail = () => {
     };
 
     fetchBlogPost();
-  }, [id]);
+  }, [slug]);
 
   const handleShare = (platform: string) => {
     const url = window.location.href;

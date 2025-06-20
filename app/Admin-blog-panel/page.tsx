@@ -37,6 +37,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 interface BlogPost {
   id: string;
+  slug:string;
   blog_title: string;
   blog_content: string;
   blog_image: string;
@@ -47,6 +48,7 @@ interface BlogPost {
 interface BlogFormData {
   blog_title: string;
   blog_content: string;
+  slug:string;
   blog_image: string;
   blog_cateogry: string;
 }
@@ -61,6 +63,7 @@ const AdminBlogPanel = () => {
   const [imagePreview, setImagePreview] = useState<string>("");
   const [formData, setFormData] = useState<BlogFormData>({
     blog_title: "",
+    slug:"",
     blog_content: "",
     blog_image: "",
     blog_cateogry: "",
@@ -125,6 +128,7 @@ const AdminBlogPanel = () => {
   const resetForm = () => {
     setFormData({
       blog_title: "",
+      slug: "",
       blog_content: "",
       blog_image: "",
       blog_cateogry: "",
@@ -199,6 +203,7 @@ const AdminBlogPanel = () => {
       // Create FormData instead of JSON
       const submitData = new FormData();
       submitData.append('blog_title', formData.blog_title);
+      submitData.append('slug', formData.slug);
       submitData.append('blog_content', formData.blog_content);
       submitData.append('blog_cateogry', formData.blog_cateogry);
       
@@ -248,6 +253,7 @@ const AdminBlogPanel = () => {
     setEditingPost(post);
     setFormData({
       blog_title: post.blog_title,
+      slug:post.slug,
       blog_content: post.blog_content,
       blog_image: post.blog_image,
       blog_cateogry: post.blog_cateogry,
@@ -388,6 +394,7 @@ const AdminBlogPanel = () => {
                       </div>
                       <div className="flex-1">
                         <h3 className="font-semibold text-lg">{post.blog_title}</h3>
+                        <h3 className="font-semibold text-lg">{post.slug}</h3>
                         <p className="text-gray-600 dark:text-gray-400 text-sm">
                           {post.blog_content.length > 100
                             ? `${post.blog_content.substring(0, 100)}...`
