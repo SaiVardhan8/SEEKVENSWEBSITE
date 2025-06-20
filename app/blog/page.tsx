@@ -12,6 +12,7 @@ import Image from 'next/image';
 interface BlogPost {
   id: string;
   blog_title: string;
+  slug:string;
   blog_content: string;
   blog_image: string;
   blog_cateogry: string;
@@ -127,7 +128,7 @@ const Blog = () => {
                 className="bg-white dark:bg-black/20 rounded-xl overflow-hidden shadow-md hover:shadow-lg transition-shadow"
               >
                 <div
-        onClick={() => router.push(`/blog/${post.id}`)} // Redirect when clicking anywhere on the post
+        onClick={() => router.push(`/blog/${post.slug}`)} // Redirect when clicking anywhere on the post
         className="cursor-pointer"
       >
 

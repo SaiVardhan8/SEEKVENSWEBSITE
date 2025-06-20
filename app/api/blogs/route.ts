@@ -8,7 +8,7 @@ import path from 'path';
 export async function GET() {
     try {
         const blogs = await db('blogs_data')
-            .select('id', 'blog_title', 'blog_content', 'blog_image', 'blog_cateogry');
+            .select('id', 'slug','blog_title', 'blog_content', 'blog_image', 'blog_cateogry');
         
         return NextResponse.json(blogs);
     } catch (error) {
@@ -23,6 +23,7 @@ export async function POST(request: NextRequest) {
         console.log('Entered POST request to /api/blogs');
         const formData = await request.formData();
         const blog_title = formData.get('blog_title') as string;
+         const slug=formData.get("slug") as string;
         const blog_content = formData.get('blog_content') as string;
         const blog_cateogry = formData.get('blog_cateogry') as string;
         const imageFile = formData.get('image') as File | null;
@@ -85,6 +86,7 @@ export async function POST(request: NextRequest) {
         // Create new blog post with current date
         const newBlog = {
             blog_title: blog_title.trim(),
+            slug:slug.trim(),
             blog_content: blog_content.trim(),
             blog_image: imagePath,
             blog_cateogry: blog_cateogry.trim(),
@@ -95,7 +97,7 @@ export async function POST(request: NextRequest) {
         
         // Fetch the newly created blog post
         const createdBlog = await db('blogs_data')
-            .select('id', 'blog_title', 'blog_content', 'blog_image', 'blog_cateogry', 'created_at')
+            .select('id', 'blog_title','slug', 'blog_content', 'blog_image', 'blog_cateogry', 'created_at')
             .where('id', insertedId.id || insertedId)
             .first();
 

@@ -30,6 +30,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 
 interface BlogFormData {
   blog_title: string;
+  slug:string;
   blog_content: string;
   blog_image: string;
   blog_cateogry: string;
@@ -52,6 +53,7 @@ const AddBlogContent = () => {
   const [imagePreview, setImagePreview] = useState("");
   const [formData, setFormData] = useState<BlogFormData>({
     blog_title: "",
+    slug:"",
     blog_content: "",
     blog_image: "",
     blog_cateogry: "",
@@ -84,6 +86,7 @@ const AddBlogContent = () => {
       const data = await response.json();
       setFormData({
         blog_title: data.blog_title,
+         slug:data.slug,
         blog_content: data.blog_content,
         blog_image: data.blog_image,
         blog_cateogry: data.blog_cateogry,
@@ -94,13 +97,30 @@ const AddBlogContent = () => {
       console.error("Error fetching blog:", error);
     }
   };
+  const generateSlug = (title: string): string => {
+  return title
+    .toLowerCase()
+    .trim()
+    .replace(/[^\w\s-]/g, '') // Remove special characters
+    .replace(/[\s_-]+/g, '-') // Replace spaces and underscores with hyphens
+    .replace(/^-+|-+$/g, ''); // Remove leading/trailing hyphens
+};
 
-  const handleInputChange = (field: keyof BlogFormData, value: string) => {
-    setFormData(prev => ({
+const handleInputChange = (field: keyof BlogFormData, value: string) => {
+  setFormData(prev => {
+    const updatedData = {
       ...prev,
       [field]: value
-    }));
-  };
+    };
+    
+    // Auto-generate slug when blog_title changes
+    if (field === 'blog_title') {
+      updatedData.slug = generateSlug(value);
+    }
+    
+    return updatedData;
+  });
+};
 
   // Image upload handler
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
@@ -131,6 +151,7 @@ const AddBlogContent = () => {
   const resetForm = () => {
     setFormData({
       blog_title: "",
+      slug:"",
       blog_content: "",
       blog_image: "",
       blog_cateogry: "",
@@ -145,6 +166,7 @@ const AddBlogContent = () => {
     try {
       const submitData = new FormData();
       submitData.append('blog_title', formData.blog_title);
+      submitData.append('slug', formData.slug);
       submitData.append('blog_content', formData.blog_content);
       submitData.append('blog_cateogry', formData.blog_cateogry);
       
@@ -256,6 +278,18 @@ const AddBlogContent = () => {
                     value={formData.blog_title}
                     onChange={(e) => handleInputChange("blog_title", e.target.value)}
                     placeholder="Enter blog title..."
+                    required
+                  />
+                </div>
+                 <div className="space-y-2">
+                  <label className="text-sm font-medium flex items-center">
+                    <Book size={16} className="mr-2" />
+                    Slug
+                  </label>
+                  <Input
+                    value={formData.slug}
+                    onChange={(e) => handleInputChange("slug", e.target.value)}
+                    placeholder="Enter slug..."
                     required
                   />
                 </div>
