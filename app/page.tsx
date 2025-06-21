@@ -132,8 +132,7 @@ export default function Home() {
         <div className="container mx-auto"  style={{ textAlign:"justify"}}>
 
 
-          <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data,
-            <br /> Security, and AI through Observability</h2>
+          <h2 className="text-3xl font-bold mb-4" >From Complexity to Cohesion: Unifying Data, Security, and AI through Observability</h2>
           <h3 className="text-2xl font-semibold mb-4">Executive Summary </h3>
           <p>As businesses advance their digital transformation, they grapple with surging data volumes, rising security risks, and increasing demands for AI-driven results. For IT teams, leaders, and executives, the challenge is to weave these elements into a cohesive strategy that delivers business value. This first of a three-part series examines how data observability and analytics create a foundation for integrating data, AI, and security, enabling a forward-thinking competency practice.
           </p>

@@ -10,22 +10,7 @@ export default function NavigationMenu() {
   const [mobileSubmenuOpen, setMobileSubmenuOpen] = useState(false);
   const [mobileBusinessSubmenuOpen, setMobileBusinessSubmenuOpen] = useState(false);
 
-  const submenuItems = [
-    { name: 'Board of Directors', href: '/Investors/board-of-directors' },
-    { name: 'Financials', href: '/Investors/financials' },
-    { name: 'Contacts', href: '/Investors/contacts' },
-    { name: 'Rights Issue', href: '/Investors/rights-issue' },
-    { name: 'Announcements', href: '/Investors/announcements' },
-    { name: 'Policies', href: '/Investors/policies' },
-    { name: 'Annual Reports', href: '/Investors/annual-reports' },
-    { name: 'Preferential Issue', href: '/Investors/preferential-issue' },
-  ];
 
-  const businessSubmenuItems = [
-    { name: 'Information Technology', href: '/tech' },
-    { name: 'EPC', href: '/epc' },
-    { name: 'Holistic Healthcare', href: '/healthcare' },
-  ];
 
   const toggleMobileMenu = () => {
     setIsMobileMenuOpen(!isMobileMenuOpen);
@@ -63,7 +48,7 @@ export default function NavigationMenu() {
           </div>
 
           {/* Desktop navigation centered */}
-          <nav className="hidden md:block absolute right-0 ">
+          <nav className="hidden md:block absolute right-0 mr-10">
             <ul className="flex space-x-6 items-end">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li>
               <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>

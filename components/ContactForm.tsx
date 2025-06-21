@@ -86,9 +86,9 @@ const ContactForm: React.FC = () => {
         {/* Contact Section */}
       <div className=" container mx-auto bg-gray-900 text-white py-8 px-2">
         <div className="container mx-auto">
-          <div className="uppercase text-sm mb-4 tracking-wide">Contact Us</div>
-          <h1 className="text-xl md:text-3xl font-bold mb-4">
-            Book a Complimentary Consultation Call with Our Expert to Discuss Your Needs and Explore Our Solutions
+          <div className="uppercase text-sm mb-4 tracking-wide ml-10">Contact Us</div>
+          <h1 className="text-xl md:text-3xl font-bold mb-4 ml-10">
+            Connect with Our Expert to Discuss Your Goals and Uncover the Right Tech Solutions
           </h1>
         </div>
       </div>
@@ -176,14 +176,15 @@ const ContactForm: React.FC = () => {
             {/* Contact Form */}
             <div className="w-full lg:w-1/2 bg-teal-100 ">
               <div className="bg-white p-6 shadow-md rounded-md">
-                <div className="text-center mb-6">
-                  <h2 className="text-lg font-semibold">Schedule a Consultation</h2>
+                
+                { /*<div className="text-center mb-6">
+                  <h2 className="text-lg font-semibold">Schedule a Meeting</h2>
                   <div className="flex justify-center my-2">
                     <div className="bg-teal-500 rounded-full p-1">
                       <Check className="h-4 w-4 text-white" />
                     </div>
                   </div>
-                </div>
+                </div> */ }
                 
                 <form onSubmit={handleSubmit}>
                   <div className="grid grid-cols-2 gap-4 mb-4">
@@ -221,9 +222,10 @@ const ContactForm: React.FC = () => {
                       className="w-full border border-gray-300 rounded p-2"
                     />
                   </div>
-                  
-                  <div className="mb-4">
-                    <label className="block text-sm mb-1">Company email</label>
+
+                                 <div className="grid grid-cols-2 gap-4 mb-4">
+                    <div>
+                      <label className="block text-sm mb-1">Company Email</label>
                     <input
                       type="email"
                       name="email"
@@ -232,10 +234,9 @@ const ContactForm: React.FC = () => {
                       className="w-full border border-gray-300 rounded p-2"
                       required
                     />
-                  </div>
-                  
-                  <div className="mb-4">
-                    <label className="block text-sm mb-1">Phone</label>
+                    </div>
+                    <div>
+                      <label className="block text-sm mb-1">Phone</label>
                     <input
                       type="tel"
                       name="phone"
@@ -243,7 +244,10 @@ const ContactForm: React.FC = () => {
                       onChange={handleChange}
                       className="w-full border border-gray-300 rounded p-2"
                     />
+                    </div>
                   </div>
+                  
+                 
                   
                   <div className="mb-4">
                     <label className="block text-sm mb-1">How Can We Help You?</label>
