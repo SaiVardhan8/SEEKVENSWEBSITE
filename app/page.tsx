@@ -184,10 +184,10 @@ export default function Home() {
                 <p>Stay tuned as we continue to push the boundaries of intelligent data infrastructure with our valued technology partners.
                 </p>
               </p>
-              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
+              {/* <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
               <Button className="bg-teal-600 hover:bg-teal-700">
                 View Conference Highlights
-              </Button></Link>
+              </Button></Link> */}
             </div>
             <div className="relative">
               <img

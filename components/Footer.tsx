@@ -10,21 +10,30 @@ export default function Footer() {
 
       <footer className="bg-gray-800 text-white py-12 px-6">
         <div className="container mx-auto">
-          <div className="grid md:grid-cols-4 gap-8">
+          <div className="grid md:grid-cols-4 gap-8 pl-5">
             <div>
-              <div className="flex items-center space-x-2 mb-4">
-                <div className="w-8 h-8 bg-teal-600 rounded flex items-center justify-center">
-                  <Image
-                    src="/SeekVens_logo.png"
-                    alt="SeekVens Logo"
-                    width={50}
-                    height={50}
-                    className="rounded-md hover:shadow-lg transition-shadow duration-300"
-                  />
-                </div>
-                <span className="font-semibold">Seekvens</span>
+             <div className="logo z-10">
+            <Link href="/">
+              <div className="logo-container flex items-center space-x-1">
+                <Image
+                  src="/SeekVens_logo.png"
+                  alt="SeekVens Logo"
+                  width={50}
+                  height={50}
+                  className="rounded-md hover:shadow-lg transition-shadow duration-300"
+                />
+                <Image
+                  src="/seekvens-logo.png"
+                  alt="Seekvens Logo"
+                  width={150}
+                  height={15}
+                  className="rounded-md hover:shadow-lg transition-shadow duration-300"
+                />
+                <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent opacity-0 hover:opacity-100 transition-opacity duration-500"></div>
               </div>
-              <p className="text-gray-400">
+            </Link>
+          </div>
+              <p className="text-gray-400 p-2">
                 Transforming enterprises through intelligent data solutions and AI innovation.
               </p>
             </div>
@@ -45,8 +54,9 @@ export default function Footer() {
                 <li><a href="/vision">Vision</a></li>
                 <li><a href="/mision">Mission</a></li>
                 <li><a href="/Services">Services</a></li>
-                <li><a href="/events">Events</a></li>
                 <li><a href="/blog">Blog</a></li>
+                <li><a href="/events">Events</a></li>
+                
              
 
               </ul>
@@ -56,14 +66,13 @@ export default function Footer() {
               <h4 className="font-semibold mb-4">Contact</h4>
               <div className="space-y-2 text-gray-400">
 
-                <p className='text-teal-400 font-bold'>sales@seekvens.ai</p>
-                <p>Hyderabad,India</p>
+                <a href="mailto:sales@seekvens.ai" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
               </div>
             </div>
           </div>
 
           <div className="container text-white mx-auto mt-8 pt-4 border-t border-gray-700 text-center text-gray-500 text-sm flex flex-col md:flex-row justify-center items-center gap-4">
-            <p>&copy; 2007-2025 Seekvens All rights reserved</p>
+            <p>&copy; Seekvens All rights reserved</p>
             <div className="flex items-center space-x-4">
               <a href="/terms" className="hover:text-white transition-colors duration-200">Terms & Conditions</a>
               <a href="/privacypolicy" className="hover:text-white transition-colors duration-200">Privacy Policy</a>
