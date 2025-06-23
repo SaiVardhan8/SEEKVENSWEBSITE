@@ -55,7 +55,7 @@ export default function Footer() {
                 <li><a href="/mision">Mission</a></li>
                 <li><a href="/Services">Services</a></li>
                 <li><a href="/blog">Blog</a></li>
-                <li><a href="/events">Events</a></li>
+                {/* <li><a href="/events">Events</a></li> */}
                 
              
 
