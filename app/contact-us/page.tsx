@@ -145,9 +145,9 @@ export default function ContactUs() {
     <section>
       <NavigationMenu />
       <PageMetadata
-        title="Contact Us - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        title="Contact Us - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
         ogUrl="/"
         canonicalUrl="/"
       />

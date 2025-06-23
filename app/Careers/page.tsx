@@ -13,9 +13,9 @@ const HomePage: React.FC = () => {
     <main className="flex flex-col">
       <NavigationMenu />
       <PageMetadata 
-        title="Careers - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        title="Careers - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
         ogUrl="/"
         canonicalUrl="/"
       />

@@ -18,9 +18,9 @@ export default function Business() {
         <section>
             <NavigationMenu />
             <PageMetadata
-                title="Business - Edvenswa Enterprises Website"
-                description="Edvenswa Enterprises"
-                keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+                title="Business - Seekvens AI"
+                description="Seekvens AI"
+                keywords=""
                 ogUrl="/"
                 canonicalUrl="/"
             />

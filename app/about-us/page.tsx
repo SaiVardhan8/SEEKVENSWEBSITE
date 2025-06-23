@@ -20,9 +20,9 @@ export default function AboutUs() {
         />
       </div>
             <PageMetadata 
-        title="About-us - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        title="About-us - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
         ogUrl="/"
         canonicalUrl="/"
       />
