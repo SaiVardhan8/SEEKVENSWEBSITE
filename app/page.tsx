@@ -91,9 +91,9 @@ export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
       <PageMetadata
-        title="Home - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        title="Home - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
         ogUrl="/"
         canonicalUrl="/"
       />
