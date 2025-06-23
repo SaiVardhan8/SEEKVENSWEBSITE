@@ -15,16 +15,16 @@ const MissionPage = () => {
          <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
                         src="/banners/mission_banner.jpg"
-                        alt="Edvenswa Team in Office"
+                        alt=""
                         layout="fill"
                         objectFit="cover"
                         priority
                     />
                 </div>
             <PageMetadata 
-        title="Business - Edvenswa Enterprises Website"
-        description="Edvenswa Enterprises"
-        keywords="Edvenswa Enterprises Software solutions, artificial intelligence, machine learning, business transformation, Edvenswa, AI consulting, enterprise AI"
+        title="Business - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
         ogUrl="/"
         canonicalUrl="/"
       />
