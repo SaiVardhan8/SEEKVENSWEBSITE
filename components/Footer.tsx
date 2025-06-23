@@ -14,12 +14,12 @@ export default function Footer() {
             <div>
              <div className="logo z-10">
             <Link href="/">
-              <div className="logo-container flex items-center space-x-1">
+              <div className="logo-container flex items-center space-x-2">
                 <Image
                   src="/SeekVens_logo.png"
                   alt="SeekVens Logo"
-                  width={50}
-                  height={50}
+                  width={30}
+                  height={30}
                   className="rounded-md hover:shadow-lg transition-shadow duration-300"
                 />
                 <Image
