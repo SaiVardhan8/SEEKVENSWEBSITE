@@ -19,13 +19,13 @@ export default function PageMetadata({
   title,
   description,
   keywords,
-  ogImage = "/images/edvenswa-logo.png",
+  // ogImage = "/images/edvenswa-logo.png",
   ogUrl,
   canonicalUrl,
 }: MetadataProps) {
   // Base URL for canonical links and OG URLs
-  const baseUrl = "https://edvenswa.com";
-  const fullTitle = `${title} | edvenswa.com`;
+  const baseUrl = "https://seekvens.ai";
+  const fullTitle = `${title} | seekvens.ai`;
   
   useEffect(() => {
     // Update document title
@@ -58,10 +58,10 @@ export default function PageMetadata({
     }
     
     // Update OG image
-    const ogImageEl = document.querySelector('meta[property="og:image"]');
-    if (ogImageEl) {
-      ogImageEl.setAttribute('content', ogImage);
-    }
+    // const ogImageEl = document.querySelector('meta[property="og:image"]');
+    // if (ogImageEl) {
+    //   ogImageEl.setAttribute('content', ogImage);
+    // }
     
     // Update OG URL
     const ogUrlEl = document.querySelector('meta[property="og:url"]');
@@ -82,17 +82,17 @@ export default function PageMetadata({
     }
     
     // Update Twitter image
-    const twitterImage = document.querySelector('meta[name="twitter:image"]');
-    if (twitterImage) {
-      twitterImage.setAttribute('content', ogImage);
-    }
+    // const twitterImage = document.querySelector('meta[name="twitter:image"]');
+    // if (twitterImage) {
+    //   twitterImage.setAttribute('content', ogImage);
+    // }
     
     // Update canonical URL
     const canonicalElement = document.querySelector('link[rel="canonical"]') as HTMLLinkElement;
     if (canonicalElement && canonicalUrl) {
       canonicalElement.href = `${baseUrl}${canonicalUrl}`;
     }
-  }, [title, description, keywords, ogImage, ogUrl, canonicalUrl, fullTitle]);
+  }, [title, description, keywords, ogUrl, canonicalUrl, fullTitle]);
 
   return (
     <Script id="structured-data" type="application/ld+json">
@@ -103,7 +103,7 @@ export default function PageMetadata({
           "name": "${fullTitle}",
           "description": "${description}",
           "url": "${baseUrl}${ogUrl || ''}",
-          "image": "${ogImage}"
+         
         }
       `} 
     </Script>
