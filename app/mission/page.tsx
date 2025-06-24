@@ -14,7 +14,7 @@ const MissionPage = () => {
          <NavigationMenu />
          <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
-                        src="/banners/mission_banner.jpg"
+                        src="/banners/mission_b.jpg"
                         alt=""
                         layout="fill"
                         objectFit="cover"
