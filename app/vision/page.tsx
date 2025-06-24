@@ -11,7 +11,7 @@ const VisionPage = () => {
   <NavigationMenu />
   <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
-                        src="/banners/vision_banner.jpg"
+                        src="/vision_b.jpg"
                         alt="Edvenswa Team in Office"
                         layout="fill"
                         objectFit="cover"
