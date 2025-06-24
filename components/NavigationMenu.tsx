@@ -51,13 +51,37 @@ export default function NavigationMenu() {
           <nav className="hidden md:block absolute right-0 mr-10">
             <ul className="flex space-x-6 items-end">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li>
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>
-              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors">Vision</Link></li>
-              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li>
+              {/* <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors">Vision</Link></li> */}
+              {/* <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li> */}
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors">Services</Link></li>
-              {/* <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li> */}
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li>
               {/* <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li> */}
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li>
+              {/* <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li> */}
+              <li
+                className="relative group"
+                onMouseEnter={() => setShowSubmenu(true)}
+                onMouseLeave={() => setShowSubmenu(false)}
+              >
+                <button className="flex items-center text-gray-600 hover:text-blue-500 transition-colors">
+                  Company {showSubmenu ? <ChevronUp className="ml-1 w-4 h-4" /> : <ChevronDown className="ml-1 w-4 h-4" />}
+                </button>
+                {showSubmenu && (
+                  <ul className="absolute top-full left-0 mt-2 w-40 bg-white shadow-lg rounded-md z-50">
+                    <li>
+                      <Link href="/vision" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Vision</Link>
+                    </li>
+                    <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>
+
+                    <li>
+                      <Link href="/mission" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Mission</Link>
+                    </li>
+                    <li>
+                      <Link href="/contact-us" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Contact</Link>
+                    </li>
+                  </ul>
+                )}
+              </li>
+
             </ul>
           </nav>
 
@@ -76,13 +100,28 @@ export default function NavigationMenu() {
           <div className="md:hidden bg-white shadow-md">
             <ul className="flex flex-col space-y-4 p-4">
               <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Home</Link></li>
-              <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>About</Link></li>
-              <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Vision</Link></li>
-              <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Mission</Link></li>
+              {/* <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Vision</Link></li> */}
+              {/* <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Mission</Link></li> */}
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Services</Link></li>
-              {/* <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li> */}
+              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li>
               {/* <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Events</Link></li> */}
-              <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Contact</Link></li>
+              {/* <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Contact</Link></li> */}
+              <li>
+                <button
+                  onClick={() => setMobileBusinessSubmenuOpen(!mobileBusinessSubmenuOpen)}
+                  className="flex items-center justify-between w-full text-left text-gray-600 hover:text-blue-500"
+                >
+                  Company {mobileBusinessSubmenuOpen ? <ChevronUp className="w-4 h-4" /> : <ChevronDown className="w-4 h-4" />}
+                </button>
+                {mobileBusinessSubmenuOpen && (
+                  <ul className="pl-4 mt-2 space-y-2">
+                    <li><Link href="/vision" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
+                    <li><Link href="/mission" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
+                    <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
+                    <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>About</Link></li>
+                  </ul>
+                )}
+              </li>
             </ul>
           </div>
         )}
