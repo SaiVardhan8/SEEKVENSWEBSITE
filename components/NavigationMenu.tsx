@@ -50,11 +50,13 @@ export default function NavigationMenu() {
           {/* Desktop navigation centered */}
           <nav className="hidden md:block absolute right-0 mr-10">
             <ul className="flex space-x-6 items-end">
-              <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li>
+              {/* <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors">Home</Link></li> */}
               {/* <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors">Vision</Link></li> */}
               {/* <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors">Mission</Link></li> */}
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors">Services</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li>
+              <li><Link href="/Solutions" className="text-gray-600 hover:text-blue-500 transition-colors">Solutions</Link></li>
+              <li><Link href="/Insights" className="text-gray-600 hover:text-blue-500 transition-colors">Insights</Link></li>
+              {/* <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors">Blog</Link></li> */}
               {/* <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors">Events</Link></li> */}
               {/* <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li> */}
               <li
@@ -70,7 +72,7 @@ export default function NavigationMenu() {
                     <li>
                       <Link href="/vision" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Vision</Link>
                     </li>
-                    <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors">About</Link></li>
+                    <li><Link href="/about-us" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">About</Link></li>
 
                     <li>
                       <Link href="/mission" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Mission</Link>
@@ -99,11 +101,13 @@ export default function NavigationMenu() {
         {isMobileMenuOpen && (
           <div className="md:hidden bg-white shadow-md">
             <ul className="flex flex-col space-y-4 p-4">
-              <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Home</Link></li>
+              {/* <li><Link href="/" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Home</Link></li> */}
               {/* <li><Link href="/vision" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Vision</Link></li> */}
               {/* <li><Link href="/mission" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Mission</Link></li> */}
               <li><Link href="/Services" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Services</Link></li>
-              <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li>
+              <li><Link href="/Solutions" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Solutions</Link></li>
+              <li><Link href="/Insights" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Insights</Link></li>
+              {/* <li><Link href="/blog" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Blog</Link></li> */}
               {/* <li><Link href="/events" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Events</Link></li> */}
               {/* <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>Contact</Link></li> */}
               <li>
@@ -118,7 +122,7 @@ export default function NavigationMenu() {
                     <li><Link href="/vision" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Vision</Link></li>
                     <li><Link href="/mission" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Mission</Link></li>
                     <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500" onClick={toggleMobileMenu}>Contact</Link></li>
-                    <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 transition-colors" onClick={toggleMobileMenu}>About</Link></li>
+                    <li><Link href="/about-us" className="text-gray-600 hover:text-blue-500 " onClick={toggleMobileMenu}>About</Link></li>
                   </ul>
                 )}
               </li>
