@@ -37,18 +37,18 @@ const menuItems: MenuItem[] = [
     icon: <PanelTop className="w-5 h-5" />,
     roles: ['hr', 'cms user'],
   },
-  {
-    title: 'Job Posts',
-    path: '/Admin-jobs-panel/',
-    icon: <Briefcase className="w-5 h-5" />,
-    roles: ['hr', 'recruiter'],
-  },
-  {
-    title: 'Investor Docs',
-    path: '/admin/Investors',
-    icon: <File className="w-5 h-5" />,
-    roles: ['hr', 'investor'],
-  },
+  // {
+  //   title: 'Job Posts',
+  //   path: '/Admin-jobs-panel/',
+  //   icon: <Briefcase className="w-5 h-5" />,
+  //   roles: ['hr', 'recruiter'],
+  // },
+  // {
+  //   title: 'Investor Docs',
+  //   path: '/admin/Investors',
+  //   icon: <File className="w-5 h-5" />,
+  //   roles: ['hr', 'investor'],
+  // },
    {
     title: 'Events',
     path: '/Admin-event-panel',

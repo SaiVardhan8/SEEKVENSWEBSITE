@@ -31,7 +31,7 @@ const Blog = () => {
 
         // Ensure the response is an array
         if (Array.isArray(data)) {
-          setBlogPosts(data);
+          setBlogPosts(data.reverse());
           console.log("Fetched blog posts:", JSON.stringify(data));
         } else {
           console.error("Invalid data format: Expected an array");
@@ -136,7 +136,7 @@ const Blog = () => {
                 <div
                   className="h-48 bg-gray-200 relative"
                   style={{
-                    backgroundImage: `url(${post.blog_image})`,
+                    backgroundImage: `url(${post.blog_image ? post.blog_image : '/SeekVens_logo.png'})`,
                     backgroundSize: "cover",
                     backgroundPosition: "center",
                   }}
