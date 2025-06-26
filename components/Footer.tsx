@@ -66,7 +66,7 @@ export default function Footer() {
               <h4 className="font-semibold mb-4">Contact</h4>
               <div className="space-y-2 text-gray-400">
                 <a
-                  href="mailto:sales@seekvens.ai"
+                  href="mailto:sales@seekvens.ai?subject=Contact%20Enquiry"
                   className="text-xl text-teal-400 hover:text-teal-300 mb-8 block"
                 >
                   sales@seekvens.ai
