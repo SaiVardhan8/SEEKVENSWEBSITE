@@ -186,7 +186,7 @@ export default function ContactUs() {
           <p className="text-xl mb-8 opacity-90">
             Partner with Seekvens.ai for expert implementation and managed services that maximize the value of your data investments.
           </p>
-          <a href="mailto:sales@seekvens.ai" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
+          <a href="mailto:sales@seekvens.ai?subject=Contact%20Enquiry" className="text-xl text-teal-400 hover:text-teal-300 mb-8 block">sales@seekvens.ai</a>
         
         </div>
       </section>
