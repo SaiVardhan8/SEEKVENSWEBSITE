@@ -11,7 +11,7 @@ import NavigationMenu from '@/components/NavigationMenu';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap,Settings, Map, Calendar,Clock,Locate,User,Badge ,BadgeCheck,ArrowRight,ChevronRight,MapPin} from "lucide-react";
+import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap, Settings, Map, Calendar, Clock, Locate, User, Badge, BadgeCheck, ArrowRight, ChevronRight, MapPin } from "lucide-react";
 
 const SimpleImageSlider = () => {
   const images = [
@@ -101,7 +101,7 @@ export default function Home() {
       <NavigationMenu />
       <section className="relative bg-teal-800 text-white py-20 overflow-hidden">
         {/* Banner Image */}
-        <div 
+        <div
           className="absolute inset-0 bg-cover bg-center bg-no-repeat"
           style={{
             backgroundImage: `url('https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?ixlib=rb-4.0.3&auto=format&fit=crop&w=2000&q=80')`
@@ -109,7 +109,7 @@ export default function Home() {
         />
         {/* Dark overlay for text readability */}
         <div className="absolute inset-0 bg-teal-900/70" />
-        
+
         {/* Content */}
         <div className="container mx-auto relative z-10 px-4">
           <h1 className="text-5xl font-bold mb-6">
@@ -119,16 +119,16 @@ export default function Home() {
           <p className="text-xl mb-8 opacity-90">
             Transform your data infrastructure with Snowflake and Cribl. Streamline, analyze, and optimize your data pipeline for maximum business value.
           </p>
-          <a 
-            className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3 font-semibold inline-flex items-center transition-colors duration-200 rounded-md" 
-            href="/contact-us"
+          <a
+            className="bg-teal-500 hover:bg-teal-400 text-white px-8 py-3 font-semibold inline-flex items-center transition-colors duration-200 rounded-md"
+            href="mailto:sales@seekvens.ai?subject=Get%20Started%20with%20Seekvens.ai"
           >
-            Get Started   
+            Get Started
             <ArrowRight className="ml-2" />
           </a>
         </div>
       </section>
-      
+
 
       <section className="py-16 px-6">
         <div className="container mx-auto">
@@ -179,10 +179,11 @@ export default function Home() {
               <p className="text-gray-600 mb-6">
                 Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
               </p>
-              <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
-              <Button className="bg-blue-600 hover:bg-blue-700">
-                Register Now
-              </Button></Link>
+              <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Pit%20Stop%20Meeting%20Request"
+                className="text-gray-600 hover:text-blue-500 transition-colors">
+                <Button className="bg-blue-600 hover:bg-blue-700">
+                  Register Now
+                </Button></Link>
             </div>
           </div>
         </div>
@@ -215,15 +216,16 @@ export default function Home() {
                   </svg> */}
                   <span>October 13–15, 2025</span>
                 </div>
-                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors ">
-                <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
-                  <span>Schedule a Meeting</span>
-                  <ChevronRight></ChevronRight>
+                <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Con%202025%20Meeting%20Request"
+                  className="text-gray-600 hover:text-blue-500 transition-colors ">
+                  <button className="bg-white text-teal-800 px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
+                    <span>Schedule a Meeting</span>
+                    <ChevronRight></ChevronRight>
 
-                  {/* <svg  className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    {/* <svg  className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
                   </svg> */}
-                </button></Link>
+                  </button></Link>
               </div>
 
             </div>
@@ -249,8 +251,8 @@ export default function Home() {
             </div>
             <div >
               <div className="inline-flex items-center bg-teal-700 text-teal-1000 rounded-full px-4 py-1 mb-6">
-              
-              <span className="text-sm font-semibold">Limited Time Offer</span></div>
+
+                <span className="text-sm font-semibold">Limited Time Offer</span></div>
 
               <h3 className="text-3xl font-bold text-white mb-4">LEAP Program</h3>
               <p className="text-gray-600 mb-6 text-white">
@@ -272,13 +274,14 @@ export default function Home() {
                     </li>
                   ))}
                 </ul>
-                <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
-                <button className="bg-white  px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
-                  <span className="text-teal-800">Start Free Trial</span>
-                  <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
-                  </svg>
-                </button></Link>
+                <Link href="mailto:sales@seekvens.ai?subject=Start%20LEAP%20Free%20Trial"
+                  className="text-gray-600 hover:text-blue-500 transition-colors">
+                  <button className="bg-white  px-5 py-2 rounded-lg font-medium flex items-center space-x-2 hover:bg-teal-100 transition">
+                    <span className="text-teal-800">Start Free Trial</span>
+                    <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 5l7 7-7 7" />
+                    </svg>
+                  </button></Link>
               </div>
 
 
@@ -302,20 +305,21 @@ export default function Home() {
               </div><h3 className="text-2xl font-bold mb-2">70+</h3><p className="text-gray-600">Cribl Certified Users</p></div>
               <div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
                 <Settings></Settings>
-                </div>
+              </div>
                 <h3 className="text-2xl font-bold mb-2">50+</h3><p className="text-gray-600">Cribl Certified Admins</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-8 w-8 text-teal-600">
-                  <circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
-                  <h3 className="text-2xl font-bold mb-2">120+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
-                    
-               <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
+                    <circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
+                <h3 className="text-2xl font-bold mb-2">120+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+
+                  <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
             </div><div className="mt-12 text-center">
-               <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
-              <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts
-                <ArrowRight className="ml-2"></ArrowRight>
-          
-              </button>
-                   </Link>
+              <Link href="mailto:sales@seekvens.ai?subject=Get%20Started%20with%20Seekvens.ai"
+ className="text-gray-600 hover:text-blue-500 transition-colors">
+                <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts
+                  <ArrowRight className="ml-2"></ArrowRight>
+
+                </button>
+              </Link>
             </div>
           </div>
 
@@ -487,8 +491,8 @@ export default function Home() {
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
         </svg>
       </button>
-       <Footer/>
+      <Footer />
     </div>
-   
+
   );
 }
