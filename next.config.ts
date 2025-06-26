@@ -55,6 +55,7 @@ const config: NextConfig = {
       '@/components': path.resolve(__dirname, 'components'),
       '@/components/ui': path.resolve(__dirname, 'components/ui'),
       '@/components/layouts': path.resolve(__dirname, 'components/layouts'),
+      '@/lib': path.resolve(__dirname, 'lib'), // <-- add this line
     };
 
     return config;

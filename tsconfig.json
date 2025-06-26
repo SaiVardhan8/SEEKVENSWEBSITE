@@ -41,6 +41,9 @@
       ],
       "@/components/layouts/*": [
         "./components/layouts/*"
+      ],
+      "@/lib/*": [
+        "./lib/*"
       ]
     },
     "forceConsistentCasingInFileNames": true,
