@@ -11,7 +11,7 @@ import PageMetadata from '@/components/PageMetaData';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
-import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap, RefreshCcw, Code, Server } from "lucide-react";
+import { Activity, Brain, ShieldCheck, Factory, ShoppingCart, Server } from "lucide-react";
 
 
 export default function Business() {
@@ -55,27 +55,27 @@ export default function Business() {
                             <Card>
                                 <CardHeader>
                                     <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                                        <RefreshCcw className="w-6 h-6 text-blue-600" />
+                                        <Server className="w-6 h-6 text-blue-600" />
                                     </div>
-                                    <CardTitle>Alteryx to Dataiku Migration</CardTitle>
+                                    <CardTitle>Seekvens LogHub</CardTitle>
                                 </CardHeader>
                                 <CardContent>
                                     <CardDescription>
-                                        Shift from Alteryx to Dataiku effortlessly using seekvens.ai’s accelerator designed to cut complexity and speed up deployment.
+                                        Unified observability pipeline for log ingestion, enrichment, and routing.
                                     </CardDescription>
                                 </CardContent>
                             </Card>
 
                             <Card>
                                 <CardHeader>
-                                    <div className="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mb-4">
-                                        <Code className="w-6 h-6 text-purple-600" />
+                                    <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
+                                        <ShoppingCart className="w-6 h-6 text-indigo-600" />
                                     </div>
-                                    <CardTitle>SQL-to-Databricks Converter</CardTitle>
+                                    <CardTitle>Seekvens StoreSight</CardTitle>
                                 </CardHeader>
                                 <CardContent>
                                     <CardDescription>
-                                        Tackle legacy SQL with confidence. Our automated engine translates your code into Databricks-native workflows in minutes.
+                                        Retail and CPG observability across POS, inventory, and digital channels.
                                     </CardDescription>
                                 </CardContent>
                             </Card>
@@ -83,17 +83,60 @@ export default function Business() {
                             <Card>
                                 <CardHeader>
                                     <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                                        <Server className="w-6 h-6 text-green-600" />
+                                        <Factory className="w-6 h-6 text-green-600" />
                                     </div>
-                                    <CardTitle>Multi-Source Data Ingestion</CardTitle>
+                                    <CardTitle>Seekvens FactoryPulse</CardTitle>
                                 </CardHeader>
                                 <CardContent>
                                     <CardDescription>
-                                        Connect, normalize, and onboard data from any platform using seekvens.ai’s plug-and-play ingestion framework built for scale.
+                                        Real-time OT/IT integration and anomaly detection for smart manufacturing.
+                                    </CardDescription>
+                                </CardContent>
+                            </Card>
+
+                            <Card>
+                                <CardHeader>
+                                    <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
+                                        <ShieldCheck className="w-6 h-6 text-yellow-600" />
+                                    </div>
+                                    <CardTitle>Seekvens AuditStream</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>
+                                        Log replay, retention, and compliance engine for security and governance.
+                                    </CardDescription>
+                                </CardContent>
+                            </Card>
+
+                            <Card>
+                                <CardHeader>
+                                    <div className="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
+                                        <Brain className="w-6 h-6 text-pink-600" />
+                                    </div>
+                                    <CardTitle>Seekvens InsightAI</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>
+                                        AI-augmented observability with natural language pipelines and root cause intelligence.
+                                    </CardDescription>
+                                </CardContent>
+                            </Card>
+
+                            <Card>
+                                <CardHeader>
+                                    <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
+                                        <Activity className="w-6 h-6 text-red-600" />
+                                    </div>
+                                    <CardTitle>Seekvens FHIRBridge</CardTitle>
+                                </CardHeader>
+                                <CardContent>
+                                    <CardDescription>
+                                        Real-time HL7, EDI, CDA, and FHIR conversion for healthcare interoperability.
                                     </CardDescription>
                                 </CardContent>
                             </Card>
                         </div>
+
 
 
                     </div>

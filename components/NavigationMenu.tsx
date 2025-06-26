@@ -61,14 +61,15 @@ export default function NavigationMenu() {
               {/* <li><Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">Contact</Link></li> */}
               <li
                 className="relative group"
-                onMouseEnter={() => setShowSubmenu(true)}
-                onMouseLeave={() => setShowSubmenu(false)}
+                // onMouseEnter={() => setShowSubmenu(true)}
+                // onMouseLeave={() => setShowSubmenu(false)}
+                 onClick={() => setShowSubmenu(prev => !prev)}
               >
                 <button className="flex items-center text-gray-600 hover:text-blue-500 transition-colors">
                   Company {showSubmenu ? <ChevronUp className="ml-1 w-4 h-4" /> : <ChevronDown className="ml-1 w-4 h-4" />}
                 </button>
                 {showSubmenu && (
-                  <ul className="absolute top-full left-0 mt-2 w-40 bg-white shadow-lg rounded-md z-50">
+                  <ul className="absolute top-full left-0 mt-1 w-40 bg-white shadow-lg rounded-md z-50">
                     <li>
                       <Link href="/vision" className="block px-4 py-2 hover:bg-blue-50 text-gray-700">Vision</Link>
                     </li>
