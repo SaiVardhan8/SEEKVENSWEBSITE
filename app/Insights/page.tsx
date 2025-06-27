@@ -1,20 +1,48 @@
-
-
-
-
 "use client"
 import React from 'react';
+import { useRouter } from 'next/navigation';
 import NavigationMenu from '@/components/NavigationMenu';
 import Footer from '@/components/Footer';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
 import Image from 'next/image';
-import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap, Book, Video } from "lucide-react";
 
+const insightsData = [
+    {
+        href: "/",
+        icon: <Globe className="w-6 h-6 text-indigo-600" />,
+        title: "Thought Leadership",
+        description: "Insights and expertise to navigate the future of AI and data innovation — from strategic trends to disruptive technologies.",
+        bgColor: "bg-indigo-100"
+    },
+    {
+        href: "/",
+        icon: <CheckCircle className="w-6 h-6 text-green-600" />,
+        title: "Client Impact Stories",
+        description: "Real stories, real results. See how organizations are transforming with Cribl's data solutions and driving measurable impact.",
+        bgColor: "bg-green-100"
+    },
+    {
+        href: "/blog",
+        icon: <Book className="w-6 h-6 text-yellow-600" />,
+        title: "Blog",
+        description: "Your go-to source for the latest in AI and data engineering — news, tutorials, and thought-provoking commentary.",
+        bgColor: "bg-yellow-100"
+    },
+    {
+        href: "/",
+        icon: <Video className="w-6 h-6 text-red-600" />,
+        title: "Events",
+        description: "On-demand sessions exploring AI innovation, observability best practices, and deep dives into real-world architectures.",
+        bgColor: "bg-red-100"
+    }
+];
 
 export default function Business() {
+    const router = useRouter();
+
     return (
         <section>
             <NavigationMenu />
@@ -27,8 +55,6 @@ export default function Business() {
             />
 
             <div>
-
-
                 <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
                         src="/banners/insights_banner.jpg"
@@ -52,68 +78,28 @@ export default function Business() {
                         </div>
 
                         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                            <Card>
-                                <CardHeader>
-                                    <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
-                                        <Globe className="w-6 h-6 text-indigo-600" />
-                                    </div>
-                                    <CardTitle>Thought Leadership</CardTitle>
-                                </CardHeader>
-                                <CardContent>
-                                    <CardDescription>
-                                        Insights and expertise to navigate the future of AI and data innovation — from strategic trends to disruptive technologies.
-                                    </CardDescription>
-                                </CardContent>
-                            </Card>
-
-                            <Card>
-                                <CardHeader>
-                                    <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                                        <CheckCircle className="w-6 h-6 text-green-600" />
-                                    </div>
-                                    <CardTitle>Client Impact Stories</CardTitle>
-                                </CardHeader>
-                                <CardContent>
-                                    <CardDescription>
-                                        Real stories, real results. See how organizations are transforming with Cribl’s data solutions and driving measurable impact.
-                                    </CardDescription>
-                                </CardContent>
-                            </Card>
-
-                            <Link href="/blog" passHref>
-                                
-                                    <Card>
+                            {insightsData.map((insight, index) => (
+                                <div
+                                    key={index}
+                                    className="cursor-pointer transition-all duration-300 hover:scale-105"
+                                    onClick={() => router.push(insight.href)}
+                                >
+                                    <Card className="h-full hover:shadow-lg">
                                         <CardHeader>
-                                            <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
-                                                <Book className="w-6 h-6 text-yellow-600" />
+                                            <div className={`w-12 h-12 ${insight.bgColor} rounded-lg flex items-center justify-center mb-4`}>
+                                                {insight.icon}
                                             </div>
-                                            <CardTitle>Blog</CardTitle>
+                                            <CardTitle>{insight.title}</CardTitle>
                                         </CardHeader>
                                         <CardContent>
                                             <CardDescription>
-                                                Your go-to source for the latest in AI and data engineering — news, tutorials, and thought-provoking commentary.
+                                                {insight.description}
                                             </CardDescription>
                                         </CardContent>
                                     </Card>
-                               
-                            </Link>
-
-                            <Card>
-                                <CardHeader>
-                                    <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
-                                        <Video className="w-6 h-6 text-red-600" />
-                                    </div>
-                                    <CardTitle>Events</CardTitle>
-                                </CardHeader>
-                                <CardContent>
-                                    <CardDescription>
-                                        On-demand sessions exploring AI innovation, observability best practices, and deep dives into real-world architectures.
-                                    </CardDescription>
-                                </CardContent>
-                            </Card>
+                                </div>
+                            ))}
                         </div>
-
-
                     </div>
                 </section>
 
@@ -128,8 +114,6 @@ export default function Business() {
                 </button>
                 <Footer />
             </div>
-
         </section>
     );
 }
-
