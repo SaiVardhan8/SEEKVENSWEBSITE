@@ -1,20 +1,62 @@
-
-
-
-
 "use client"
 import React from 'react';
+import { useRouter } from 'next/navigation';
 import NavigationMenu from '@/components/NavigationMenu';
 import Footer from '@/components/Footer';
 import ContactForm from '@/components/ContactForm';
 import PageMetadata from '@/components/PageMetaData';
 import Image from 'next/image';
-import Link from 'next/link';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Activity, Brain, ShieldCheck, Factory, ShoppingCart, Server } from "lucide-react";
 
+const solutionsData = [
+    {
+        href: "/Solutions/Seekvens-LogHub",
+        icon: <Server className="w-6 h-6 text-blue-600" />,
+        title: "LogHub",
+        description: "Unified observability pipeline for log ingestion, enrichment, and routing.",
+        bgColor: "bg-blue-100"
+    },
+    {
+        href: "/Solutions/Seekvens-StoreSight",
+        icon: <ShoppingCart className="w-6 h-6 text-indigo-600" />,
+        title: "StoreSight",
+        description: "Retail and CPG observability across POS, inventory, and digital channels.",
+        bgColor: "bg-indigo-100"
+    },
+    {
+        href: "/Solutions/Seekvens-FactoryPulse",
+        icon: <Factory className="w-6 h-6 text-green-600" />,
+        title: "FactoryPulse",
+        description: "Real-time OT/IT integration and anomaly detection for smart manufacturing.",
+        bgColor: "bg-green-100"
+    },
+    {
+        href: "/Solutions/Seekvens-AuditStream",
+        icon: <ShieldCheck className="w-6 h-6 text-yellow-600" />,
+        title: "AuditStream",
+        description: "Log replay, retention, and compliance engine for security and governance.",
+        bgColor: "bg-yellow-100"
+    },
+    {
+        href: "/Solutions/Seekvens-InsightAI",
+        icon: <Brain className="w-6 h-6 text-pink-600" />,
+        title: "InsightAI",
+        description: "AI-augmented observability with natural language pipelines and root cause intelligence.",
+        bgColor: "bg-pink-100"
+    },
+    {
+        href: "/Solutions/Seekvens-FHIRBridge",
+        icon: <Activity className="w-6 h-6 text-red-600" />,
+        title: "FHIRBridge",
+        description: "Real-time HL7, EDI, CDA, and FHIR conversion for healthcare interoperability.",
+        bgColor: "bg-red-100"
+    }
+];
 
 export default function Business() {
+    const router = useRouter();
+
     return (
         <section>
             <NavigationMenu />
@@ -27,8 +69,6 @@ export default function Business() {
             />
 
             <div>
-
-
                 <div className="w-full h-64 md:h-96 relative bg-gray-200">
                     <Image
                         src="/banners/solutions_banner.jpg"
@@ -52,100 +92,28 @@ export default function Business() {
                         </div>
 
                         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
-                            <Link href="/Solutions/Seekvens-LogHub">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mb-4">
-                                            <Server className="w-6 h-6 text-blue-600" />
-                                        </div>
-                                        <CardTitle>LogHub</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            Unified observability pipeline for log ingestion, enrichment, and routing.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
-                            <Link href="/Solutions/Seekvens-StoreSight">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mb-4">
-                                            <ShoppingCart className="w-6 h-6 text-indigo-600" />
-                                        </div>
-                                        <CardTitle>StoreSight</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            Retail and CPG observability across POS, inventory, and digital channels.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
-                            <Link href="/Solutions/Seekvens-FactoryPulse">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mb-4">
-                                            <Factory className="w-6 h-6 text-green-600" />
-                                        </div>
-                                        <CardTitle>FactoryPulse</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            Real-time OT/IT integration and anomaly detection for smart manufacturing.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
-                            <Link href="/Solutions/Seekvens-AuditStream">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mb-4">
-                                            <ShieldCheck className="w-6 h-6 text-yellow-600" />
-                                        </div>
-                                        <CardTitle>AuditStream</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            Log replay, retention, and compliance engine for security and governance.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
-                            <Link href="/Solutions/Seekvens-InsightAI">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-pink-100 rounded-lg flex items-center justify-center mb-4">
-                                            <Brain className="w-6 h-6 text-pink-600" />
-                                        </div>
-                                        <CardTitle>InsightAI</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            AI-augmented observability with natural language pipelines and root cause intelligence.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
-                            <Link href="/Solutions/Seekvens-FHIRBridge">
-                                <Card>
-                                    <CardHeader>
-                                        <div className="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mb-4">
-                                            <Activity className="w-6 h-6 text-red-600" />
-                                        </div>
-                                        <CardTitle>FHIRBridge</CardTitle>
-                                    </CardHeader>
-                                    <CardContent>
-                                        <CardDescription>
-                                            Real-time HL7, EDI, CDA, and FHIR conversion for healthcare interoperability.
-                                        </CardDescription>
-                                    </CardContent>
-                                </Card>
-                            </Link>
+                            {solutionsData.map((solution, index) => (
+                                <div
+                                    key={index}
+                                    className="cursor-pointer transition-all duration-300 hover:scale-105"
+                                    onClick={() => router.push(solution.href)}
+                                >
+                                    <Card className="h-full hover:shadow-lg">
+                                        <CardHeader>
+                                            <div className={`w-12 h-12 ${solution.bgColor} rounded-lg flex items-center justify-center mb-4`}>
+                                                {solution.icon}
+                                            </div>
+                                            <CardTitle>{solution.title}</CardTitle>
+                                        </CardHeader>
+                                        <CardContent>
+                                            <CardDescription>
+                                                {solution.description}
+                                            </CardDescription>
+                                        </CardContent>
+                                    </Card>
+                                </div>
+                            ))}
                         </div>
-
-
-
                     </div>
                 </section>
 
@@ -160,8 +128,6 @@ export default function Business() {
                 </button>
                 <Footer />
             </div>
-
         </section>
     );
 }
-
