@@ -10,7 +10,7 @@ WORKDIR /app
 # 3. Copy only package manifests & install dependencies
 COPY package.json package-lock.json ./
 # Use npm ci in production for clean, reproducible builds
-RUN npm ci --production
+RUN npm install
 
 # 4. Copy source, build the app
 COPY . .
