@@ -6,6 +6,16 @@ import {
   ArrowLeft, Calendar, Clock, Bookmark, Eye,
   Tag, User, Twitter, Facebook, Linkedin, Link2
 } from "lucide-react";
+
+import {
+  FacebookShareButton,
+  LinkedinShareButton,
+  TwitterShareButton,
+  FacebookIcon,
+  TwitterIcon,
+  LinkedinIcon,
+} from 'next-share';
+
 import { motion } from "framer-motion";
 import NavigationMenu from "@/components/NavigationMenu";
 import Footer from "@/components/Footer";
@@ -129,19 +139,44 @@ const BlogPostDetail = () => {
                   {/* <div className="flex items-center"><Clock size={16} className="mr-2" /><span>{blogPost.readTime || "5 min read"}</span></div> */}
                   {/* <div className="flex items-center"><Eye size={16} className="mr-2" /><span>{blogPost.views || 0} views</span></div> */}
                 </div>
-                <div className="flex items-center justify-between border-b pb-6">
-                  <div className="flex items-center space-x-4">
-                    <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Share:</span>
-                    <button onClick={() => handleShare('twitter')} className="p-2 rounded-full bg-blue-100 text-blue-600 hover:bg-blue-200"><Twitter size={16} /></button>
-                    <button onClick={() => handleShare('facebook')} className="p-2 rounded-full bg-blue-100 text-blue-800 hover:bg-blue-200"><Facebook size={16} /></button>
-                    <button onClick={() => handleShare('linkedin')} className="p-2 rounded-full bg-blue-100 text-blue-700 hover:bg-blue-200"><Linkedin size={16} /></button>
-                    <button onClick={() => handleShare('copy')} className="p-2 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200"><Link2 size={16} /></button>
-                  </div>
-                  <button onClick={() => setIsBookmarked(!isBookmarked)}
-                    className={`p-2 rounded-full transition-colors ${isBookmarked ? 'bg-[#019c9d] text-white' : 'bg-gray-100 text-gray-600 hover:bg-gray-200'}`}>
-                    <Bookmark size={16} className={isBookmarked ? 'fill-current' : ''} />
+                <div className="flex items-center space-x-4">
+                  <span className="text-sm font-medium text-gray-700 dark:text-gray-300">Share:</span>
+
+                  <TwitterShareButton
+                    url={typeof window !== 'undefined' ? window.location.href : ''}
+                    title={`${blogPost.blog_title} - ${blogPost.blog_content.substring(0, 100)}...`}
+                  >
+                    <TwitterIcon size={32} round />
+                  </TwitterShareButton>
+
+                  <FacebookShareButton
+                    url={typeof window !== 'undefined' ? window.location.href : ''}
+                    quote={`${blogPost.blog_title} - ${blogPost.blog_content.substring(0, 100)}...`}
+                    hashtag="#SeekvensBlog"
+                  >
+                    <FacebookIcon size={32} round />
+                  </FacebookShareButton>
+
+                  <LinkedinShareButton
+                    url={typeof window !== 'undefined' ? window.location.href : ''}
+                    title={blogPost.blog_title}
+                    summary={`${blogPost.blog_content.substring(0, 200)}...`}
+                    source="Seekvens"
+                  >
+                    <LinkedinIcon size={32} round />
+                  </LinkedinShareButton>
+
+                  <button
+                    onClick={() => {
+                      navigator.clipboard.writeText(window.location.href);
+                      alert("Link copied to clipboard!");
+                    }}
+                    className="p-2 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200"
+                  >
+                    <Link2 size={16} />
                   </button>
                 </div>
+
               </div>
             </motion.div>
           </div>
