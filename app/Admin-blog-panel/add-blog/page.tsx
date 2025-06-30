@@ -3,13 +3,14 @@
 import React, { useState, useEffect, Suspense } from "react";
 
 import AdminLayout from '@/components/layouts/AdminLayout';
-import { 
-  Plus, 
-  Edit3, 
-  Trash2, 
-  Save, 
-  X, 
-  Book, 
+import RichTextEditor from "@/components/RichTextEditor";
+import {
+  Plus,
+  Edit3,
+  Trash2,
+  Save,
+  X,
+  Book,
   Image as ImageIcon,
   Calendar,
   Tag,
@@ -18,7 +19,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { 
+import {
   Select,
   SelectContent,
   SelectItem,
@@ -30,7 +31,7 @@ import { useRouter, useSearchParams } from 'next/navigation';
 
 interface BlogFormData {
   blog_title: string;
-  slug:string;
+  slug: string;
   blog_content: string;
   blog_image: string;
   blog_cateogry: string;
@@ -53,7 +54,7 @@ const AddBlogContent = () => {
   const [imagePreview, setImagePreview] = useState("");
   const [formData, setFormData] = useState<BlogFormData>({
     blog_title: "",
-    slug:"",
+    slug: "",
     blog_content: "",
     blog_image: "",
     blog_cateogry: "",
@@ -65,7 +66,7 @@ const AddBlogContent = () => {
 
   const categories = [
     "Technology",
-    "AI & Machine Learning", 
+    "AI & Machine Learning",
     "Business Strategy",
     "Industry Insights",
     "Innovation",
@@ -86,7 +87,7 @@ const AddBlogContent = () => {
       const data = await response.json();
       setFormData({
         blog_title: data.blog_title,
-         slug:data.slug,
+        slug: data.slug,
         blog_content: data.blog_content,
         blog_image: data.blog_image,
         blog_cateogry: data.blog_cateogry,
@@ -98,36 +99,37 @@ const AddBlogContent = () => {
     }
   };
   const generateSlug = (title: string): string => {
-  return title
-    .toLowerCase()
-    .trim()
-    .replace(/[^\w\s-]/g, '') // Remove special characters
-    .replace(/[\s_-]+/g, '-') // Replace spaces and underscores with hyphens
-    .replace(/^-+|-+$/g, ''); // Remove leading/trailing hyphens
-};
+    return title
+      .toLowerCase()
+      .trim()
+      .replace(/[^\w\s-]/g, '') // Remove special characters
+      .replace(/[\s_-]+/g, '-') // Replace spaces and underscores with hyphens
+      .replace(/^-+|-+$/g, ''); // Remove leading/trailing hyphens
+  };
 
-const handleInputChange = (field: keyof BlogFormData, value: string) => {
-  setFormData(prev => {
-    const updatedData = {
-      ...prev,
-      [field]: value
-    };
-    
-    // Auto-generate slug when blog_title changes
-    if (field === 'blog_title') {
-      updatedData.slug = generateSlug(value);
-    }
-    
-    return updatedData;
-  });
-};
+  const handleInputChange = (field: keyof BlogFormData, value: string) => {
+    console.log(field, value, "lllllll")
+    setFormData(prev => {
+      const updatedData = {
+        ...prev,
+        [field]: value
+      };
+
+      // Auto-generate slug when blog_title changes
+      if (field === 'blog_title') {
+        updatedData.slug = generateSlug(value);
+      }
+
+      return updatedData;
+    });
+  };
 
   // Image upload handler
   const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
     if (file) {
       setSelectedImage(file);
-      
+
       // Create preview URL
       const reader = new FileReader();
       reader.onload = (e) => {
@@ -151,7 +153,7 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
   const resetForm = () => {
     setFormData({
       blog_title: "",
-      slug:"",
+      slug: "",
       blog_content: "",
       blog_image: "",
       blog_cateogry: "",
@@ -162,14 +164,14 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
-  
+
     try {
       const submitData = new FormData();
       submitData.append('blog_title', formData.blog_title);
       submitData.append('slug', formData.slug);
       submitData.append('blog_content', formData.blog_content);
       submitData.append('blog_cateogry', formData.blog_cateogry);
-      
+
       // Add image if selected
       if (blogId && !selectedImage && formData.blog_image) {
         submitData.append('existing_image_path', formData.blog_image);
@@ -177,7 +179,7 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
       if (selectedImage) {
         submitData.append('image', selectedImage);
       }
-  
+
       const url = blogId ? `/api/blogs/${blogId}` : "/api/blogs";
       const method = blogId ? "PUT" : "POST";
 
@@ -185,7 +187,7 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
         method: method,
         body: submitData, // Send FormData instead of JSON
       });
-  
+
       if (response.ok) {
         resetForm();
         router.push('/Admin-blog-panel');
@@ -203,41 +205,41 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
   };
 
   const handleGenerateContent = async () => {
-  if (!formData.blog_title) {
-    alert("Please enter a blog title before generating content.");
-    return;
-  }
-
-  setIsLoading(true);
-  try {
-    const response = await fetch("/api/blogs/content", {
-      method: "POST",
-      headers: {
-        "Content-Type": "application/json",
-      },
-      body: JSON.stringify({ blogtitle: formData.blog_title }),
-    });
-
-    const data = await response.json();
-
-    console.log(data);
-
-    if (response.ok && data.content) {
-      setFormData((prev) => ({
-        ...prev,
-        blog_content: data.content ,
-      }));
-    } else {
-      alert("Failed to generate content.");
-      console.error(data);
+    if (!formData.blog_title) {
+      alert("Please enter a blog title before generating content.");
+      return;
     }
-  } catch (err) {
-    console.error("Error generating content:", err);
-    alert("An error occurred while generating content.");
-  } finally {
-    setIsLoading(false);
-  }
-};
+
+    setIsLoading(true);
+    try {
+      const response = await fetch("/api/blogs/content", {
+        method: "POST",
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify({ blogtitle: formData.blog_title }),
+      });
+
+      const data = await response.json();
+
+      console.log(data);
+
+      if (response.ok && data.content) {
+        setFormData((prev) => ({
+          ...prev,
+          blog_content: data.content,
+        }));
+      } else {
+        alert("Failed to generate content.");
+        console.error(data);
+      }
+    } catch (err) {
+      console.error("Error generating content:", err);
+      alert("An error occurred while generating content.");
+    } finally {
+      setIsLoading(false);
+    }
+  };
 
 
   return (
@@ -254,17 +256,17 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
             <CardHeader>
               <CardTitle>{blogId ? 'Edit Blog Post' : 'Create New Blog Post'}</CardTitle>
 
-<div className="flex justify-end">
-  <Button
-    type="button"
-    className="bg-blue-600 hover:bg-blue-700 text-white"
-    onClick={handleGenerateContent}
-    disabled={!formData.blog_title || isLoading}
-  >
-    <Sparkles size={16} className="mr-2" />
-    Generate Content by AI
-  </Button>
-</div>
+              <div className="flex justify-end">
+                <Button
+                  type="button"
+                  className="bg-blue-600 hover:bg-blue-700 text-white"
+                  onClick={handleGenerateContent}
+                  disabled={!formData.blog_title || isLoading}
+                >
+                  <Sparkles size={16} className="mr-2" />
+                  Generate Content by AI
+                </Button>
+              </div>
 
             </CardHeader>
             <CardContent>
@@ -281,7 +283,7 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
                     required
                   />
                 </div>
-                 <div className="space-y-2">
+                <div className="space-y-2">
                   <label className="text-sm font-medium flex items-center">
                     <Book size={16} className="mr-2" />
                     Slug
@@ -352,14 +354,24 @@ const handleInputChange = (field: keyof BlogFormData, value: string) => {
                   <label className="text-sm font-medium">
                     Blog Content
                   </label>
-                  <Textarea
+                  {/* <Textarea
                     value={formData.blog_content}
                     onChange={(e) => handleInputChange("blog_content", e.target.value)}
                     placeholder="Write your blog content here..."
                     rows={8}
                     required
                     className="resize-vertical"
+                  /> */}
+                  {/* <RichTextEditor
+                    value={formData.blog_content}
+                    onChange={(e) => handleInputChange("blog_content", e)}
+                  /> */}
+
+                  <RichTextEditor
+                    value={formData.blog_content || ""} // Ensure it's a string
+                    onChange={(e) => handleInputChange("blog_content", e.target?.value || e)}
                   />
+
                 </div>
 
                 <div className="flex justify-end space-x-3 pt-4 border-t">

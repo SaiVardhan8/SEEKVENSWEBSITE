@@ -60,7 +60,7 @@ export default function Business() {
                         {/* POSMonitor */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">POSMonitor</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens POSMonitor</h4>
                             <p className="text-gray-600">
                                 Captures logs from POS terminals, correlates with transaction metadata, and routes for fraud detection or operational alerts.
                             </p>
@@ -69,7 +69,7 @@ export default function Business() {
                         {/* OmniChannelLog */}
                       <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">OmniChannelLog</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens OmniChannelLog</h4>
                             <p className="text-gray-600">
                                 Unifies web, app, and in-store telemetry — transforms for behavior analytics, performance dashboards, and CX optimization.
                             </p>
@@ -78,7 +78,7 @@ export default function Business() {
                         {/* StoreSight (Core Platform) */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">StoreSight</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens StoreSight</h4>
                             <p className="text-gray-600">
                                 Centralized platform for retail observability — integrates Cribl pipelines for enriched logs, anomaly detection, and smarter retail operations.
                             </p>
@@ -87,7 +87,7 @@ export default function Business() {
                         {/* InventoryPulse */}
                       <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">InventoryPulse</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens InventoryPulse</h4>
                             <p className="text-gray-600">
                                 Monitors warehouse/stock systems in real time, enriching logs with product metadata and routing anomalies to alerting systems.
                             </p>

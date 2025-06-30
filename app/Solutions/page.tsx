@@ -82,9 +82,10 @@ export default function Business() {
                     <div className="container mx-auto">
                         <div className="text-center mb-12">
                             <div className="text-center my-2 px-4">
-                                <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
+                                <h2 className="inline-block uppercase tracking-wider text-teal-600 font-bold px-4 py-2 text-lg md:text-xl">
                                     Solutions
                                 </h2>
+
                             </div>
                             <p className="text-gray-600 max-w-2xl mx-auto">
                                 Empowering Enterprises with Scalable Data & AI Solutions

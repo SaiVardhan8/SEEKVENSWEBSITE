@@ -130,13 +130,13 @@ export default function Home() {
       </section>
 
 
-      <section className="py-16 px-6">
+      {/* <section className="py-16 px-6">
         <div className="container mx-auto">
           <div className="grid md:grid-cols-2 gap-12 items-center">
             <div>
-              {/* <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors"> */}
+ 
               <span className="bg-teal-100 text-teal-800 hover:bg-teal-100 mb-4 rounded-xl px-8 ">RSA Conference 2025</span>
-              {/* </Link> */}
+            
               <h3 className="text-3xl font-bold mb-4">RSA Conference 2025 – Thank You for Joining Us</h3>
               <p className="text-gray-600 mb-6">
                 We had an incredible time connecting with industry leaders, clients, and partners at the RSA Conference 2025 in San Francisco (April 28 – May 1). Our team at Seekvens.ai showcased the work we did, and we're grateful for the overwhelming interest and engagement.
@@ -144,10 +144,7 @@ export default function Home() {
                 <p>Stay tuned as we continue to push the boundaries of intelligent data infrastructure with our valued technology partners.
                 </p>
               </p>
-              {/* <Link href="/contact-us" className="text-gray-600 hover:text-blue-500 transition-colors">
-              <Button className="bg-teal-600 hover:bg-teal-700">
-                View Conference Highlights
-              </Button></Link> */}
+             
             </div>
             <div className="relative">
               <img
@@ -158,7 +155,7 @@ export default function Home() {
             </div>
           </div>
         </div>
-      </section>
+      </section> */}
 
 
       <section className="py-16 px-6 bg-gray-50">
@@ -314,7 +311,7 @@ export default function Home() {
                   <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
             </div><div className="mt-12 text-center">
               <Link href="mailto:sales@seekvens.ai?subject=Get%20Started%20with%20Seekvens.ai"
- className="text-gray-600 hover:text-blue-500 transition-colors">
+                className="text-gray-600 hover:text-blue-500 transition-colors">
                 <button className="bg-teal-600 hover:bg-teal-700 text-white px-8 py-3 rounded-lg font-semibold inline-flex items-center">Work with Our Experts
                   <ArrowRight className="ml-2"></ArrowRight>
 

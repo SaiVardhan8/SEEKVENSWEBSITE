@@ -60,7 +60,7 @@ export default function Business() {
                         {/* POSMonitor */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">ReplayPro</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens ReplayPro</h4>
                             <p className="text-gray-600">
                                 Pulls archived logs from S3 or Cribl Lake and replays into SIEMs for retrospective analysis or compliance checks.
                             </p>
@@ -69,7 +69,7 @@ export default function Business() {
                         {/* OmniChannelLog */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Retain360</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens Retain360</h4>
                             <p className="text-gray-600">
                                 Enables fine-grained retention by dataset (1 day to 10 years) — ensures the right data is stored in the right place, at the right cost.
                             </p>
