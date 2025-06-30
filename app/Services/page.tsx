@@ -51,7 +51,49 @@ const servicesData = [
         title: "Project Services",
         description: "End-to-end project management for complex data initiatives, ensuring timely delivery and successful implementation of your data strategy.",
         bgColor: "bg-red-100"
-    }
+    },
+    {
+        icon: <Database className="w-6 h-6 text-teal-600" />,
+        title: "Data Stream Processing",
+        description:
+            "Route, filter, and transform data in motion with advanced stream processing capabilities powered by Cribl Stream.",
+        bgColor: "bg-teal-100",
+    },
+    {
+        icon: <Zap className="w-6 h-6 text-blue-600" />,
+        title: "Storage Solutions",
+        description:
+            "End-to-end implementation and optimization of your Snowflake data cloud, from architecture to automation.",
+        bgColor: "bg-blue-100",
+    },
+    {
+        icon: <TrendingUp className="w-6 h-6 text-green-600" />,
+        title: "Observability Pipeline",
+        description:
+            "Reduce costs and improve data quality with intelligent observability pipelines that process and route machine data at scale.",
+        bgColor: "bg-green-100",
+    },
+    {
+        icon: <Shield className="w-6 h-6 text-purple-600" />,
+        title: "Edge Data Collection",
+        description:
+            "Collect and process data at the edge with Cribl Edge, reducing latency and bandwidth costs while ensuring data quality.",
+        bgColor: "bg-purple-100",
+    },
+    {
+        icon: <Globe className="w-6 h-6 text-orange-600" />,
+        title: "Security & Compliance",
+        description:
+            "Implement robust security controls and maintain compliance with industry regulations while managing sensitive data.",
+        bgColor: "bg-orange-100",
+    },
+    {
+        icon: <CheckCircle className="w-6 h-6 text-red-600" />,
+        title: "Managed Services",
+        description:
+            "24/7 monitoring, maintenance, and optimization of your data infrastructure to ensure peak performance and reliability.",
+        bgColor: "bg-red-100",
+    },
 ];
 
 export default function Business() {
@@ -82,9 +124,10 @@ export default function Business() {
                     <div className="container mx-auto">
                         <div className="text-center mb-12">
                             <div className="text-center my-2 px-4">
-                                <h2 className="inline-block uppercase tracking-wider text-gray-800 font-semibold bg-gray-200 px-4 py-2 text-lg md:text-xl">
+                                <h2 className="inline-block uppercase tracking-wider text-teal-600 font-bold px-4 py-2 text-lg md:text-xl">
                                     Services
                                 </h2>
+
                             </div>
                             <p className="text-gray-600 max-w-2xl mx-auto">
                                 Comprehensive data and AI solutions tailored to your enterprise needs
@@ -96,7 +139,7 @@ export default function Business() {
                                 <div
                                     key={index}
                                     className="cursor-pointer transition-all duration-300 hover:scale-105"
-                                    // onClick={() => router.push(service.href)}
+                                // onClick={() => router.push(service.href)}
                                 >
                                     <Card className="h-full hover:shadow-lg">
                                         <CardHeader>

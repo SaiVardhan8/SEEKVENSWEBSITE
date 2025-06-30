@@ -60,7 +60,7 @@ export default function Business() {
                         {/* POSMonitor */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">FactoryPulse OTBridge</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens FactoryPulse OTBridge</h4>
                             <p className="text-gray-600">
                                 Ingests SCADA and IoT telemetry (MQTT, OPC-UA, Modbus), enriches with plant metadata, and routes to Snowflake/Databricks.
                             </p>
@@ -69,7 +69,7 @@ export default function Business() {
                         {/* OmniChannelLog */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">FactoryPulse AnomalyLens</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens FactoryPulse AnomalyLens</h4>
                             <p className="text-gray-600">
                                 Detects OT anomalies with pre-built transformations and replay triggers — reducing downtime and maintenance cost.
                             </p>

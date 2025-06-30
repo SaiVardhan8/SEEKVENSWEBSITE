@@ -62,7 +62,7 @@ export default function Business() {
             {/* Core */}
             <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-              <h4 className="text-xl font-semibold text-gray-800 mb-2">Core</h4>
+              <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens Core</h4>
               <p className="text-gray-600">
                 Turnkey observability pipeline to ingest, filter, enrich, and route logs to any destination (Splunk, S3, Snowflake). Reduces log volume by 40–70%.
               </p>
@@ -70,7 +70,7 @@ export default function Business() {
 
             {/* CloudRoute */}
             <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
-              <h4 className="text-xl font-semibold text-gray-800 mb-2">CloudRoute</h4>
+              <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens CloudRoute</h4>
               <p className="text-gray-600">
                 Purpose-built for hybrid cloud — collects logs from AWS CloudWatch, Azure Monitor, and GCP, transforms, then routes to centralized storage or SIEM.
               </p>
@@ -78,14 +78,14 @@ export default function Business() {
 
             {/* EdgeLite */}
             <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
-              <h4 className="text-xl font-semibold text-gray-800 mb-2">EdgeLite</h4>
+              <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens EdgeLite</h4>
               <p className="text-gray-600">
                 Lightweight Cribl Edge deployments for remote offices, retail stores, or plants — local filtering + enrichment before upstreaming data.
               </p>
             </div>
 
             <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
-              <h4 className="text-xl font-semibold text-gray-800 mb-2">AppTrace</h4>
+              <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens AppTrace</h4>
               <p className="text-gray-600">
                 Targeted at app developers and SREs — enriches application logs with trace context, app versioning, and GeoIP metadata before routing.
               </p>
@@ -93,7 +93,7 @@ export default function Business() {
 
             {/* FinSight */}
             <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
-              <h4 className="text-xl font-semibold text-gray-800 mb-2">FinSight</h4>
+              <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens FinSight</h4>
               <p className="text-gray-600">
                 Pre-built filters for financial organizations — masks PCI data, aggregates transaction logs, and supports compliance logging for audits.
               </p>

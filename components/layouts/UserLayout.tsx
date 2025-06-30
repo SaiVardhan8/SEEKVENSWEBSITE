@@ -4,21 +4,21 @@ import React, { useState } from "react";
 
 import {
   Menu
-  
+
 } from "lucide-react";
 
 import { signIn, useSession } from "next-auth/react";
 import Link from "next/link";
 
 const UserLayout = ({ children }: { children: React.ReactNode }) => {
- // const [openSubmenu, setOpenSubmenu] = useState("");
+  // const [openSubmenu, setOpenSubmenu] = useState("");
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const { data: session } = useSession();
 
   // console.log(data);
 
   const menuItems = [
- 
+
     {
       title: "Contact",
       items: ["Consulting", "Development", "Support", "Training"],
@@ -32,7 +32,7 @@ const UserLayout = ({ children }: { children: React.ReactNode }) => {
   return (
     <div className="min-h-screen flex flex-col bg-gradient-to-br from-gray-50 to-white">
       {/* Top Bar */}
-      <div className="bg-gray-900 text-white py-2">
+      {/* <div className="bg-gray-900 text-white py-2">
         <div className="max-w-6xl mx-auto px-4 flex justify-between items-center text-sm">
           <div>Edvenswa</div>
           <div className="flex gap-4">
@@ -41,19 +41,19 @@ const UserLayout = ({ children }: { children: React.ReactNode }) => {
             </a>
           </div>
         </div>
-      </div>
+      </div> */}
 
       {/* Main Navigation */}
       <nav className="bg-white/70 backdrop-blur-md sticky top-0 z-50 border-b border-gray-100">
         <div className="max-w-6xl mx-auto px-4">
           <div className="flex justify-between items-center h-16">
             <div className="text-2xl font-bold bg-gradient-to-r from-blue-600 to-indigo-600 text-transparent bg-clip-text">
-            <Link href='/'> Edvenswa Enterprises </Link>
+              <Link href='/'> Seekvens.ai </Link>
             </div>
 
             {/* Main Menu - Right Aligned */}
             <div className="hidden md:flex items-center space-x-8">
-              {mainMenuItems.map((item) => (
+              {/* {mainMenuItems.map((item) => (
                 <a
                   key={item}
                   href={`/#${item.toLowerCase()}`}
@@ -61,7 +61,7 @@ const UserLayout = ({ children }: { children: React.ReactNode }) => {
                 >
                   {item}
                 </a>
-              ))}
+              ))} */}
               {/*<button className="px-4 py-2 text-blue-600 hover:bg-blue-50 rounded-md transition-colors">
                 Sign In
               </button> */}
@@ -129,21 +129,21 @@ const UserLayout = ({ children }: { children: React.ReactNode }) => {
         )}
       </nav>
 
-  
+
 
 
       {/* Main Content */}
       <main className="flex-grow">
 
-      {children}
+        {children}
 
 
 
-        
+
       </main>
 
       <footer className="bg-white border-t border-gray-100">
-        <div className="max-w-6xl mx-auto px-4 py-8">
+        {/* <div className="max-w-6xl mx-auto px-4 py-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <div className="text-sm text-gray-500">
               © 2025 Edvenswa Tech Pvt. Ltd. All rights reserved.
@@ -160,7 +160,7 @@ const UserLayout = ({ children }: { children: React.ReactNode }) => {
               ))}
             </div>
           </div>
-        </div>
+        </div> */}
       </footer>
     </div>
   );

@@ -3,13 +3,13 @@
 import React, { useState, useEffect } from "react";
 import { motion } from "framer-motion";
 import AdminLayout from '@/components/layouts/AdminLayout';
-import { 
-  Plus, 
-  Edit3, 
-  Trash2, 
-  Save, 
-  X, 
-  Book, 
+import {
+  Plus,
+  Edit3,
+  Trash2,
+  Save,
+  X,
+  Book,
   Image as ImageIcon,
   Calendar,
   Tag
@@ -17,7 +17,7 @@ import {
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
-import { 
+import {
   Select,
   SelectContent,
   SelectItem,
@@ -37,7 +37,7 @@ import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 interface BlogPost {
   id: string;
-  slug:string;
+  slug: string;
   blog_title: string;
   blog_content: string;
   blog_image: string;
@@ -48,7 +48,7 @@ interface BlogPost {
 interface BlogFormData {
   blog_title: string;
   blog_content: string;
-  slug:string;
+  slug: string;
   blog_image: string;
   blog_cateogry: string;
 }
@@ -63,7 +63,7 @@ const AdminBlogPanel = () => {
   const [imagePreview, setImagePreview] = useState<string>("");
   const [formData, setFormData] = useState<BlogFormData>({
     blog_title: "",
-    slug:"",
+    slug: "",
     blog_content: "",
     blog_image: "",
     blog_cateogry: "",
@@ -71,7 +71,7 @@ const AdminBlogPanel = () => {
 
   const categories = [
     "Technology",
-    "AI & Machine Learning", 
+    "AI & Machine Learning",
     "Business Strategy",
     "Industry Insights",
     "Innovation",
@@ -84,6 +84,13 @@ const AdminBlogPanel = () => {
   useEffect(() => {
     fetchBlogs();
   }, []);
+
+  function stripHtml(html) {
+    const div = document.createElement("div");
+    div.innerHTML = html;
+    return div.textContent || div.innerText || "";
+  }
+
 
   const fetchBlogs = async () => {
     try {
@@ -109,7 +116,7 @@ const AdminBlogPanel = () => {
     const file = e.target.files?.[0];
     if (file) {
       setSelectedImage(file);
-      
+
       // Create preview URL
       const reader = new FileReader();
       reader.onload = (e) => {
@@ -143,17 +150,17 @@ const AdminBlogPanel = () => {
 
   //   try {
   //     let imagePath = formData.blog_image; // Keep existing image path for edits
-      
+
   //     // Upload image if a new one is selected
   //     if (selectedImage) {
   //       const imageFormData = new FormData();
   //       imageFormData.append('image', selectedImage);
-        
+
   //       const imageResponse = await fetch('/api/upload-image', {
   //         method: 'POST',
   //         body: imageFormData,
   //       });
-        
+
   //       if (imageResponse.ok) {
   //         const imageResult = await imageResponse.json();
   //         imagePath = imageResult.path; // Path returned from upload API
@@ -198,7 +205,7 @@ const AdminBlogPanel = () => {
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     setIsLoading(true);
-  
+
     try {
       // Create FormData instead of JSON
       const submitData = new FormData();
@@ -206,17 +213,17 @@ const AdminBlogPanel = () => {
       submitData.append('slug', formData.slug);
       submitData.append('blog_content', formData.blog_content);
       submitData.append('blog_cateogry', formData.blog_cateogry);
-      
+
       // Add image if selected
       if (selectedImage) {
         submitData.append('image', selectedImage);
       }
-      
+
       // For edit mode, include existing image path
       if (editingPost && !selectedImage) {
         submitData.append('existing_image_path', formData.blog_image);
       }
-  
+
       // const url = editingPost ? `/api/blogs/${editingPost.id}` : "/api/blogs";
       // const method = editingPost ? "PUT" : "POST"; // Changed to PATCH for edit
 
@@ -231,7 +238,7 @@ const AdminBlogPanel = () => {
         body: submitData, // Send FormData instead of JSON
         // Remove Content-Type header - browser will set it automatically for FormData
       });
-  
+
       if (response.ok) {
         await fetchBlogs(); // Refresh the list
         setIsDialogOpen(false);
@@ -253,7 +260,7 @@ const AdminBlogPanel = () => {
     setEditingPost(post);
     setFormData({
       blog_title: post.blog_title,
-      slug:post.slug,
+      slug: post.slug,
       blog_content: post.blog_content,
       blog_image: post.blog_image,
       blog_cateogry: post.blog_cateogry,
@@ -296,11 +303,11 @@ const AdminBlogPanel = () => {
           <a href="/admin/dashboard" className="hover:underline">Home</a> / <span>Blogs</span>
         </nav>
       </div>
-    <div className="min-h-screen bg-gray-50 dark:bg-gray-900 p-6">
-      <div className="max-w-7xl mx-auto">
-        {/* Header */}
-       <div className="d-flex w-100 justify-content-end mb-8">
-          {/* <div>
+      <div className="min-h-screen bg-gray-50 dark:bg-gray-900 p-6">
+        <div className="max-w-7xl mx-auto">
+          {/* Header */}
+          <div className="d-flex w-100 justify-content-end mb-8">
+            {/* <div>
             <h1 className="text-3xl font-bold text-gray-900 dark:text-white">
               Blog Admin Panel
             </h1>
@@ -308,16 +315,16 @@ const AdminBlogPanel = () => {
               Manage your blog posts and content
             </p>
           </div> */}
-          <div className="flex justify-end mb-8">
-           <Button onClick={() => {}} className="bg-[#019c9d] hover:bg-[#017879]" style={{}}>
+            <div className="flex justify-end mb-8">
+              <Button onClick={() => { }} className="bg-[#019c9d] hover:bg-[#017879]" style={{}}>
                 <Plus size={16} className="mr-2" />
                 <a href="/Admin-blog-panel/add-blog">New Blog Post</a>
               </Button>
+            </div>
           </div>
-        </div>
 
-        {/* Stats Cards */}
-        {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+          {/* Stats Cards */}
+          {/* <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
           <Card>
             <CardHeader className="flex flex-row items-center justify-between space-y-0 pb-2">
               <CardTitle className="text-sm font-medium">Total Posts</CardTitle>
@@ -358,83 +365,84 @@ const AdminBlogPanel = () => {
           </Card>
         </div> */}
 
-        {/* Blog Posts List */}
-        <Card>
-          <CardHeader>
-            <CardTitle>All Blog Posts</CardTitle>
-          </CardHeader>
-          <CardContent>
-            <div className="space-y-4">
-              {blogPosts.length === 0 ? (
-                <div className="text-center py-8 text-gray-500">
-                  No blog posts found. Create your first post!
-                </div>
-              ) : (
-                blogPosts.map((post, index) => (
-                  <motion.div
-                    key={post.id}
-                    initial={{ opacity: 0, y: 20 }}
-                    animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.3, delay: index * 0.1 }}
-                    className="flex items-center justify-between p-4 border rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800"
-                  >
-                    <div className="flex items-center space-x-4 flex-1">
-                      <div className="w-16 h-16 bg-gray-200 rounded-md overflow-hidden">
-                        {post.blog_image ? (
-                          <img
-                            src={post.blog_image}
-                            alt={post.blog_title}
-                            className="w-full h-full object-cover"
-                          />
-                        ) : (
-                          <div className="w-full h-full flex items-center justify-center">
-                            <ImageIcon size={20} className="text-gray-400" />
+          {/* Blog Posts List */}
+          <Card>
+            <CardHeader>
+              <CardTitle>All Blog Posts</CardTitle>
+            </CardHeader>
+            <CardContent>
+              <div className="space-y-4">
+                {blogPosts.length === 0 ? (
+                  <div className="text-center py-8 text-gray-500">
+                    No blog posts found. Create your first post!
+                  </div>
+                ) : (
+                  blogPosts.map((post, index) => (
+                    <motion.div
+                      key={post.id}
+                      initial={{ opacity: 0, y: 20 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      transition={{ duration: 0.3, delay: index * 0.1 }}
+                      className="flex items-center justify-between p-4 border rounded-lg hover:bg-gray-50 dark:hover:bg-gray-800"
+                    >
+                      <div className="flex items-center space-x-4 flex-1">
+                        <div className="w-16 h-16 bg-gray-200 rounded-md overflow-hidden">
+                          {post.blog_image ? (
+                            <img
+                              src={post.blog_image}
+                              alt={post.blog_title}
+                              className="w-full h-full object-cover"
+                            />
+                          ) : (
+                            <div className="w-full h-full flex items-center justify-center">
+                              <ImageIcon size={20} className="text-gray-400" />
+                            </div>
+                          )}
+                        </div>
+                        <div className="flex-1">
+                          <h3 className="font-semibold text-lg">{post.blog_title}</h3>
+                          <h3 className="font-semibold text-lg">{post.slug}</h3>
+                          <p className="text-gray-600 dark:text-gray-400 text-sm">
+                            {stripHtml(post.blog_content).length > 100
+                              ? `${stripHtml(post.blog_content).substring(0, 100)}...`
+                              : stripHtml(post.blog_content)}
+                          </p>
+
+                          <div className="flex items-center space-x-4 mt-2">
+                            <span className="bg-[#019c9d]/10 text-[#019c9d] px-2 py-1 rounded-full text-xs">
+                              {post.blog_cateogry}
+                            </span>
+                            <span className="text-xs text-gray-500">{post.created_at}</span>
                           </div>
-                        )}
-                      </div>
-                      <div className="flex-1">
-                        <h3 className="font-semibold text-lg">{post.blog_title}</h3>
-                        <h3 className="font-semibold text-lg">{post.slug}</h3>
-                        <p className="text-gray-600 dark:text-gray-400 text-sm">
-                          {post.blog_content.length > 100
-                            ? `${post.blog_content.substring(0, 100)}...`
-                            : post.blog_content}
-                        </p>
-                        <div className="flex items-center space-x-4 mt-2">
-                          <span className="bg-[#019c9d]/10 text-[#019c9d] px-2 py-1 rounded-full text-xs">
-                            {post.blog_cateogry}
-                          </span>
-                          <span className="text-xs text-gray-500">{post.created_at}</span>
                         </div>
                       </div>
-                    </div>
-                    <div className="flex items-center space-x-2">
-                      <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={() => {
-                          router.push(`/Admin-blog-panel/add-blog?id=${post.id}`);
-                        }}
-                      >
-                        <Edit3 size={16} />
-                      </Button>
-                      <Button
-                        variant="ghost"
-                        size="sm"
-                        onClick={() => handleDelete(post.id)}
-                        className="text-red-500 hover:text-red-700"
-                      >
-                        <Trash2 size={16} />
-                      </Button>
-                    </div>
-                  </motion.div>
-                ))
-              )}
-            </div>
-          </CardContent>
-        </Card>
+                      <div className="flex items-center space-x-2">
+                        <Button
+                          variant="ghost"
+                          size="sm"
+                          onClick={() => {
+                            router.push(`/Admin-blog-panel/add-blog?id=${post.id}`);
+                          }}
+                        >
+                          <Edit3 size={16} />
+                        </Button>
+                        <Button
+                          variant="ghost"
+                          size="sm"
+                          onClick={() => handleDelete(post.id)}
+                          className="text-red-500 hover:text-red-700"
+                        >
+                          <Trash2 size={16} />
+                        </Button>
+                      </div>
+                    </motion.div>
+                  ))
+                )}
+              </div>
+            </CardContent>
+          </Card>
+        </div>
       </div>
-    </div>
     </AdminLayout>
   );
 };

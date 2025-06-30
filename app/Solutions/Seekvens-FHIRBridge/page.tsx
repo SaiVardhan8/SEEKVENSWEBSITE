@@ -60,7 +60,7 @@ export default function Business() {
                         {/* POSMonitor */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">HL7v2 Adapter</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens HL7 Adapter</h4>
                             <p className="text-gray-600">
                                 Parses HL7v2 messages in-stream and converts them into normalized FHIR bundles, ready for ingestion into a Health DataHub or Snowflake.
                             </p>
@@ -69,20 +69,20 @@ export default function Business() {
                         {/* OmniChannelLog */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">ClaimsSyncs</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens ClaimsSync</h4>
                             <p className="text-gray-600">
                                 Converts EDI X12 837/835 claims into FHIR Claims or ExplanationOfBenefit resources. Used by payers for analytics and AI modeling.
                             </p>
                         </div>
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">CCD Translator</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens CCD Translator</h4>
                             <p className="text-gray-600">
                                 Converts CDA/CCD XML into structured FHIR resources — ideal for care coordination and interoperability across clinical platforms.
                             </p>
                         </div>
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">SnowPipe</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens SnowPipe</h4>
                             <p className="text-gray-600">
                                 Enriched, structured FHIR data flows into Snowflake using Cribl’s event breaker, batching, and compression for analytics-ready storage.
                             </p>

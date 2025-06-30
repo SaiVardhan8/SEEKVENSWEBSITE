@@ -60,7 +60,7 @@ export default function Business() {
                         {/* POSMonitor */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">NLQ Assistant</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens NLQ Assistant</h4>
                             <p className="text-gray-600">
                                 Use natural language to build Cribl pipelines — e.g., "mask IPs and sample 10% from CrowdStrike logs."
                             </p>
@@ -69,14 +69,14 @@ export default function Business() {
                         {/* OmniChannelLog */}
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">InsightAI Summarizer</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens InsightAI Summarizer</h4>
                             <p className="text-gray-600">
                                 Inline LLM summarization of verbose logs into structured fields for better SIEM ingestion and searchability.
                             </p>
                         </div>
                         <div className="bg-gray-50 rounded-2xl p-6 shadow-sm hover:shadow-md hover:bg-teal-50 transition">
 
-                            <h4 className="text-xl font-semibold text-gray-800 mb-2">RootCauseX</h4>
+                            <h4 className="text-xl font-semibold text-gray-800 mb-2">Seekvens RootCauseX</h4>
                             <p className="text-gray-600">
                                 Uses AI to cluster related events and surface probable root causes for anomalies in logs, metrics, and traces.
                             </p>
