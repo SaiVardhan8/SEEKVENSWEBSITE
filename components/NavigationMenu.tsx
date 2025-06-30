@@ -97,14 +97,14 @@ export default function NavigationMenu() {
                 </button>
                 {showSubmenu && (
                   <ul className="absolute top-full right-[0px] mt-1 w-40 bg-white shadow-lg rounded-md z-50">
-                    <li>
+                    {/* <li>
                       <Link
                         href="/vision"
                         className="block px-4 py-2 hover:bg-blue-50 text-gray-700"
                       >
                         Vision
                       </Link>
-                    </li>
+                    </li> */}
                     <li>
                       <Link
                         href="/about-us"
@@ -113,14 +113,14 @@ export default function NavigationMenu() {
                         About
                       </Link>
                     </li>
-                    <li>
+                    {/* <li>
                       <Link
                         href="/mission"
                         className="block px-4 py-2 hover:bg-blue-50 text-gray-700"
                       >
                         Mission
                       </Link>
-                    </li>
+                    </li> */}
                     <li>
                       <Link
                         href="/contact-us"

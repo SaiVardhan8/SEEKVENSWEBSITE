@@ -25,12 +25,32 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
+        <head>
         <meta charSet="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" type="image/png" sizes="150x150" href="/SeekVens_logo.png" />
         <link rel="apple-touch-icon" href="/SeekVens_logo.png" />
-        <title>Seekvens</title>
+        <title>Seekvens – AI Automation for Enterprise Workflows</title>
+
+        {/* SEO Meta Tags */}
+        <meta name="description" content="Seekvens is revolutionizing enterprise workflows with AI-powered automation, decision-making, and intelligent process handling." />
+        <meta name="keywords" content="Seekvens, AI automation, enterprise AI, business workflows, process automation, intelligent agents" />
+        <meta name="author" content="Seekvens AI" />
+
+        {/* Open Graph Tags */}
+        <meta property="og:title" content="Seekvens – AI Automation for Enterprise Workflows" />
+        <meta property="og:description" content="Transform your operations with Seekvens' intelligent AI agents that automate complex enterprise tasks." />
+        <meta property="og:image" content="/SeekVens_logo.png" /> {/* Replace with actual image path */}
+        <meta property="og:url" content="https://seekvens.ai" />
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Seekvens" />
+
+        {/* Twitter Card Tags */}
+        {/* <meta name="twitter:card" content="summary_large_image" />
+        <meta name="twitter:title" content="Seekvens – AI Automation for Enterprise Workflows" />
+        <meta name="twitter:description" content="Explore AI-powered enterprise automation with Seekvens." />
+        <meta name="twitter:image" content="/seekvens-og.jpg" /> 
+        <meta name="twitter:creator" content="@seekvensai" />  */}
       </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}

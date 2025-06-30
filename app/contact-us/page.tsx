@@ -164,9 +164,9 @@ export default function ContactUs() {
           />
         </div>
         <div className="text-center my-6 px-4">
-        <h2 className="uppercase tracking-wider text-gray-500 font-semibold">
-          <span className="bg-gray-200 text-gray-800 px-4 py-2 text-lg md:text-xl">CONTACT</span>
-        </h2>
+        <h2 className="inline-block uppercase tracking-wider text-teal-600 font-bold px-4 py-2 text-lg md:text-xl">
+            Contact
+          </h2>
 
       </div>
         <div className="text-center mt-4 mb-4">
