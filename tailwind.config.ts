@@ -9,6 +9,12 @@ const config: Config = {
   ],
   theme: {
   	extend: {
+		keyframes: {
+			slide: {
+			  '0%': { transform: 'translateX(0)' },
+			  '100%': { transform: 'translateX(-50%)' }
+			}
+		  },
   		colors: {
 			customTeal: '#52B7B7',
 			customTealLight: '#A4D6D6',
