@@ -160,29 +160,37 @@ export default function Home() {
 
       <section className="py-16 px-6 bg-gray-50">
         <div className="container mx-auto">
-          <div className="grid md:grid-cols-2 gap-12 items-center">
-            <div className="relative">
-              <img
-                src="/joinus_pitstop.avif"
-                alt="AI technology visualization"
-                className="rounded-lg shadow-lg w-full"
-              />
-            </div>
-            <div>
-              <div className="inline-flex items-center bg-blue-100 text-blue-800 rounded-full px-4 py-1 mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-4 w-4 mr-2"><circle cx="12" cy="8" r="6">
-              </circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg><span className="text-sm font-semibold">AI Insights</span>
-              </div>
-              <h3 className="text-3xl font-bold mb-4">Join us at Cribl Pit Stop</h3>
-              <p className="text-gray-600 mb-6">
-                Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
-              </p>
-              <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Pit%20Stop%20Meeting%20Request"
-                className="text-gray-600 hover:text-blue-500 transition-colors">
-                <Button className="bg-blue-600 hover:bg-blue-700">
-                  Register Now
-                </Button></Link>
-            </div>
-          </div>
+        <div className="grid md:grid-cols-2 gap-12 items-center">
+  <div className="relative">
+    <img
+      src="/joinus_pitstop.avif"
+      alt="AI technology visualization"
+      className="rounded-lg shadow-lg w-full"
+    />
+  </div>
+  <div>
+    <div className="inline-flex items-center bg-blue-100 text-blue-800 rounded-full px-4 py-1 mb-6">
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="lucide lucide-award h-4 w-4 mr-2">
+        <circle cx="12" cy="8" r="6"></circle>
+        <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+      </svg>
+      <span className="text-sm font-semibold">AI Insights</span>
+    </div>
+    <h3 className="text-3xl font-bold mb-4">Join us at Cribl Pit Stop</h3>
+    <p className="text-gray-600 mb-6">
+      Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
+    </p>
+    {/* Added location and date */}
+    <p className="text-gray-700 font-medium mb-2">📍 Atlanta, GA</p>
+    <p className="text-gray-700 font-medium mb-4">🗓️ July 15th, 2025</p>
+
+    <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Pit%20Stop%20Meeting%20Request" className="text-gray-600 hover:text-blue-500 transition-colors">
+      <Button className="bg-blue-600 hover:bg-blue-700">
+        Register Now
+      </Button>
+    </Link>
+  </div>
+        </div>
         </div>
       </section>
       <section className="py-2 px-6  mb-10 text-white">
