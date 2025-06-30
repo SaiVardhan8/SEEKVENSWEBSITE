@@ -51,13 +51,13 @@ export default function Footer() {
             <div>
               <h4 className="font-semibold mb-4">Company</h4>
               <ul className="space-y-2 text-gray-400">
-                <li><a href="/vision">Vision</a></li>
-                <li><a href="/mission">Mission</a></li>
+                {/* <li><a href="/vision">Vision</a></li> */}
+                {/* <li><a href="/mission">Mission</a></li> */}
                 <li><a href="/Services">Services</a></li>
+                <li><a href="/Solutions">Solutions</a></li>
+                <li><a href="/Insights">Insights</a></li>
                 <li><a href="/blog">Blog</a></li>
                 {/* <li><a href="/events">Events</a></li> */}
-
-
 
               </ul>
             </div>
