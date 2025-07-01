@@ -183,6 +183,8 @@ const AddBlogContent = () => {
       const url = blogId ? `/api/blogs/${blogId}` : "/api/blogs";
       const method = blogId ? "PUT" : "POST";
 
+     
+
       const response = await fetch(url, {
         method: method,
         body: submitData, // Send FormData instead of JSON
