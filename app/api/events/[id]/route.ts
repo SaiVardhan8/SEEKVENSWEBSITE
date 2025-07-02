@@ -47,7 +47,7 @@ export async function GET(
         const { id } = await params;
 
         const event = await db('events_data')
-            .select('id', 'event_title', 'event_description', 'event_image', 'event_location',  'event_category',  'created_at')
+            .select('id', 'event_title', 'event_description', 'event_image', 'event_location',  'event_category',  'created_at', 'event_date', 'event_time')
             .where('id', id)
             .first();
 
@@ -97,16 +97,16 @@ export async function PUT(request: NextRequest, { params }: { params: Promise<{ 
     const event_title = formData.get('event_title') as string;
     const event_description = formData.get('event_description') as string;
     const event_location = formData.get('event_location') as string;
-    // const event_date = formData.get('event_date') as string;
-    // const event_time = formData.get('event_time') as string;
+    const event_date = formData.get('event_date') as string;
+    const event_time = formData.get('event_time') as string;
     const event_category = formData.get('event_category') as string;
     // const max_attendees = formData.get('max_attendees') as string;
     const existing_image_path = formData.get('existing_image_path') as string | null;
     const imageFile = formData.get('image') as File | null;
 
-    if (!event_title || !event_description || !event_location || !event_category) {
+    if (!event_title || !event_description || !event_location || !event_category || !event_date || !event_time) {
       return NextResponse.json(
-        { error: 'Missing required fields: event_title, event_description, event_location, and event_category are required' },
+        { error: 'Missing required fields: event_title, event_description, event_location, event_date, and event_category are required' },
         { status: 400 }
       );
     }
@@ -138,8 +138,8 @@ export async function PUT(request: NextRequest, { params }: { params: Promise<{ 
       event_description: event_description.trim(),
       event_image: imagePath,
       event_location: event_location.trim(),
-    //   event_date: event_date || null,
-    //   event_time: event_time || null,
+      event_date: event_date || null,
+      event_time: event_time || null,
       event_category: event_category.trim(),
     //   max_attendees: max_attendees ? parseInt(max_attendees) : null,
     };

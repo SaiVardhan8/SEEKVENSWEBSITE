@@ -167,8 +167,8 @@ const AddEventContent = () => {
       submitData.append('event_title', formData.event_title);
       submitData.append('event_description', formData.event_description);
       submitData.append('event_location', formData.event_location);
-      // submitData.append('event_date', formData.event_date);
-      // submitData.append('event_time', formData.event_time);
+      submitData.append('event_date', formData.event_date);
+      submitData.append('event_time', formData.event_time);
       submitData.append('event_category', formData.event_category);
       // submitData.append('max_attendees', formData.max_attendees.toString());
       
@@ -309,7 +309,6 @@ const AddEventContent = () => {
                       Max Attendees
                     </label>
                     <Input
-                      type="number"
                       value={formData.max_attendees}
                       onChange={(e) => handleInputChange("max_attendees", parseInt(e.target.value) || 0)}
                       placeholder="Maximum attendees"
@@ -332,7 +331,7 @@ const AddEventContent = () => {
                   />
                 </div>
 
-                {/* <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                   <div className="space-y-2">
                     <label className="text-sm font-medium flex items-center">
                       <Calendar size={16} className="mr-2" />
@@ -358,7 +357,7 @@ const AddEventContent = () => {
                       required
                     />
                   </div>
-                </div> */}
+                </div>
 
                 <div className="space-y-2">
                   <label className="text-sm font-medium flex items-center">
