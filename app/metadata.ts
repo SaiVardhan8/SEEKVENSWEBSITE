@@ -1,6 +1,5 @@
 import type { Metadata } from 'next';
 
-// Define default metadata for the entire site
 export const defaultMetadata: Metadata = {
   title: 'Seekvens.ai',
   description: 'Seekvens.ai AI',
@@ -13,12 +12,23 @@ export const defaultMetadata: Metadata = {
   },
   openGraph: {
     title: 'Seekvens.ai',
-    description: 'Seekvens AI ',
-    images: [{ url: '/SeekVens_logo.png' }]
+    description: 'Seekvens AI – Redefining business intelligence with automation and smart systems.',
+    url: 'https://www.seekvens.ai', // Replace with your live domain
+    siteName: 'Seekvens.ai',
+    type: 'website',
+    images: [
+      {
+        url: '/SeekVens_logo.png',
+        width: 1200,
+        height: 630,
+        alt: 'Seekvens.ai Logo'
+      }
+    ]
   },
   twitter: {
+    card: 'summary_large_image',
     title: 'Seekvens.ai',
-    description: 'Seekvens.ai',
+    description: 'Seekvens.ai – AI-powered enterprise innovation',
     images: [{ url: '/SeekVens_logo.png' }]
   }
 };

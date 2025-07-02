@@ -32,7 +32,7 @@ const insightsData = [
         bgColor: "bg-yellow-100"
     },
     {
-        href: "/",
+        href: "/events",
         icon: <Video className="w-6 h-6 text-red-600" />,
         title: "Events",
         description: "On-demand sessions exploring AI innovation, observability best practices, and deep dives into real-world architectures.",

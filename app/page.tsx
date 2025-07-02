@@ -87,6 +87,12 @@ const SimpleImageSlider = () => {
   );
 };
 
+const CheckIcon = () => (
+  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+    <path d="M20 6 9 17l-5-5" />
+  </svg>
+);
+
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col">
@@ -180,9 +186,9 @@ export default function Home() {
     <p className="text-gray-600 mb-6">
       Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
     </p>
-    {/* Added location and date */}
-    <p className="text-gray-700 font-medium mb-2">📍 Atlanta, GA</p>
-    <p className="text-gray-700 font-medium mb-4">🗓️ July 15th, 2025</p>
+
+    <div className="flex  space-x-3"><MapPin></MapPin> <p className="text-gray-700 font-medium mb-2 flex  space-x-2">Atlanta, GA</p></div>
+    <div className="flex  space-x-3"><Calendar></Calendar> <p className="text-gray-700 font-medium mb-4 ">July 15th, 2025</p></div>
 
     <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Pit%20Stop%20Meeting%20Request" className="text-gray-600 hover:text-blue-500 transition-colors">
       <Button className="bg-blue-600 hover:bg-blue-700">
@@ -332,7 +338,6 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Our Services Section */}
       <section className="py-16 px-6">
         <div className="container mx-auto">
           <div className="text-center mb-12">
@@ -470,19 +475,235 @@ export default function Home() {
       </section>
       <section className="py-16 px-6">
         <div className="container mx-auto text-center">
-          <section id="about" className="py-20 bg-gray-50"><div className="container mx-auto px-6"><h2 className="text-4xl font-bold text-center mb-16">Global Presence</h2><div className="grid md:grid-cols-3 gap-8"><div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"><div className="p-8"><div className="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-globe h-16 w-16 text-teal-600">
-            <circle cx="12" cy="12" r="10"></circle><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"></path><path d="M2 12h20"></path></svg></div><h3 className="text-xl font-bold mb-4">Prosper, Texas</h3><p className="text-gray-600 mb-4">Global Headquarters</p><ul className="space-y-3"><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Strategic proximity to major tech hubs and enterprise clients in North America</span></li><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Central location for coordinating global operations and client services</span></li>
-              <li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Access to rich talent pool from Texas's growing tech ecosystem</span></li></ul></div></div><div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow"><div className="p-8"><div className="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-users-round h-16 w-16 text-teal-600"><path d="M18 21a8 8 0 0 0-16 0"></path><circle cx="10" cy="8" r="5"></circle><path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3"></path></svg></div><h3 className="text-xl font-bold mb-4">Bangalore</h3><p className="text-gray-600 mb-4">Technical Excellence</p><ul className="space-y-3"><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0">
-                <path d="M20 6 9 17l-5-5"></path></svg>
-                <span>Premier talent hub for AI and machine learning expertise</span></li>
-                <li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0">
-                  <path d="M20 6 9 17l-5-5"></path></svg><span>Home to our advanced R&amp;D center for data processing innovations</span></li>
-                <li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Strategic partnerships with leading tech institutions</span></li></ul></div></div><div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-              <div className="p-8">
-                <div className="flex items-center justify-center mb-6"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-clock3 h-16 w-16 text-teal-600"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16.5 12"></polyline></svg></div><h3 className="text-xl font-bold mb-4">Hyderabad</h3><p className="text-gray-600 mb-4">Operational Excellence</p><ul className="space-y-3"><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>24/7 operational coverage ensuring continuous support for global clients</span></li><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg>
-                  <span>Rich ecosystem of tech talent specializing in data engineering</span></li><li className="flex items-start"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-check h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0"><path d="M20 6 9 17l-5-5"></path></svg><span>Specialized team for complex data integration solutions</span></li></ul></div></div></div></div></section>
+          <section id="about" className="py-20 bg-gray-50">
+            <div className="container mx-auto px-6">
+              <h2 className="text-4xl font-bold text-center mb-16">
+                Global Presence
+              </h2>
 
+              {/* First row with 3 cards: Atlanta, Texas, Bangalore */}
+              <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-8">
+                {/* Atlanta, Georgia */}
+                <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="p-8">
+                    <div className="flex items-center justify-center mb-6">
+                      <svg className="lucide lucide-globe h-16 w-16 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20" />
+                        <path d="M2 12h20" />
+                      </svg>
+                    </div>
+                    <h3 className="text-xl font-bold mb-4">Atlanta, Georgia</h3>
+                    <p className="text-gray-600 mb-4">Global Headquarters</p>
+                    <ul className="space-y-3">
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Nerve center for enterprise leadership,
+                          cross-functional decision-making, and organizational
+                          strategy
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Well-connected to financial, logistics, and technology
+                          corridors across the U.S. Southeast
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Home to executive leadership, global planning teams,
+                          and key client engagement functions
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
 
+                {/* Prosper, Texas */}
+                <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="p-8">
+                    <div className="flex items-center justify-center mb-6">
+                      <svg
+                        className="lucide lucide-landmark h-16 w-16 text-teal-600"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <path d="M3 22h18M6 18V10M10 18V10M14 18V10M18 18V10M2 10h20L12 2z" />
+                      </svg>
+                    </div>
+                    <h3 className="text-xl font-bold mb-4">Prosper, Texas</h3>
+                    {/* <p className="text-gray-600 mb-4">Global Headquarters</p> */}
+                    <ul className="space-y-3">
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Strategic proximity to major tech hubs and enterprise
+                          clients in North America
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Central location for coordinating global operations
+                          and client services
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Access to rich talent pool from Texas's growing tech
+                          ecosystem
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* Bangalore */}
+                <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="p-8">
+                    <div className="flex items-center justify-center mb-6">
+                      <svg
+                        className="lucide lucide-users-round h-16 w-16 text-teal-600"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <path d="M18 21a8 8 0 0 0-16 0" />
+                        <circle cx="10" cy="8" r="5" />
+                        <path d="M22 20c0-3.37-2-6.5-4-8a5 5 0 0 0-.45-8.3" />
+                      </svg>
+                    </div>
+                    <h3 className="text-xl font-bold mb-4">Bangalore</h3>
+                    <p className="text-gray-600 mb-4">Technical Excellence</p>
+                    <ul className="space-y-3">
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Premier talent hub for AI and machine learning
+                          expertise
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Home to our advanced R&D center for data processing
+                          innovations
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Strategic partnerships with leading tech institutions
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              {/* Second row with 2 cards: Hyderabad and San Jose */}
+              <div className="grid md:grid-cols-2 lg:grid-cols-2 gap-8">
+                {/* Hyderabad */}
+                <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="p-8">
+                    <div className="flex items-center justify-center mb-6">
+                      <svg
+                        className="lucide lucide-clock3 h-16 w-16 text-teal-600"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <circle cx="12" cy="12" r="10" />
+                        <polyline points="12 6 12 12 16.5 12" />
+                      </svg>
+                    </div>
+                    <h3 className="text-xl font-bold mb-4">Hyderabad</h3>
+                    <p className="text-gray-600 mb-4">Operational Excellence</p>
+                    <ul className="space-y-3">
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          24/7 operational coverage ensuring continuous support
+                          for global clients
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Rich ecosystem of tech talent specializing in data
+                          engineering
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Specialized team for complex data integration
+                          solutions
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+
+                {/* San Jose */}
+                <div className="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                  <div className="p-8">
+                    <div className="flex items-center justify-center mb-6">
+                      <svg
+                        className="lucide lucide-briefcase h-16 w-16 text-teal-600"
+                        xmlns="http://www.w3.org/2000/svg"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                      >
+                        <rect width="20" height="14" x="2" y="7" rx="2" />
+                        <path d="M16 3h-8a2 2 0 0 0-2 2v2h12V5a2 2 0 0 0-2-2Z" />
+                      </svg>
+                    </div>
+                    <h3 className="text-xl font-bold mb-4">San Jose, CA</h3>
+                    <p className="text-gray-600 mb-4">
+                      Innovation & Collaboration
+                    </p>
+                    <ul className="space-y-3">
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Positioned to support strategic collaboration across
+                          product, engineering, and client success teams
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Contributes to early-stage research and exploration of
+                          emerging technologies
+                        </span>
+                      </li>
+                      <li className="flex items-start">
+                        <CheckIcon />
+                        <span>
+                          Aligned with long-term goals around innovation,
+                          scalability, and technical growth
+                        </span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
         </div>
       </section>
 

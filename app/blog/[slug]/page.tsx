@@ -66,6 +66,21 @@ const BlogPostDetail = () => {
     fetchBlogPost();
   }, [slug]);
 
+  const metaTag = blogPost && (
+  <PageMetadata
+    title={blogPost.blog_title}
+    description={stripHtmlTags(blogPost.blog_content).slice(0, 160)}
+    keywords={`${blogPost.blog_cateogry}, Seekvens, AI`}
+    ogUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
+    canonicalUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
+    ogImage={
+      blogPost.blog_image?.startsWith("http")
+        ? blogPost.blog_image
+        : `https://seekvens.ai${blogPost.blog_image}`
+    }
+  />
+);
+
   const handleShare = (platform: string) => {
     const url = window.location.href;
     const title = blogPost?.blog_title || "";
@@ -111,14 +126,8 @@ const BlogPostDetail = () => {
 
   return (
     <>
+      {metaTag}
       <NavigationMenu />
-      <PageMetadata
-        title="Blog - Seekvens AI"
-        description="Seekvens AI"
-        keywords=""
-        ogUrl="/"
-        canonicalUrl="/"
-      />
       <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
         {/* Navigation */}
         {/* <nav className="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-50">

@@ -23,8 +23,8 @@ export async function POST(request: NextRequest) {
         const event_title = formData.get('event_title') as string;
         const event_description = formData.get('event_description') as string;
         const event_location = formData.get('event_location') as string;
-        // const event_date = formData.get('event_date') as string;
-        // const event_time = formData.get('event_time') as string;
+        const event_date = formData.get('event_date') as string;
+        const event_time = formData.get('event_time') as string;
         const event_category = formData.get('event_category') as string;
         // const max_attendees = formData.get('max_attendees') as string;
         const imageFile = formData.get('image') as File | null;
@@ -90,8 +90,8 @@ export async function POST(request: NextRequest) {
             event_description: event_description.trim(),
             event_image: imagePath,
             event_location: event_location.trim(),
-            // event_date: event_date || null,
-            // event_time: event_time || null,
+            event_date: event_date || null,
+            event_time: event_time || null,
             event_category: event_category.trim(),
             // max_attendees: max_attendees ? parseInt(max_attendees) : null,
             created_at: new Date().toISOString().split('T')[0] // Format: YYYY-MM-DD

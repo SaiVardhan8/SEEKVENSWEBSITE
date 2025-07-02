@@ -34,7 +34,7 @@ export default function RootLayout({
 
         {/* SEO Meta Tags */}
         <meta name="description" content="Seekvens is revolutionizing enterprise workflows with AI-powered automation, decision-making, and intelligent process handling." />
-        <meta name="keywords" content="Seekvens, AI automation, enterprise AI, business workflows, process automation, intelligent agents" />
+        <meta name="keywords" content="Seekvens, AI automation, enterprise AI, observability, telemetry pipeline, data orchestration, log management, SIEM, data streaming, machine data, business workflows, event processing, process automation, intelligent agents, infrastructure monitoring, real-time analytics, log routing, security analytics, operational intelligence, data transformation, alert management" />
         <meta name="author" content="Seekvens AI" />
 
         {/* Open Graph Tags */}

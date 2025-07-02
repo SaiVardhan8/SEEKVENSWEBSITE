@@ -57,7 +57,7 @@ export default function Footer() {
                 <li><a href="/Solutions">Solutions</a></li>
                 <li><a href="/Insights">Insights</a></li>
                 <li><a href="/blog">Blog</a></li>
-                {/* <li><a href="/events">Events</a></li> */}
+                <li><a href="/events">Events</a></li>
 
               </ul>
             </div>
