@@ -311,10 +311,10 @@ export default function Home() {
               <div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
                 <Settings></Settings>
               </div>
-                <h3 className="text-2xl font-bold mb-2">50+</h3><p className="text-gray-600">Cribl Certified Admins</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+                <h3 className="text-2xl font-bold mb-2">80+</h3><p className="text-gray-600">Cribl Certified Admins</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" className="lucide lucide-award h-8 w-8 text-teal-600">
                     <circle cx="12" cy="8" r="6"></circle><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path></svg></div>
-                <h3 className="text-2xl font-bold mb-2">120+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
+                <h3 className="text-2xl font-bold mb-2">150+</h3><p className="text-gray-600">Total Certifications</p></div><div className="bg-gray-50 rounded-xl p-8 text-center"><div className="inline-flex items-center justify-center w-16 h-16 bg-teal-100 rounded-full mb-6">
 
                   <Clock></Clock></div><h3 className="text-2xl font-bold mb-2">24/7</h3><p className="text-gray-600">Expert Support</p></div>
             </div><div className="mt-12 text-center">

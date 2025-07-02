@@ -2,11 +2,12 @@
 
 import React, { useEffect, useState } from "react";
 import { useParams, useRouter } from "next/navigation";
+import DOMPurify from "dompurify";
 import {
   ArrowLeft, Calendar, Clock, Bookmark, Eye,
   Tag, User, Twitter, Facebook, Linkedin, Link2
 } from "lucide-react";
-
+import PageMetadata from '@/components/PageMetaData';
 import {
   FacebookShareButton,
   LinkedinShareButton,
@@ -40,6 +41,10 @@ const BlogPostDetail = () => {
   const [blogPost, setBlogPost] = useState<BlogPost | null>(null);
   const [isBookmarked, setIsBookmarked] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
+  const stripHtmlTags = (html: string) => {
+    const clean = DOMPurify.sanitize(html, { ALLOWED_TAGS: [] });
+    return clean;
+  };
 
   useEffect(() => {
     if (!slug) return;
@@ -107,6 +112,13 @@ const BlogPostDetail = () => {
   return (
     <>
       <NavigationMenu />
+      <PageMetadata
+        title="Blog - Seekvens AI"
+        description="Seekvens AI"
+        keywords=""
+        ogUrl="/"
+        canonicalUrl="/"
+      />
       <div className="min-h-screen bg-gray-50 dark:bg-gray-900">
         {/* Navigation */}
         {/* <nav className="bg-white dark:bg-gray-800 shadow-sm sticky top-0 z-50">
@@ -213,20 +225,22 @@ const BlogPostDetail = () => {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-p:text-gray-700 dark:prose-p:text-gray-300 prose-a:text-[#019c9d] prose-strong:text-gray-900 dark:prose-strong:text-white"
             >
-              {blogPost.blog_content.split('\n').map((paragraph, index) => {
-                if (paragraph.startsWith('## ')) {
-                  return <h2 key={index} className="text-2xl font-bold mt-8 mb-4">{paragraph.replace('## ', '')}</h2>;
-                } else if (paragraph.startsWith('### ')) {
-                  return <h3 key={index} className="text-xl font-semibold mt-6 mb-3">{paragraph.replace('### ', '')}</h3>;
-                } else if (paragraph.startsWith('**') && paragraph.endsWith('**')) {
-                  return <h4 key={index} className="text-lg font-semibold mt-4 mb-2">{paragraph.replace(/\*\*/g, '')}</h4>;
-                } else if (paragraph.startsWith('- ')) {
-                  return <li key={index} className="ml-4">{paragraph.replace('- ', '')}</li>;
-                } else if (paragraph.trim()) {
-                  return <p key={index} className="mb-4 leading-relaxed">{paragraph}</p>;
-                }
-                return null;
-              })}
+              {stripHtmlTags(blogPost.blog_content)
+                .split('\n')
+                .map((paragraph, index) => {
+                  if (paragraph.startsWith('## ')) {
+                    return <h2 key={index} className="text-2xl font-bold mt-8 mb-4">{paragraph.replace('## ', '')}</h2>;
+                  } else if (paragraph.startsWith('### ')) {
+                    return <h3 key={index} className="text-xl font-semibold mt-6 mb-3">{paragraph.replace('### ', '')}</h3>;
+                  } else if (paragraph.startsWith('**') && paragraph.endsWith('**')) {
+                    return <h4 key={index} className="text-lg font-semibold mt-4 mb-2">{paragraph.replace(/\*\*/g, '')}</h4>;
+                  } else if (paragraph.startsWith('- ')) {
+                    return <li key={index} className="ml-4">{paragraph.replace('- ', '')}</li>;
+                  } else if (paragraph.trim()) {
+                    return <p key={index} className="mb-4 leading-relaxed">{paragraph}</p>;
+                  }
+                  return null;
+                })}
             </motion.div>
           </div>
         </section>

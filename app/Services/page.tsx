@@ -11,48 +11,6 @@ import { CheckCircle, Users, Globe, TrendingUp, Database, Shield, Zap } from "lu
 
 const servicesData = [
     {
-        // href: "/Services/data-pipeline",
-        icon: <Database className="w-6 h-6 text-teal-600" />,
-        title: "Data Pipeline Creation",
-        description: "Build robust, scalable data pipelines that seamlessly integrate with your existing infrastructure and ensure reliable data flow across your organization.",
-        bgColor: "bg-teal-100"
-    },
-    {
-        // href: "/Services/design-validation",
-        icon: <Zap className="w-6 h-6 text-blue-600" />,
-        title: "Design Validation",
-        description: "Validate your data architecture and AI models with comprehensive testing frameworks to ensure optimal performance and reliability.",
-        bgColor: "bg-blue-100"
-    },
-    {
-        // href: "/Services/predictive-analytics",
-        icon: <TrendingUp className="w-6 h-6 text-green-600" />,
-        title: "Predictive Analytics",
-        description: "Leverage advanced machine learning algorithms to predict trends, identify opportunities, and make data-driven decisions for your business.",
-        bgColor: "bg-green-100"
-    },
-    {
-        // href: "/Services/data-integration",
-        icon: <Shield className="w-6 h-6 text-purple-600" />,
-        title: "Data Integration",
-        description: "Seamlessly integrate data from multiple sources and formats to create a unified, comprehensive view of your business operations.",
-        bgColor: "bg-purple-100"
-    },
-    {
-        // href: "/Services/scada-controls",
-        icon: <Globe className="w-6 h-6 text-orange-600" />,
-        title: "Scada & Controls",
-        description: "Implement advanced SCADA systems and industrial controls for real-time monitoring and automated decision-making in industrial environments.",
-        bgColor: "bg-orange-100"
-    },
-    {
-        // href: "/Services/project-services",
-        icon: <CheckCircle className="w-6 h-6 text-red-600" />,
-        title: "Project Services",
-        description: "End-to-end project management for complex data initiatives, ensuring timely delivery and successful implementation of your data strategy.",
-        bgColor: "bg-red-100"
-    },
-    {
         icon: <Database className="w-6 h-6 text-teal-600" />,
         title: "Data Stream Processing",
         description:
@@ -94,6 +52,49 @@ const servicesData = [
             "24/7 monitoring, maintenance, and optimization of your data infrastructure to ensure peak performance and reliability.",
         bgColor: "bg-red-100",
     },
+    {
+        // href: "/Services/data-pipeline",
+        icon: <Database className="w-6 h-6 text-teal-600" />,
+        title: "Data Pipeline Creation",
+        description: "Build robust, scalable data pipelines that seamlessly integrate with your existing infrastructure and ensure reliable data flow across your organization.",
+        bgColor: "bg-teal-100"
+    },
+    {
+        // href: "/Services/design-validation",
+        icon: <Zap className="w-6 h-6 text-blue-600" />,
+        title: "Design Validation",
+        description: "Validate your data architecture and AI models with comprehensive testing frameworks to ensure optimal performance and reliability.",
+        bgColor: "bg-blue-100"
+    },
+    {
+        // href: "/Services/predictive-analytics",
+        icon: <TrendingUp className="w-6 h-6 text-green-600" />,
+        title: "Predictive Analytics",
+        description: "Leverage advanced machine learning algorithms to predict trends, identify opportunities, and make data-driven decisions for your business.",
+        bgColor: "bg-green-100"
+    },
+    {
+        // href: "/Services/data-integration",
+        icon: <Shield className="w-6 h-6 text-purple-600" />,
+        title: "Data Integration",
+        description: "Seamlessly integrate data from multiple sources and formats to create a unified, comprehensive view of your business operations.",
+        bgColor: "bg-purple-100"
+    },
+    {
+        // href: "/Services/scada-controls",
+        icon: <Globe className="w-6 h-6 text-orange-600" />,
+        title: "Scada & Controls",
+        description: "Implement advanced SCADA systems and industrial controls for real-time monitoring and automated decision-making in industrial environments.",
+        bgColor: "bg-orange-100"
+    },
+    {
+        // href: "/Services/project-services",
+        icon: <CheckCircle className="w-6 h-6 text-red-600" />,
+        title: "Project Services",
+        description: "End-to-end project management for complex data initiatives, ensuring timely delivery and successful implementation of your data strategy.",
+        bgColor: "bg-red-100"
+    },
+
 ];
 
 export default function Business() {
