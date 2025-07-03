@@ -226,33 +226,23 @@ const BlogPostDetail = () => {
 
 
         {/* Content */}
-        <section className="bg-white dark:bg-gray-800 pb-12">
-          <div className="max-w-6xl mx-auto px-6">
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.6, delay: 0.4 }}
-              className="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-p:text-gray-700 dark:prose-p:text-gray-300 prose-a:text-[#019c9d] prose-strong:text-gray-900 dark:prose-strong:text-white"
-            >
-              {stripHtmlTags(blogPost.blog_content)
-                .split('\n')
-                .map((paragraph, index) => {
-                  if (paragraph.startsWith('## ')) {
-                    return <h2 key={index} className="text-2xl font-bold mt-8 mb-4">{paragraph.replace('## ', '')}</h2>;
-                  } else if (paragraph.startsWith('### ')) {
-                    return <h3 key={index} className="text-xl font-semibold mt-6 mb-3">{paragraph.replace('### ', '')}</h3>;
-                  } else if (paragraph.startsWith('**') && paragraph.endsWith('**')) {
-                    return <h4 key={index} className="text-lg font-semibold mt-4 mb-2">{paragraph.replace(/\*\*/g, '')}</h4>;
-                  } else if (paragraph.startsWith('- ')) {
-                    return <li key={index} className="ml-4">{paragraph.replace('- ', '')}</li>;
-                  } else if (paragraph.trim()) {
-                    return <p key={index} className="mb-4 leading-relaxed">{paragraph}</p>;
-                  }
-                  return null;
-                })}
-            </motion.div>
-          </div>
-        </section>
+       <section className="bg-white dark:bg-gray-800 pb-12">
+  <div className="max-w-6xl mx-auto px-6">
+    <motion.div
+  initial={{ opacity: 0, y: 20 }}
+  animate={{ opacity: 1, y: 0 }}
+  transition={{ duration: 0.6, delay: 0.4 }}
+  className="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-p:text-gray-700 dark:prose-p:text-gray-300 prose-a:text-[#019c9d] prose-strong:text-gray-900 dark:prose-strong:text-white prose-li:text-gray-700 prose-ul:list-disc prose-ol:list-decimal prose-ul:pl-5 prose-ol:pl-5"
+>
+  <div
+    dangerouslySetInnerHTML={{
+      __html: DOMPurify.sanitize(blogPost.blog_content),
+    }}
+  />
+</motion.div>
+  </div>
+</section>
+
         <Footer />
       </div>
     </>
