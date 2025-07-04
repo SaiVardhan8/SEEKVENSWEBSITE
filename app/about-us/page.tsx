@@ -230,11 +230,11 @@ export default function AboutUs() {
           {/* Leadership Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-items-center">
             {/* Card 1 */}
-            <div className="w-80 h-[400px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
               <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
                   JS
-                </div>
+                </div> */}
                 <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
@@ -244,24 +244,24 @@ export default function AboutUs() {
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    JP Nellore
+                    Jaya Prakash Nellore
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
                     Co Founder
                   </p>
-                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
                     business intelligence. Passionate about transforming raw
                     data into actionable insights.
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </div>
-            <div className="w-80 h-[400px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
               <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
                   JS
-                </div>
+                </div> */}
                 <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
@@ -271,43 +271,43 @@ export default function AboutUs() {
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    USS
+                    USS Uppuluri
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
                     Co Founder
                   </p>
-                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
                     business intelligence. Passionate about transforming raw
                     data into actionable insights.
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </div>
-            <div className="w-80 h-[400px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
               <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
+                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
                   JS
-                </div>
+                </div> */}
                 <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
-                <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
+                {/* <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
                   Executive
-                </div>
+                </div> */}
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    Sowjanya
+                    Sowjanya Dittakavi
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
                     Operations
                   </p>
-                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
                     business intelligence. Passionate about transforming raw
                     data into actionable insights.
-                  </p>
+                  </p> */}
                 </div>
               </div>
             </div>
