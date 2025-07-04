@@ -301,7 +301,7 @@ export default function AboutUs() {
                     Sowjanya Dittakavi
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
-                    Operations
+                    Operations & Marketing manager
                   </p>
                   {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
