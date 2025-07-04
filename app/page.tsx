@@ -187,8 +187,32 @@ export default function Home() {
       Experience hands-on demonstrations, network with industry experts, and discover the latest innovations in data observability and stream processing.
     </p>
 
-    <div className="flex  space-x-3"><MapPin></MapPin> <p className="text-gray-700 font-medium mb-2 flex  space-x-2">Atlanta, GA</p></div>
-    <div className="flex  space-x-3"><Calendar></Calendar> <p className="text-gray-700 font-medium mb-4 ">July 15th, 2025</p></div>
+    <div className="flex border rounded-lg divide-x w-fit mb-4">
+  {/* First Box */}
+  <div className="p-4 pr-6">
+    <div className="flex space-x-3 mb-2">
+      <MapPin />
+      <p className="text-gray-700 font-medium">Atlanta, GA</p>
+    </div>
+    <div className="flex space-x-3">
+      <Calendar />
+      <p className="text-gray-700 font-medium">July 15th, 2025</p>
+    </div>
+  </div>
+
+  {/* Second Box */}
+  <div className="p-4 pl-6">
+    <div className="flex space-x-3 mb-2">
+      <MapPin />
+      <p className="text-gray-700 font-medium">Dallas</p>
+    </div>
+    <div className="flex space-x-3">
+      <Calendar />
+      <p className="text-gray-700 font-medium">July 17th, 2025</p>
+    </div>
+  </div>
+</div>
+
 
     <Link href="mailto:sales@seekvens.ai?subject=Cribl%20Pit%20Stop%20Meeting%20Request" className="text-gray-600 hover:text-blue-500 transition-colors">
       <Button className="bg-blue-600 hover:bg-blue-700">
