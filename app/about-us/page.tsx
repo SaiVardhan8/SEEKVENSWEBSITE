@@ -244,10 +244,10 @@ export default function AboutUs() {
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    Jason Small
+                    JP Nellore
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
-                    Chief Executive Officer
+                    Co Founder
                   </p>
                   <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
@@ -271,10 +271,10 @@ export default function AboutUs() {
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    Jason Small
+                    USS
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
-                    Chief Executive Officer
+                    Co Founder
                   </p>
                   <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
@@ -298,10 +298,10 @@ export default function AboutUs() {
 
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
-                    Jason Small
+                    Sowjanya
                   </h3>
                   <p className="text-sm text-gray-600 font-medium mb-2">
-                    Chief Executive Officer
+                    Operations
                   </p>
                   <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
                     Visionary leader with 15+ years in data analytics and
