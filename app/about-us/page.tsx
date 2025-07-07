@@ -6,14 +6,14 @@ import ContactForm from "@/components/ContactForm";
 import PageMetadata from "@/components/PageMetaData";
 import Image from "next/image";
 import { Globe } from "lucide-react";
- 
+
 export default function AboutUs() {
 
   const CheckIcon = () => (
-  <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
-    <path d="M20 6 9 17l-5-5" />
-  </svg>
-);
+    <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-teal-600 mr-2 mt-1 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth="2">
+      <path d="M20 6 9 17l-5-5" />
+    </svg>
+  );
 
   return (
     <section>
@@ -230,88 +230,113 @@ export default function AboutUs() {
           {/* Leadership Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 justify-items-center">
             {/* Card 1 */}
-            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
-              <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
-                  JS
-                </div> */}
-                <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
+            <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+              <div className="h-60 relative">
+                <img
+                  src="https://media.licdn.com/dms/image/v2/D5603AQHDWxfPZU2LgQ/profile-displayphoto-shrink_200_200/B56ZTt625HHEAY-/0/1739158417988?e=1757548800&v=beta&t=SJCFmw5ovgFRJ9l6yXGB81GLww3bUEYzsme5PKjEE2w"
+                  alt="Profile"
+                  className="absolute inset-0 w-full h-full"
+                />
+                {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
                 <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
                   Executive
                 </div>
-
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
                     Jaya Prakash Nellore
                   </h3>
-                  <p className="text-sm text-gray-600 font-medium mb-2">
+                  <p className="text-sm text-gray-600 font-medium mb-2 text-[#127c80]">
                     Co Founder
                   </p>
-                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
-                    Visionary leader with 15+ years in data analytics and
-                    business intelligence. Passionate about transforming raw
-                    data into actionable insights.
-                  </p> */}
+                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                    Jaya Prakash (JP) Nellore is a seasoned data and analytics leader with over 20 years of experience driving cloud transformation and AI-powered insights across industries, particularly in healthcare and enterprise services.
+                  </p>
                 </div>
               </div>
             </div>
-            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
-              <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
-                  JS
-                </div> */}
-                <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
+
+            {/* Card 2 */}
+            <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+              <div className="h-60 relative">
+                <img
+                  src="https://media.licdn.com/dms/image/v2/D4D03AQFqd2FK2VuY8Q/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1729723760274?e=2147483647&v=beta&t=ZToVq75TiKOCMU3k_Hem13tV-amE-cuKunOy2d6vqIM"
+                  alt="Profile"
+                  className="absolute inset-0 w-full h-full "
+                />
+                {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
                 <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
                   Executive
                 </div>
-
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
                     USS Uppuluri
                   </h3>
-                  <p className="text-sm text-gray-600 font-medium mb-2">
+                  <p className="text-sm text-gray-600 font-medium mb-2 text-[#127c80]">
                     Co Founder
                   </p>
-                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
-                    Visionary leader with 15+ years in data analytics and
-                    business intelligence. Passionate about transforming raw
-                    data into actionable insights.
-                  </p> */}
+                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                    USS Uppuluri is a visionary entrepreneur and seasoned technology executive, he brings over two decades of experience in building scalable technology ventures and transforming forward-thinking ideas into sustainable businesses.
+                  </p>
                 </div>
               </div>
             </div>
-            <div className="w-80 h-[300px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
-              <div className="h-60 bg-gradient-to-br from-blue-100 to-purple-100 relative flex items-center justify-center">
-                {/* <div className="w-24 h-24 bg-gradient-to-br from-blue-500 to-purple-600 rounded-full flex items-center justify-center text-white text-2xl font-bold shadow-lg">
-                  JS
-                </div> */}
-                <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
+            <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+              <div className="h-60 relative">
+                <img
+                  src="https://media.licdn.com/dms/image/v2/C5603AQHP9vNGj9TkKw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1655084117290?e=1757548800&v=beta&t=Tum0IOq5HPy0P9hbhD2mEOWTnsVwxdNyNa2SLaPtXN8"
+                  alt="Profile"
+                  className="absolute inset-0 w-full h-full"
+                />
+                {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
-                {/* <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
+                <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
                   Executive
-                </div> */}
+                </div>
+                <div className="mt-3 flex-1">
+                  <h3 className="text-xl font-semibold text-gray-800 mb-1">
+                    Muralidhar Vemulapalli
+                  </h3>
+                  <p className="text-sm text-gray-600 font-medium mb-2 text-[#127c80]">
+                    Strategic Advisor
+                  </p>
+                  <p className="text-sm text-gray-700  leading-relaxed line-clamp-5 pb-3">
+                    Muralidhar Vemulapalli brings 25+ years of global tech leadership to Seekvens.ai, guiding architecture, innovation, and platform strategy. He aligns technology with business goals to deliver scalable, future-ready systems.
+                  </p>
+                </div>
+              </div>
+            </div>
 
+            {/* Card 3 */}
+            <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+              <div className="h-60 relative">
+                <img
+                  src=""
+                  alt=" Sowjanya Dittakavi img"
+                  className="absolute inset-0 w-full h-full object-cover"
+                />
+                {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
+              </div>
+              <div className="p-2 relative flex-1 flex flex-col">
                 <div className="mt-3 flex-1">
                   <h3 className="text-xl font-semibold text-gray-800 mb-1">
                     Sowjanya Dittakavi
                   </h3>
-                  <p className="text-sm text-gray-600 font-medium mb-2">
-                    Operations & Marketing manager
+                  <p className="text-sm text-gray-600 font-medium text-[#127c80] mb-2">
+                    Operations & Marketing Manager
                   </p>
-                  {/* <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
-                    Visionary leader with 15+ years in data analytics and
-                    business intelligence. Passionate about transforming raw
-                    data into actionable insights.
-                  </p> */}
+                  <p className="text-sm text-gray-700 leading-relaxed line-clamp-5 pb-3">
+                    Sowjanya Dittakavi is the Operations and Marketing Manager at Seekvens.ai, leading partner enablement, delivery operations, key marketing efforts, and offshore team performance to ensure efficient execution.
+                  </p>
                 </div>
               </div>
             </div>
           </div>
+
         </div>
       </section>
 

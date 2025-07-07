@@ -95,9 +95,9 @@ const ContactForm: React.FC = () => {
       {/* Main Content */}
       <div className="flex-grow">
         <div className="container mx-auto px-0 pt-0 pb-8">
-          <div className="flex flex-col lg:flex-row gap-8 bg-teal-100 p-6 rounded-md">
+          <div className="flex flex-col lg:flex-row gap-8  p-6 rounded-md">
             {/* Left Content Section */}
-            <div className="w-full lg:w-1/2 bg-teal-100 p-6 rounded-md">
+            <div className="w-full lg:w-1/2  p-6 rounded-md">
               <p className="text-gray-700 mb-6">
                 We&apos;re happy to answer any questions you may have and help you determine which of our services best fit your needs.
               </p>
@@ -175,7 +175,7 @@ const ContactForm: React.FC = () => {
             
             {/* Contact Form */}
             <div className="w-full lg:w-1/2 bg-teal-100 ">
-              <div className="bg-white p-6 shadow-md rounded-md">
+              <div className="bg-white p-6 rounded-md">
                 
                 { /*<div className="text-center mb-6">
                   <h2 className="text-lg font-semibold">Schedule a Meeting</h2>
