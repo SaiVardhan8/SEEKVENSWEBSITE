@@ -284,14 +284,14 @@ export default function AboutUs() {
                 </div>
               </div>
             </div>
-            <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
+            {/* <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
               <div className="h-60 relative">
                 <img
                   src="https://media.licdn.com/dms/image/v2/C5603AQHP9vNGj9TkKw/profile-displayphoto-shrink_200_200/profile-displayphoto-shrink_200_200/0/1655084117290?e=1757548800&v=beta&t=Tum0IOq5HPy0P9hbhD2mEOWTnsVwxdNyNa2SLaPtXN8"
                   alt="Profile"
                   className="absolute inset-0 w-full h-full"
                 />
-                {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
+                <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div>
               </div>
               <div className="p-2 relative flex-1 flex flex-col">
                 <div className="absolute -top-3 left-4 bg-gradient-to-r from-teal-400 to-teal-600 text-white px-3 py-1 rounded-full text-xs font-semibold uppercase tracking-wide shadow-md">
@@ -309,15 +309,15 @@ export default function AboutUs() {
                   </p>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             {/* Card 3 */}
             <div className="w-80 h-[450px] bg-white rounded-2xl shadow-lg hover:shadow-xl transform hover:-translate-y-1 transition-all duration-300 overflow-hidden flex flex-col">
               <div className="h-60 relative">
                 <img
-                  src=""
+                  src="https://static.vecteezy.com/system/resources/previews/039/845/007/non_2x/placeholder-avatar-female-person-default-woman-avatar-image-gray-profile-anonymous-face-picture-illustration-isolated-on-white-vector.jpg"
                   alt=" Sowjanya Dittakavi img"
-                  className="absolute inset-0 w-full h-full object-cover"
+                  className="absolute inset-0 w-full h-full"
                 />
                 {/* <div className="absolute top-3 right-3 w-6 h-6 bg-white bg-opacity-20 rounded-full backdrop-blur-sm"></div> */}
               </div>

@@ -4,6 +4,7 @@ import React, { useState, useEffect, Suspense } from "react";
 
 import AdminLayout from '@/components/layouts/AdminLayout';
 import RichTextEditor from "@/components/RichTextEditor";
+import TextEditor from "@/components/TextEditor";
 import {
   Plus,
   Edit3,
@@ -183,7 +184,9 @@ const AddBlogContent = () => {
       const url = blogId ? `/api/blogs/${blogId}` : "/api/blogs";
       const method = blogId ? "PUT" : "POST";
 
-     
+      for (const [key, value] of submitData.entries()) {
+        console.log(`${key}:`, value);
+      }
 
       const response = await fetch(url, {
         method: method,
@@ -284,6 +287,10 @@ const AddBlogContent = () => {
                     placeholder="Enter blog title..."
                     required
                   />
+                  {/* <TextEditor
+                     value={formData.blog_title}
+                    onChange={(e) => handleInputChange("blog_title", e.target.value)}
+                  /> */}
                 </div>
                 <div className="space-y-2">
                   <label className="text-sm font-medium flex items-center">
@@ -370,8 +377,8 @@ const AddBlogContent = () => {
                   /> */}
 
                   <RichTextEditor
-                    value={formData.blog_content || ""} // Ensure it's a string
-                    onChange={(e) => handleInputChange("blog_content", e.target?.value || e)}
+                    value={formData.blog_content || ""}
+                    onChange={(e) => handleInputChange("blog_content", e)}
                   />
 
                 </div>
