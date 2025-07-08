@@ -67,19 +67,19 @@ const BlogPostDetail = () => {
   }, [slug]);
 
   const metaTag = blogPost && (
-  <PageMetadata
-    title={blogPost.blog_title}
-    description={stripHtmlTags(blogPost.blog_content).slice(0, 160)}
-    keywords={`${blogPost.blog_cateogry}, Seekvens, AI`}
-    ogUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
-    canonicalUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
-    ogImage={
-      blogPost.blog_image?.startsWith("http")
-        ? blogPost.blog_image
-        : `https://seekvens.ai${blogPost.blog_image}`
-    }
-  />
-);
+    <PageMetadata
+      title={blogPost.blog_title}
+      description={stripHtmlTags(blogPost.blog_content).slice(0, 160)}
+      keywords={`${blogPost.blog_cateogry}, Seekvens, AI`}
+      ogUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
+      canonicalUrl={`https://seekvens.ai/blog/${blogPost.slug}`}
+      ogImage={
+        blogPost.blog_image?.startsWith("http")
+          ? blogPost.blog_image
+          : `https://seekvens.ai${blogPost.blog_image}`
+      }
+    />
+  );
 
   const handleShare = (platform: string) => {
     const url = window.location.href;
@@ -204,7 +204,7 @@ const BlogPostDetail = () => {
         </section>
 
         {/* Featured Image */}
-        {blogPost.blog_image && (
+        {blogPost.blog_image?.trim() && (
           <section className="bg-white dark:bg-gray-800">
             <div className="max-w-6xl mx-auto px-6">
               <motion.div
@@ -225,23 +225,24 @@ const BlogPostDetail = () => {
         )}
 
 
+
         {/* Content */}
-       <section className="bg-white dark:bg-gray-800 pb-12">
-  <div className="max-w-6xl mx-auto px-6">
-    <motion.div
-  initial={{ opacity: 0, y: 20 }}
-  animate={{ opacity: 1, y: 0 }}
-  transition={{ duration: 0.6, delay: 0.4 }}
-  className="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-p:text-gray-700 dark:prose-p:text-gray-300 prose-a:text-[#019c9d] prose-strong:text-gray-900 dark:prose-strong:text-white prose-li:text-gray-700 prose-ul:list-disc prose-ol:list-decimal prose-ul:pl-5 prose-ol:pl-5"
->
-  <div
-    dangerouslySetInnerHTML={{
-      __html: DOMPurify.sanitize(blogPost.blog_content),
-    }}
-  />
-</motion.div>
-  </div>
-</section>
+        <section className="bg-white dark:bg-gray-800 pb-12">
+          <div className="max-w-6xl mx-auto px-6">
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.4 }}
+              className="prose prose-lg max-w-none dark:prose-invert prose-headings:text-gray-900 dark:prose-headings:text-white prose-p:text-gray-700 dark:prose-p:text-gray-300 prose-a:text-[#019c9d] prose-strong:text-gray-900 dark:prose-strong:text-white prose-li:text-gray-700 prose-ul:list-disc prose-ol:list-decimal prose-ul:pl-5 prose-ol:pl-5"
+            >
+              <div
+                dangerouslySetInnerHTML={{
+                  __html: DOMPurify.sanitize(blogPost.blog_content),
+                }}
+              />
+            </motion.div>
+          </div>
+        </section>
 
         <Footer />
       </div>

@@ -24,7 +24,7 @@ const Blog = () => {
   const router = useRouter();
   const [blogPosts, setBlogPosts] = useState<BlogPost[]>([]);
   const stripHtmlTags = (html: string) =>
-  DOMPurify.sanitize(html, { ALLOWED_TAGS: [] });
+    DOMPurify.sanitize(html, { ALLOWED_TAGS: [] });
 
   useEffect(() => {
     const fetchBlogs = async () => {
@@ -139,7 +139,7 @@ const Blog = () => {
                     <div
                       className="h-48 bg-gray-200 relative"
                       style={{
-                        backgroundImage: `url(${post.blog_image ? post.blog_image : '/SeekVens_logo.png'})`,
+                        backgroundImage: `url(${post.blog_image?.trim() ? post.blog_image : '/SeekVens_logo.png'})`,
                         backgroundSize: "cover",
                         backgroundPosition: "center",
                       }}
