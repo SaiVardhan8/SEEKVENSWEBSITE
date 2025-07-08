@@ -288,7 +288,25 @@ const ContactForm: React.FC = () => {
                               setIsDropdownOpen(false);
                             }}
                           >
+                            Crible costing
+                          </div>
+                          <div
+                            className="p-2 hover:bg-gray-100 cursor-pointer"
+                            onClick={() => {
+                              setFormData(prev => ({ ...prev, helpOption: "Digital Transformation" }));
+                              setIsDropdownOpen(false);
+                            }}
+                          >
                             Digital Transformation
+                          </div>
+                          <div
+                            className="p-2 hover:bg-gray-100 cursor-pointer"
+                            onClick={() => {
+                              setFormData(prev => ({ ...prev, helpOption: "Digital Transformation" }));
+                              setIsDropdownOpen(false);
+                            }}
+                          >
+                            Security Enginnering
                           </div>
                         </div>
                       )}
