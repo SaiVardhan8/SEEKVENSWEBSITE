@@ -8,10 +8,10 @@ import { v4 as uuidv4 } from 'uuid';
 import * as fs from 'fs';
 import * as os from 'os';
 // MinIO Configuration
-const MINIO_ENDPOINT = process.env.MINIO_ENDPOINT || "94.784.789.548:9090";
+const MINIO_ENDPOINT = process.env.MINIO_ENDPOINT || "31.97.63.80:9000";
 const MINIO_PORT = parseInt(process.env.MINIO_PORT || "9090");
-const MINIO_ACCESS_KEY = process.env.MINIO_ACCESS_KEY || "KJ9izWx3mVredtyKnn71";
-const MINIO_SECRET_KEY = process.env.MINIO_SECRET_KEY || "8A6VU6BeMCD0k8RCFW75WEmS20LcCbWEFR3KhYrTV";
+const MINIO_ACCESS_KEY = process.env.MINIO_ACCESS_KEY || "pxanvIQVI2yQ39fk7CIq";
+const MINIO_SECRET_KEY = process.env.MINIO_SECRET_KEY || "K6kCO7gw8iZIjvi864W9jYG6PiUQ4awDmMstWKYe";
 const MINIO_SECURE = process.env.MINIO_SECURE === 'true';
 const MINIO_BUCKET_NAME = "website-blogs";
 

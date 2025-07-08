@@ -291,7 +291,7 @@ export default function Home() {
 
               <h3 className="text-3xl font-bold text-white mb-4">LEAP Program</h3>
               <p className="text-gray-600 mb-6 text-white">
-                Launch, Evaluate, Accelerate, and Progress with our comprehensive onboarding program. Get hands-on experience with our enterprise solutions with a guided implementation process.
+                Launch, Execute, Align, and Perform with our comprehensive onboarding program. Get hands-on experience with our enterprise solutions with a guided implementation process.
               </p>
               <div className=" p-6 rounded-lg space-y-4 max-w-sm ">
                 <ul className="space-y-3 pb-5">
