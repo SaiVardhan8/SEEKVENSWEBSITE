@@ -1,0 +1,11 @@
+node_modules
+.next
+dist
+npm-debug.log
+Dockerfile
+.dockerignore
+.vscode
+.git
+.gitignore
+.env
+*.log
