@@ -13,7 +13,20 @@ pipeline {
                 checkout scm
             }
         }
+stage('SonarQube Analysis') {
+    steps {
 
+        withCredentials([string(credentialsId: 'sonar-token', variable: 'SONAR_TOKEN')]) {
+
+            sh '''
+                sonar-scanner \
+                -Dsonar.projectKey=seekvenswebsite \
+                -Dsonar.sources=. \
+                -Dsonar.host.url=http://sonarqube:9000 \
+                -Dsonar.login=$SONAR_TOKEN
+            '''
+        }
+    }	 
         stage('SonarQube Analysis') {
             steps {
                 sh '''
